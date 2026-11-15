@@ -55,3 +55,9 @@ If S1 to S3 disagree with the headline, the paper says so. The best-fitting prio
 
 Whether the paper's headline uses the graded or the v2 (drift-assisted 0.5) weights is not ruled; both are computed. The GlobCurrent offset per sample versus per particle is not confirmed;
 it affects only the re-weighted sensitivities S1 to S3. The domain-loss check (exit edge is not stored in arrivals.bin) is outside this scorer.
+
+## 4. Clarification added after the first score (no setting changed)
+
+The twenty-item table (`items-21.csv`) has 21 rows. The headline item set is the 20 rows with `used_in_main_result` = True. The 21st row, Sandravinany
+(find-date range 1 Oct 2016 to 31 Dec 2017), is outside the headline, as in every earlier main result. It is present in the rescored coefficient files, but no case of the first score uses it.
+The settings in sections 1 to 3 are those of version 1 of this note (sha256 e2e5dce52a489dab6596a8002749727044d49246220a593693f03a37102ffb66), saved before any score of the final item set existed.
