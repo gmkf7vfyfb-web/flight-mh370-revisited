@@ -1,0 +1,4 @@
+original_fail,file,row_or_item,check_type,result,evidence,note
+round2-1,searched-areas-README.md,"suspected defect 8: number ""140"" (drift nodes)",5 README number,pass,"current-results.csv (v 4d60d258) now has row SA-SRC-drift-nodes = 140; README text ""tag d35, 140 nodes"" unchanged",number now present with the same value
+round2-1,searched-areas-current-results.csv,new row SA-SRC-drift-nodes = 140,1 value vs source,pass,"artifact f995c73d read by code: 1,680 rows, tag d35, distinct node = 140 (globcurrent 140, glorys12 140); commit_or_blob names the same artifact version","value, row count and tag match the row text"
+round2-1,searched-areas-current-results.csv,other 163 rows,changed row,pass,row-by-row comparison of versions 548e88c8 and 4d60d258: 0 rows changed or removed; 1 row added,

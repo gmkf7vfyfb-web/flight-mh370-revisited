@@ -1,0 +1,146 @@
+original_fail,file,row_or_item,check_type,result,evidence,note
+1,searched-areas-data-inventory.csv,row 20 Malaysia MOT updates,2 negative claim,pass,"held_where now lists artifacts ed004e8e, 6b42aa9c (text contains ""7,571"") and 02742e37 (text contains ""7,428.54""); re-read by pypdf",fixed
+2,searched-areas-data-inventory.csv,row 33 inputs of the 22 Nov computation,2 negative claim,pass,"held_where now names a14412d9 (feature ids OI2025_inferred_searched_band, OI2025_inferred_next_area) and f995c73d (tag d35, 140 globcurrent nodes, columns tag..ln_l); search_update_nov22.py artifact f1493521 does read oi.geojson, node_lik.csv and arc7.csv","fixed; arc7.csv equivalence stays ""probable"" (provisional), as the row now says"
+3,searched-areas-data-inventory.csv,row 35 legacy search evidence package,2 negative claim,pass,"used_by now names search_footprints.geojson (blob 45184f2fae7f) as input of build_oi_2025_layer.py (FOOTPRINTS, lines 37-38) and score_run_j.py (NEXT_GEOJSON, line 64); consistent with row 17","fixed. Minor: corrections list says ""line 37""; the path spans lines 37-38"
+4,searched-areas-bundle-manifest.csv,holland-region-arrival-windows-planning-2026-11-24.csv,2 negative claim,pass,note now names the Mac copy; SHA-256 of the Mac file equals the manifest value (re-computed),fixed
+4 (builder extension),searched-areas-bundle-manifest.csv,review-ref-phase2.cov and review-ref-bluefin-2014.cov (artifact rows),2 negative claim,pass,"notes now name Mac copies in mh370-settling-work/.../coverage/phase2.cov and bluefin-2014.cov; sizes 39,492 and 822 bytes and SHA-256 equal (re-computed)",builder found 2 more refutations; confirmed
+4 (builder extension),searched-areas-bundle-manifest.csv,"282 remaining artifact rows marked ""not on Mac""",2 negative claim,pass,independent check: 101 Mac files with the same byte size hashed; 0 SHA-256 matches,confirmed by size and SHA-256 against the Mac list
+5,searched-areas-README.md,suspected defect 8,3 suspected defect,pass,"text now names f995c73d, a14412d9 and Nov 8 EOF output/data/arc7-001929-sea-level.csv and says a rebuild ""has not been tested""",fixed
+5 (changed text),searched-areas-README.md,"suspected defect 8: number ""140"" (nodes)",5 README number,fail,"""140 nodes"" is new in the README and is not in current-results.csv; the value is correct (f995c73d has 140 globcurrent nodes)","minor; same rule as the earlier ""43 contacts"" fail"
+6,searched-areas-current-results.csv,new row SA-SRC-OI2018-area-reported = 112000.0,1 value vs source,pass,"run.toml line 41 ""over 112,000 km2""; ledger line 143; blob 0de3e84f7b9b = run.toml blob on branch list (ledger blob 90910f7f7c52 not given)","README number 112,000 now in current-results.csv"
+7,searched-areas-current-results.csv,new row SA-SRC-OI2025-area-reported = 7571.0,1 value vs source,pass,"run.toml line 49 ""7,571 km2""; MOT artifacts ed004e8e, 6b42aa9c; blob 0de3e84f7b9b matches branch list","README number 7,571 now in current-results.csv"
+changed row,searched-areas-current-results.csv,new row SA-SRC-OI2025-remaining = 7428.54,1 value vs source,pass,"artifact 02742e37 text ""7,428.54""; artifact version 02742e37-b973-4c99-b0cf-45929643a067","README number 7,428.54 now in current-results.csv"
+10,searched-areas-current-results.csv,new row SA-SRC-OI2025-band-area-runtoml = 9696.9,1 value vs source,pass,"run.toml line 49 ""9,696.9 km2""; blob 0de3e84f7b9b matches branch list","README number 9,696.9 now in current-results.csv"
+11,searched-areas-current-results.csv,new row SA-SRC-OI2025-f-runtoml = 0.7808,1 value vs source,pass,"run.toml line 56 ""coverage_fraction = 0.7808""; blob 0de3e84f7b9b matches branch list",README number 0.7808 now in current-results.csv
+12,searched-areas-current-results.csv,new row SA-SRC-OI2025-band-area-ledger = 9363.6,1 value vs source,pass,"ledger line 185 ""9,363.6 km2""; blob 90910f7f7c52 matches branch list","README number 9,363.6 now in current-results.csv"
+13,searched-areas-current-results.csv,new row SA-DER-OI2025-f-ledger = 0.80856,1 value vs source,pass,7571 / 9363.6 = 0.80856 (re-computed); derived,README number 0.8086 now in current-results.csv
+14,searched-areas-current-results.csv,new row SA-SRC-nextarea-runJ = 6072.0,1 value vs source,pass,"build_oi_2025_layer.py line 11 ""6,072.0 km2""; blob 58f0207fe9a3 matches branch list","README number 6,072 now in current-results.csv"
+15,searched-areas-current-results.csv,new row SA-SRC-nextarea-decision = 6122.0,1 value vs source,pass,"decision-2026-27-prelim/README.md line 11 ""6,122 km2""; blob 174358a2e9bd matches branch list","README number 6,122 now in current-results.csv"
+16,searched-areas-current-results.csv,new row SA-SRC-bluefin-module = 771.41,1 value vs source,pass,"lib.rs line 50 ""771.41 km2""; blob 693fe85f656f matches branch list",README number 771.41 now in current-results.csv
+17,searched-areas-current-results.csv,new row SA-SRC-bluefin-ledger = 769.3,1 value vs source,pass,"ledger line 120 ""769.3 km2""; blob 90910f7f7c52 matches branch list",README number 769.3 now in current-results.csv
+18,searched-areas-current-results.csv,new row SA-SRC-bluefin-ATSB = 860.0,1 value vs source,pass,"ledger line 29 ""860 km2""; blob 90910f7f7c52 matches branch list",README number 860 now in current-results.csv
+19,searched-areas-current-results.csv,new row SA-SRC-godfrey-lat = 33.177,1 value vs source,pass,"ledger line 220 ""33.177 S""; blob 90910f7f7c52 matches branch list",README number 33.2 S now in current-results.csv; README 33.2 is the rounded 33.177
+19,searched-areas-current-results.csv,new row SA-SRC-godfrey-lon = 95.3,1 value vs source,pass,"ledger line 220 ""95.300 E""; blob 90910f7f7c52 matches branch list",README number 95.3 E now in current-results.csv
+8,searched-areas-current-results.csv,new row SA-SRC-FPR-LPD = 606.7,1 value vs source,pass,"Mac copy and artifact 5b08ea64, PDF p. 13 table ""606.7""; Mac copy (values read from it) sha256 1e03cc813a8a371b39a78e4a093b95614fffc118963cd300cd9f",README number 606.7 now in current-results.csv
+9,searched-areas-current-results.csv,new row SA-SRC-FPR-gaps = 119.29,1 value vs source,pass,"Mac copy and artifact 5b08ea64, PDF p. 13 table ""119.29""; Mac copy (values read from it) sha256 1e03cc813a8a371b39a78e4a093b95614fffc118963cd300cd9f",README number 119.29 now in current-results.csv
+20,searched-areas-current-results.csv,new row SA-SRC-GA-contacts = 43.0,1 value vs source,pass,artifact db0ff696: 43 features (re-counted); artifact version db0ff696-f5f4-4be5-b5e2-446057719163,README number 43 now in current-results.csv
+auditor-1,searched-areas-current-results.csv,SA-SRC-FPR-LPD and SA-SRC-FPR-gaps commit_or_blob,1 value vs source,pass,"SHA-256 re-computed: Mac copy 1e03cc813a8a371b39a78e4a093b95614fffc118963cd300cd9f2cb6d43b96ce (2,444,926 bytes); artifact 5b08ea64 7962523cac4c06b4adfccf51ae4b28b83191559ffda550aceac7b51b4c1ea445 (2,408,692 bytes); both copies show 606.7 and 119.29 on PDF p. 13",hashes correct; two different copies of the same report
+21,searched-areas-README.md,"""about 5-10 min CPU""",5 README number,pass,"estimate removed from README and reproduce.md; both now say ""Run time was not recorded""",fixed
+22,searched-areas-current-results.csv,researcher attributions,5 researcher quote,pass,"112 changed rows quote the 22 Nov words exactly (thread ""Searched Areas Results Section Update"", frame b4458a4e message 297); the 4 former ""researcher request"" rows also quote the 24 Nov words exactly (message 699); 0 unquoted researcher mentions remain","fixed; 116 attributions in 112 rows (corrections list says 112 rows, consistent)"
+22,searched-areas-current-results.csv,SA-N22-D7-core-atsb-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-core-atsb-searched_share_before,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-core-atsb-searched_share_after,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-core-atsb-median_S,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-core-atsb-area90_km2,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-core-atsb-kish_ess,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-core-atsb_rho-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-core-fixed-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-core-variable-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-core-simple-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-atsb-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-atsb-searched_share_before,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-atsb-searched_share_after,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-atsb-median_S,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-atsb-area90_km2,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-atsb-kish_ess,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-atsb_rho-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-fixed-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-variable-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-drift-simple-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-atsb-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-atsb-searched_share_before,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-atsb-searched_share_after,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-atsb-median_S,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-atsb-area90_km2,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-atsb-kish_ess,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-atsb_rho-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-fixed-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-variable-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D7-finds-simple-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-atsb-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-atsb-searched_share_before,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-atsb-searched_share_after,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-atsb-median_S,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-atsb-area90_km2,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-atsb-kish_ess,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-atsb_rho-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-fixed-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-variable-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-core-simple-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-atsb-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-atsb-searched_share_before,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-atsb-searched_share_after,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-atsb-median_S,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-atsb-area90_km2,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-atsb-kish_ess,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-atsb_rho-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-fixed-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-variable-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-drift-simple-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-atsb-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-atsb-searched_share_before,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-atsb-searched_share_after,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-atsb-median_S,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-atsb-area90_km2,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-atsb-kish_ess,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-atsb_rho-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-fixed-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-variable-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D8-finds-simple-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-atsb-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-atsb-searched_share_before,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-atsb-searched_share_after,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-atsb-median_S,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-atsb-area90_km2,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-atsb-kish_ess,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-atsb_rho-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-fixed-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-variable-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-core-simple-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-atsb-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-atsb-searched_share_before,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-atsb-searched_share_after,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-atsb-median_S,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-atsb-area90_km2,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-atsb-kish_ess,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-atsb_rho-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-fixed-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-variable-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-drift-simple-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-atsb-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-atsb-searched_share_before,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-atsb-searched_share_after,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-atsb-median_S,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-atsb-area90_km2,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-atsb-kish_ess,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-atsb_rho-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-fixed-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-variable-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-D10-finds-simple-Z,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-core-rho0.0,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-core-rho0.02,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-core-rho0.05,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-core-rho0.1,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-core-rho0.25,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-drift-rho0.0,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-drift-rho0.02,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-drift-rho0.05,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-drift-rho0.1,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N22-LR-drift-rho0.25,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-blocks-a-pd0_90,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-blocks-a-pd0_94,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-blocks-b-pd0_90,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-blocks-b-pd0_94,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-planned-a-pd0_90,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-planned-a-pd0_94,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-planned-b-pd0_90,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-planned-b-pd0_94,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-ceiling-a-remaining,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-ceiling-a-max,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-ceiling-b-remaining,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+22,searched-areas-current-results.csv,SA-N24-ceiling-b-max,changed row,pass,only how_status_was_determined changed; value and status equal the checked version; quote exact,
+23,searched-areas-superseded.csv,row 10 supplement and A1-branch columns on v1 fields,6 replacement exists,pass,"replaced_by now says no replacement was made; no v2 re-score folder for run-j-supplement or run-j-a1branch in the Mac list, branch list or artifact store (""V2_pessimistic"" files are a detection variant, not fields v2)",fixed: the row no longer claims a replacement
+changed text,searched-areas-README.md,"heading ""Data held but not used (11)""",5 README number,pass,"11 inventory rows are held and marked not used (7, 8, 11, 13, 16, 22, 26, 28, 29, 30, 31); row 35 now in use",count matches the corrected inventory
+changed text,searched-areas-README.md,open problems and next steps (copy inputs under expected names),changed row,pass,consistent with inventory row 33 and reproduce.md; no new numbers,
+changed text,searched-areas-reproduce.md,inputs paragraph and run-time sentence,changed row,pass,"names f995c73d, a14412d9 and the repo arc7 file; states identity is confirmed only by a re-run; estimate removed",
+check,searched-areas-current-results.csv,146 original rows,1 value vs source,pass,"merged old and new versions: 0 value changes, 0 status changes",earlier value checks still hold

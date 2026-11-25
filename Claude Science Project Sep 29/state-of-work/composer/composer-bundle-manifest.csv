@@ -1,0 +1,963 @@
+path,location,size_bytes,blob_or_sha256,role,current,bundle,note
+architecture/module-briefs-oct06:Claude Science Project Sep 29/results/convergence-ledger.md,repo,7708,7971294d9c03,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/coordination/COMPOSER.md,repo,15162,1c871a707e42,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/engine/crates/compose/Cargo.toml,repo,411,ee35cdb31b02,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/engine/crates/compose/examples/pass0.rs,repo,21836,a4bffbec6227,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/engine/crates/compose/examples/pass1.rs,repo,19364,a209e4764411,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/engine/crates/compose/src/lib.rs,repo,53750,c13594d32574,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/engine/crates/compose/src/tests.rs,repo,46652,7f426473cfc4,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/paper/PAPER-BUDGET.md,repo,12251,4c93d0aa9b42,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/paper/REFERENCE-DRAFT.md,repo,113031,844890935ba5,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/paper/proposed-draft/README.md,repo,9580,0a4783ccd411,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/REGISTRY.json,repo,53974,a008e0cc38df,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/entries.yaml,repo,39259,12c4b51eaaad,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.code.engine-crates-compose.tsv.gz,repo,393,54fecf091b4d,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.ex.composer-_top-files.tsv.gz,repo,174,17b5f4c04a5c,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.ex.composer-e2e-calibration-smoke-2026-10-19.tsv.gz,repo,2483,44449f9740a7,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.ex.composer-e2e-calibration-smoke-2026-10-20-orderd.tsv.gz,repo,3058,89d81ecdc971,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.ex.composer-run-i.tsv.gz,repo,606,68620be61041,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.ex.composer-run-j-views-v3.tsv.gz,repo,1873,6f2f8aea358d,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.ex.composer-run-j-views-v3_1.tsv.gz,repo,1479,bd8cb12abe31,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.ex.composer-run-j-views-v3_2-australia.tsv.gz,repo,946,79ee7ac73feb,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.ex.composer-run-j-views-v3_2.tsv.gz,repo,1901,be5d6ba1a03a,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.ex.composer-run-j-views.tsv.gz,repo,13597,f4857954b0dc,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.note.coordination-composer_md.tsv.gz,repo,190,ca0cc400b0f8,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.note.threads-master-prompts-composer_md.tsv.gz,repo,204,d62532290f81,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.note.threads-work-orders-e2e-calibration-protocol-2026-10-19_md.tsv.gz,repo,244,a45d2d78aa85,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-north-ess-run-i_md.tsv.gz,repo,196,35965d274cec,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-pass0-next-run-b.tsv.gz,repo,1396,8d75696407c7,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-pass0-next-run-b_md.tsv.gz,repo,199,49cb303ebc9e,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-pass0.tsv.gz,repo,601,fef18e0e3f4a,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-pass1-run-c.tsv.gz,repo,1793,f86bff69fa0d,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-pass1-run-c_md.tsv.gz,repo,189,71e9546a1a18,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-pass2-run-i.tsv.gz,repo,1324,6021c09d60e5,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-pass2-run-i_md.tsv.gz,repo,191,2079b6942e03,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-pass2b-run-i-ruling.tsv.gz,repo,480,8c2b12503914,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-pass2b-run-i-ruling_md.tsv.gz,repo,204,cafec7a71e92,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-summary-rs_patch.tsv.gz,repo,195,daf836933811,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-views-run-j.tsv.gz,repo,1837,d8984ce7e38a,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-views-run-j_md.tsv.gz,repo,191,ac81d3c36a0f,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-views-v3-run-j.tsv.gz,repo,3382,b28b8cd5fe4b,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer-views-v3-run-j_md.tsv.gz,repo,196,f8190780c2d9,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.composer_north_ess_run_i_csv.tsv.gz,repo,199,ef54df591f09,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.decision-2026-27-prelim-v2.tsv.gz,repo,944,794780388271,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.decision-2026-27-prelim.tsv.gz,repo,826,9fc76038a15c,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.e2e-calibration-smoke-2026-10-19.tsv.gz,repo,2855,a21e06a85b6c,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.res.e2e-calibration-staged-2026-10-20.tsv.gz,repo,771,08aea5b75fee,doc,yes,include,registry built 26 Oct 2026; statuses predate ledger and drift correction
+claude-science-sep29:Claude Science Project Sep 29/results/composer-north-ess-run-i.md,repo,5736,870545f5936c,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b.md,repo,31009,af7a53e5f8c2,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/coverage-ess.csv,repo,57561,ade8a8d7d4c1,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/crosscheck-next-free-seed1.json,repo,5058,ac6565c08f91,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/evidence-increments-per-seed-mode.csv,repo,129398,7f451e7ef607,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/families.csv,repo,34069,fac1f3e36f75,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig1-impact-latitude.pdf,repo,43445,d36b7a9b2990,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig1-impact-latitude.png,repo,228020,2f5c3e1ed931,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig2-impact-regions.pdf,repo,1494656,298ab2cb3d29,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig2-impact-regions.png,repo,177675,b02b8ce44c0c,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig3-tension-and-ess.pdf,repo,37325,e0a9fb2f8abf,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig3-tension-and-ess.png,repo,176462,0124d3a57436,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig4-families.pdf,repo,32124,90bee3d12f5c,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig4-families.png,repo,140351,cfe0402a3707,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig5-seabed.pdf,repo,1048588,a35f2f5daed9,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig5-seabed.png,repo,334833,a2eeb9e2871e,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/interface-gaps.csv,repo,9199,fb91251c2196,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/mixtures.csv,repo,12029,26c181d4d97f,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/pass0-results.json,repo,101770,83f5e1c1b5d2,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/products-per-stratum.csv,repo,92069,e42010eaa86b,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/seabed-checks/next-descent-climb-check.json,repo,7221,fdf02c1a0ad1,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/seabed-checks/next-free-check.json,repo,7229,a6cd9c8b0abf,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/seabed-checks/next-repro-radar-check.json,repo,7210,fd63b8697c68,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/seabed-checks/next-routes-check.json,repo,7197,ae25865a855e,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0-next-run-b/seabed-pdf.json,repo,10952,d5c7e7ebec6e,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0/crosscheck.py,repo,3952,46302c03dd52,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0/make_hdr.py,repo,1033,55943b044fef,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0/prep_inputs.py,repo,9435,68d16f49b9a4,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0/report.py,repo,26302,4cd53f876245,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0/run_pass0.sh,repo,1504,fabece20933a,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0/seabed.py,repo,3546,47994db08b92,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0/seabed_extract.py,repo,6884,de6cd091e202,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0/seabed_finish.py,repo,11831,0472dca416cf,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass0/summarise_stratum.py,repo,9998,a4cf1146dce8,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c.md,repo,34148,e82ee3893e18,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/chain_c.sh,repo,2000,47998c8032a0,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/coverage-ess.csv,repo,566057,2af76c1716b7,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/evidence-increments-per-seed-mode.csv,repo,1415120,948c3cfe922e,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/factor-split-half-summary.txt,repo,13745,14983cfe9da6,doc,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/families.csv,repo,287112,34526ff3d314,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig1-impact-latitude.pdf,repo,63054,cf05ef089f2c,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig1-impact-latitude.png,repo,315498,dd1dae4456fb,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig2-impact-regions.pdf,repo,1836890,4e072f882443,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig2-impact-regions.png,repo,212957,4c79a62ebcb3,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig3-tension-and-ess.pdf,repo,39869,cd498c6db06e,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig3-tension-and-ess.png,repo,201368,992e69b999d3,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig4-families.pdf,repo,34895,22b73a847247,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig4-families.png,repo,174539,71db15ae5ebd,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig5-seabed.pdf,repo,932194,f28bfa3d9f1f,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/fig5-seabed.png,repo,312590,7876d7f474c8,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/figures_c.py,repo,14621,0973af63bb47,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/interface-gaps.csv,repo,13170,d3aed23aeab7,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/mixtures.csv,repo,87387,66044f54e043,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/pass1-results.json,repo,881582,11646e0d03e5,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/prep_inputs_c.py,repo,10446,d29be46d0807,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/products-per-stratum.csv,repo,434274,12195efa4301,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/report_c.py,repo,17506,ec27e2d1838d,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/run_stratum_c.sh,repo,1957,4ea0f5aebbad,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/seabed-pdf.json,repo,6464,3e6953101960,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/seabed_c.py,repo,12200,bc14d7fd0792,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/seabed_loglik.py,repo,3590,a095265f5987,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/settle_c.sh,repo,874,bcfada96bf06,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/summarise_stratum_c.py,repo,6711,a8a89b84566d,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/tables.md,repo,53312,e543fa42b181,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/tables_c.py,repo,5423,a7257acf65a8,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass1-run-c/watch_h.sh,repo,1589,5cf5b49050d2,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i.md,repo,46654,a3dd062d4227,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/compose_quarter.py,repo,12150,9f0c424ab6cd,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/compose_quarter_r15.py,repo,13824,dcab1c8fb049,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/ess-by-cell-family.csv,repo,3457,06aaddcda4a6,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/evidence.csv,repo,4021,f5c5435f65f4,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig1-impact-latitude.pdf,repo,57458,c29f620d48dc,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig1-impact-latitude.png,repo,654085,2dd1de9485f3,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig2-impact-regions.pdf,repo,59251,5cf4ba727388,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig2-impact-regions.png,repo,398252,7a107cf895c9,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig3-ocean-models.pdf,repo,36266,120a1d11f39b,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig3-ocean-models.png,repo,373990,2758afe668fe,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig4-coverage-ess.pdf,repo,52908,5b87a4ac4a6a,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig4-coverage-ess.png,repo,688875,858d9ba5f464,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig5-seabed.pdf,repo,96703,eb7bd0a02057,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/fig5-seabed.png,repo,462516,89ab115d412d,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/figures_pass2.py,repo,16745,1ebe6fa82048,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/products.csv,repo,1576343,a49c91eca0be,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/report_pass2.py,repo,12692,fb612f5eeef8,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/report_r15.py,repo,5543,3a37df322eee,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/run_pass2.sh,repo,500,285144fc2a51,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/seabed.csv,repo,42951,5ef54143dce7,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/seabed_pass2.py,repo,7028,7a740d568232,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/seabed_pass2_r15.py,repo,7452,607c37a93df5,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2-run-i/seabed_report.py,repo,4076,39f116c26290,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2b-run-i-ruling.md,repo,48719,faeffa1f85e3,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2b-run-i-ruling/before-after-evidence.csv,repo,23863,7a063f5fbff0,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2b-run-i-ruling/before-after-products.csv,repo,71183,ac659df2c383,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2b-run-i-ruling/before-after-seabed.csv,repo,144685,65c7cbe674f4,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2b-run-i-ruling/fig-ruling-pass2b.pdf,repo,36511,1796f554986e,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2b-run-i-ruling/fig-ruling-pass2b.png,repo,308410,83b5b32ab069,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-pass2b-run-i-ruling/ruling-stats.json,repo,77578,906843a17485,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-summary-rs.patch,repo,14077,8684f233fab2,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j.md,repo,58565,f160f912d2b9,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/arc_line.py,repo,3063,637a55b58d43,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/arc_q.py,repo,2147,48620a5ce736,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/arc_r.py,repo,3080,76bf8811a54f,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/bands-1deg-mixture.csv,repo,362137,0c86a858551f,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/check-oi-reproduction.json,repo,513,d94e80845b92,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/check_oi_reproduction.py,repo,2396,1bf5ff8f5e50,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/compose_views.py,repo,22491,7d9590a275af,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/coverage-ess.csv,repo,34415,d08f01b8dd56,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/disagreement-influence.csv,repo,426557,b369fca3d431,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/fig1-evidence-alone-along-arc.pdf,repo,44528,6cbb1f9c568c,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/fig1-evidence-alone-along-arc.png,repo,402276,3f1e5c63b106,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/fig2-disagreement-influence.pdf,repo,36270,346d0247ddea,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/fig2-disagreement-influence.png,repo,253367,4cdc03dc618f,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/fig3-hpd-map-core-vs-all.pdf,repo,98711,d564c0254999,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/fig3-hpd-map-core-vs-all.png,repo,309974,1934de00c74c,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/modes.csv,repo,371155,b2b6b5ec9fd8,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/not-computed.csv,repo,2104,8f00e9268a48,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/note-tables.md,repo,44047,939715f22b08,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/pleiades-odds-factors.csv,repo,852,6352057aa2be,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/prep_nodes.py,repo,3842,0e03bb4fd663,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/products.csv,repo,754626,0976e59bd492,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/reduce_seed_views.py,repo,16365,0532d87dd4e8,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/report_figures.py,repo,18478,40cb20d626bc,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/report_note_tables.py,repo,10123,1f552dba44d5,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/report_tables.py,repo,9857,3e85d015b122,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/run_all.sh,repo,896,8654df3e10fd,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/run_pass.sh,repo,829,786064fef3a9,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/run_u.sh,repo,587,ee688aace36a,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/test_views.py,repo,8580,68bfaaf1074b,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/tests-8-9.json,repo,3191,df496b428cf6,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/views_common.py,repo,5689,50aec3b4cf89,code,yes,include,dependency of views v3.2 (views3_common.py line 20-21 imports it); folder otherwise superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-run-j/views_lib.py,repo,5218,bae9bcdc7bbd,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j.md,repo,56562,2c19efe3115d,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/australia_v32.py,repo,11001,a9e19e64ce8a,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/build_outcomes_v3.py,repo,10386,c8cce8cf0728,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/build_outcomes_v32.py,repo,11080,4a07abce61f0,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/compare-v2-v3.csv,repo,4865,aa868d9c42c7,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/compose_v3.py,repo,27738,faf1e74f5c64,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/fig1-seabed-hpd-by-0019-treatment.pdf,repo,41801,ce2a27b8cf67,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/fig1-seabed-hpd-by-0019-treatment.png,repo,409433,4182580b470b,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/fig2-waypoints-vs-free-flight.pdf,repo,107632,5d89d94953c3,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/fig2-waypoints-vs-free-flight.png,repo,510775,76bdd8c059b5,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/fig3-search-model-sensitivity.pdf,repo,61136,c2b91df6e440,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/fig3-search-model-sensitivity.png,repo,636692,bbefe2b53c94,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/fig4-evidence-alone-and-influence.pdf,repo,107102,56bd421e91c2,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/fig4-evidence-alone-and-influence.png,repo,450084,5b43e534abd3,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/figures_v3.py,repo,14222,82c3c64178fd,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/influence-v3.csv,repo,70033,78df87cdd75e,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/note-tables-v3.md,repo,27895,9dfd9c4372d5,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/pleiades-odds-v3.csv,repo,571,1cd275142992,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/products-v3.csv,repo,1433834,50f7909665dc,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/report_v3.py,repo,18227,ff9ad00ba916,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/sensitivity-v3.csv,repo,21198,07056ac27548,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/compare-v2-v3.csv,repo,4871,a8a3b45dfad1,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/compare-v3-v3.1.csv,repo,30568,2fc0379788a0,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/fig1-seabed-hpd-by-0019-treatment-v3.1.pdf,repo,42334,b0913df83344,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/fig1-seabed-hpd-by-0019-treatment-v3.1.png,repo,425232,c5a7a837fdf0,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/fig2-waypoints-vs-free-flight-v3.1.pdf,repo,109321,f49ce6c5a6cb,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/fig2-waypoints-vs-free-flight-v3.1.png,repo,526894,6d3f87cfe2f6,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/fig3-search-model-sensitivity-v3.1.pdf,repo,61453,032df27c8d54,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/fig3-search-model-sensitivity-v3.1.png,repo,638753,9913beebe3f3,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/fig4-evidence-alone-and-influence-v3.1.pdf,repo,107377,289ec195f6c9,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/fig4-evidence-alone-and-influence-v3.1.png,repo,465802,bd8475a9ee38,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/influence-v3.csv,repo,69997,5c80da7fe7af,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/note-tables-v3.md,repo,28099,6d6d9649d124,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/pleiades-odds-v3.csv,repo,572,6970b67e2b52,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/products-v3.csv,repo,1435216,1d6d0797c8aa,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.1/sensitivity-v3.csv,repo,21231,2413ae612696,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2-australia/README.md,repo,9111,d85306a3a52f,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2-australia/fig1-seabed-hpd-with-australian-non-finds-measured.pdf,repo,42492,3c62112ce9b4,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2-australia/fig1-seabed-hpd-with-australian-non-finds-measured.png,repo,437026,f4b4b96679d8,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2-australia/fig1-seabed-hpd-with-australian-non-finds-reconstructed-level-0.5.pdf,repo,43246,ebfa106d563e,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2-australia/fig1-seabed-hpd-with-australian-non-finds-reconstructed-level-0.5.png,repo,488625,4bbd84659afe,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2-australia/headline-australia-v3.2.csv,repo,12941,3e5545ce9d88,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2-australia/headline-australia-v3.2.md,repo,6004,8a03fb45a4b1,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2-australia/maps-australia-v3.2.npz,repo,217959,ef112bcbbb86,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/compare-v2-v3.csv,repo,4875,9950686b8890,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/decomposition-v3.1-v3.2.csv,repo,24896,b9426f1d92d4,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/fig1-seabed-hpd-by-0019-treatment-v3.2.pdf,repo,42466,40f705717684,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/fig1-seabed-hpd-by-0019-treatment-v3.2.png,repo,440702,b16a0fa9dd65,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/fig2-waypoints-vs-free-flight-v3.2.pdf,repo,101327,3068132278ff,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/fig2-waypoints-vs-free-flight-v3.2.png,repo,541208,b6c8eb69bb85,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/fig3-search-model-sensitivity-v3.2.pdf,repo,61800,c2538ed6b9db,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/fig3-search-model-sensitivity-v3.2.png,repo,643887,45d21a56bfb8,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/fig4-evidence-alone-and-influence-v3.2.pdf,repo,107961,d69ea12321a2,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/fig4-evidence-alone-and-influence-v3.2.png,repo,493885,a03dc335cde3,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/figures_v3.2_render.py,repo,14948,453ee3e3ad86,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/influence-v3.csv,repo,69897,0f3470e7748d,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/note-tables-v3.md,repo,28605,7d252071c876,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/pleiades-odds-v3.csv,repo,579,c375c8e00053,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/products-v3.csv,repo,1406578,251482f0191a,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/v3.2/sensitivity-v3.csv,repo,21233,e12045d7fe34,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/view_a_i_v3.py,repo,3781,b3d9c463dd54,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/views3_common.py,repo,11446,d8b0a56b6920,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer-views-v3-run-j/views_lib.py,repo,5218,bae9bcdc7bbd,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/composer_north_ess_run_i.csv,repo,9419,84e5464130e4,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/convergence-ledger.csv,repo,12429,7b66c463884d,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/convergence-ledger.md,repo,9055,878de13c8bee,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/convergence-ledger.pdf,repo,26094,764233d6fb01,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/convergence-ledger.png,repo,242741,5f61b3e340b4,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/README.md,repo,8716,b24f96c51d5c,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/compose_v3-extra-maps.patch,repo,2262,52e95d2ebb99,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/fig1-planned-block-vs-best-unsearched.pdf,repo,30305,191a1f92e0c8,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/fig1-planned-block-vs-best-unsearched.png,repo,194287,61b68e60214b,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/fig2-ranked-blocks-map-held-out.pdf,repo,694279,20da74d72b8e,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/fig2-ranked-blocks-map-held-out.png,repo,264826,d146d767212d,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/make_prelim_v2.py,repo,8568,7cca9fc38097,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/next-area-summary.csv,repo,38529,8ab9d9e296a8,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/rank-stability-top5-ApopS.csv,repo,775,8ff3da4e7218,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/rank-stability-top5-ApopSP.csv,repo,426,731e8be3462b,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/rank-stability-top5-DS.csv,repo,525,f05078355176,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/rank-stability-top5-DSP.csv,repo,426,1b86fe2fadc4,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/ranked-blocks-top15.csv,repo,174027,369cf3c7488b,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim-v2/widening-response.csv,repo,12496,9d6c8a254f39,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/README.md,repo,8357,174358a2e9bd,doc,no,include,superseded; note kept as history
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/fig1-find-probability-vs-area.pdf,repo,32042,f3af0b304705,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/fig1-find-probability-vs-area.png,repo,265938,fc5ff043a534,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/fig2-ranked-blocks-map.pdf,repo,360925,366245a92779,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/fig2-ranked-blocks-map.png,repo,214473,040a7d70acdd,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/kendall-tau.csv,repo,2220,50ce8e11a887,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/make_prelim.py,repo,9162,d77d5c6d8d94,code,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/next-area-summary.csv,repo,23040,43ea40065fab,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/rank-stability-top5.csv,repo,888,6834707da8f3,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/ranked-blocks-top15.csv,repo,126780,2b415bdb64d4,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/smoke-case-statistics-D0.csv,repo,4939,da9eed0e1aaa,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/decision-2026-27-prelim/widening-response.csv,repo,5483,14e17fe5d620,output,no,exclude,superseded
+claude-science-sep29:Claude Science Project Sep 29/results/drift-convergence-2026-11-07/evidence-ratio-core-vs-uniform.csv,repo,2988,c8cbb87bf03d,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/drift/drift-level-prior-correction-2026-11-09/scripts/sbc/tension_lib.py,repo,1902,34d308f07d9d,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/drift/drift-level-prior-correction-2026-11-09/tables/combination-fit-vs-prior-volume.csv,repo,1328,49ceaed62cca,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/drift/drift-level-prior-correction-2026-11-09/tables/drift-alone-and-tension.csv,repo,8182,6f743657a3b8,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/drift/drift-level-prior-correction-2026-11-09/tables/final-posterior-summaries.csv,repo,13519,9cf8cb8a8620,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/drift/drift-level-prior-correction-2026-11-09/tables/satellite-fit-vs-prior-volume-by-band.csv,repo,7665,02cae2f4197d,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/BIN.sha256,repo,108,4eae55d635a3,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/README.md,repo,19697,e5e77d3527fc,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-19001/case-stats.json,repo,71141,f792f5613980,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-19001/walltimes.txt,repo,214,e096367a58c0,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-19002/case-stats.json,repo,71461,dd33e7718efb,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-19002/walltimes.txt,repo,214,e6923f4d9aac,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-19005/case-stats.json,repo,72032,b16320b64a70,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-19005/truth.json,repo,1658,cd60b6998dc2,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-19005/walltimes.txt,repo,187,24c96032ce78,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-29001/case-stats.json,repo,70979,36c99b189c0c,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-29001/truth.json,repo,1682,64dc4cbdb765,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-29001/walltimes.txt,repo,184,7eb1b06a81cf,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9001/case-stats.json,repo,67627,be55a30e7dd2,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9001/truth.json,repo,1674,5e5467172cd8,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9001/walltimes.txt,repo,205,df99a053aced,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9002/case-stats.json,repo,71473,cb086ce458de,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9002/truth.json,repo,1670,bb4b53bb61f6,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9002/walltimes.txt,repo,262,356e578a28d6,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9003/case-stats.json,repo,71672,b6d52c137762,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9003/truth.json,repo,1674,0db2bb666a81,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9003/walltimes.txt,repo,262,b33ef9379061,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9004/case-stats.json,repo,71832,a58304bc89ea,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9004/truth.json,repo,1651,a93a14b59e2f,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9004/walltimes.txt,repo,262,8ceef1fbd563,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9005/case-stats.json,repo,72075,04973fb2f866,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9005/truth.json,repo,1658,cd60b6998dc2,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/case-stats/case-9005/walltimes.txt,repo,262,24615872e540,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/deskstar-timeline.txt,repo,6017,4adf1493c32b,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/fig1-posterior-vs-truth.pdf,repo,46514,dd190c15bd06,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/fig1-posterior-vs-truth.png,repo,602536,7488837355c7,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/fig2-monte-carlo-noise.pdf,repo,37379,94387d38e12c,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/fig2-monte-carlo-noise.png,repo,310802,a63723b3ed06,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/fig3-cases-1-and-5-at-3.5M.pdf,repo,39348,444f6b8b5173,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/fig3-cases-1-and-5-at-3.5M.png,repo,551484,b98256c85c7a,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/case_pipeline.sh,repo,2280,0704a8132a98,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/case_pipeline_x5.sh,repo,2283,926ebb767c5a,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/e2e_common.py,repo,2881,aaa0613d9c07,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/e2e_terms.py,repo,7510,b236bee795a1,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/env.sh,repo,1462,39e2815c63bc,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/hist_case.py,repo,1479,f2e17d884bc2,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/infer_case.sh,repo,1894,d9563e6f7fb0,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/infer_case_lowdisk.sh,repo,2318,c0c41c7d82cd,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/infer_case_x5.sh,repo,2205,6a4ee5e7498f,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/make_dummy.py,repo,1391,503db8b59784,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/make_synth.py,repo,4796,5ac4a518694e,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/orderD.sh,repo,2217,217fb529307b,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/parent_check.py,repo,1373,d7bf7670cb6c,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/pick_truth.py,repo,5987,e8f91fd8fd21,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/score_case.py,repo,7556,a1b98f684b3c,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/truth_core.sh,repo,1280,952a36fafe01,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/truth_eof.sh,repo,1066,1b4d6456a24c,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/validate_bfo.py,repo,2178,a5c8dad3c0c8,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/scripts/watch29001.sh,repo,906,3e2c605d2dba,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-smoke-2026-10-19/smoke-cases-700k.csv,repo,59420,612afe12432b,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/README.md,repo,5236,9e006bc35c37,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/build_pool.sh,repo,2327,9492cdc660be,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/calib_driver.sh,repo,3716,0dd413a2f4b0,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/case_pipeline2.sh,repo,3141,dab6e788ab71,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/infer_case_lane.sh,repo,2493,33ab9baad5e8,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/py/aggregate.py,repo,2569,3271628f79f2,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/py/compact_chunk.py,repo,4248,eb5144a92b15,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/py/patch_score_a4.py,repo,1755,bcfefed3c83c,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/py/pick_flight.py,repo,3130,64f33103eeb1,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/py/pick_truth_pool.py,repo,4451,7d25dcf788bc,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/e2e-calibration-staged-2026-10-20/scripts/truth_eof_pool.sh,repo,2401,c7803ef30838,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/README.md,repo,9276,b291d984d910,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/demo/evidence-ledger-demo-attribution.csv,repo,1044,d3f5099fe4e1,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/demo/evidence-ledger-demo-fig1-maps.pdf,repo,130010,a41ffd1ef374,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/demo/evidence-ledger-demo-fig1-maps.png,repo,532192,50c6f3fdaa60,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/demo/evidence-ledger-demo-fig2-accounting.pdf,repo,64397,792095f1f330,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/demo/evidence-ledger-demo-fig2-accounting.png,repo,561427,00166ea230eb,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/demo/evidence-ledger-demo-subsets.csv,repo,12589,7b57fd11be42,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/demo/ledger_demo.py,repo,4085,17012e4ef358,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/evidence-ledger-v32-fig1.pdf,repo,49845,f2fddacf2f9b,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/evidence-ledger-v32-fig1.png,repo,614519,1359d07f974a,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/ledger-arc-masses-v32.npz,repo,292677,69b9330417f1,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/ledger-meta-v32.json,repo,159,eab6ed134841,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/ledger-pairs-v32.csv,repo,8228,d2a045720e64,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/ledger-shapley-v32.csv,repo,8753,b98aacabd0c6,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/ledger-subsets-v32.csv,repo,58365,f46ac30fa26c,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/ledger-tension-v32.csv,repo,16028,ca9e2cfd9db2,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/ledger_v32.py,repo,12535,74904bbd1d3c,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/next-steps/README.md,repo,6436,f14c4a8a84b9,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/next-steps/core-split-indicative.csv,repo,354,18c1ba34e9d3,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/next-steps/evidence-ledger-next-steps.pdf,repo,33255,041181e3850a,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/next-steps/evidence-ledger-next-steps.png,repo,444856,7354fa215fe9,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/next-steps/inputs/calib-cases-hist.tgz,repo,1660114,f853109b00bd,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/next-steps/next_steps.py,repo,6203,81220f11d36d,code,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/next-steps/real-delta-latitude-bins.csv,repo,380,063af6d9c6df,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-ledger-v32-2026-11-03/next-steps/synthetic-cases.csv,repo,4367,28448155b976,output,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-sweep-2026-10-17/evidence-register.md,repo,15136,48fc67cf9aac,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-sweep-2026-10-17/radar-site-ranges-nm.csv,repo,356,2d7b112b44d5,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-sweep-2026-10-17/research-beacons-tpl-simulator-barnacles.md,repo,50113,7e86fadfbcf1,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-sweep-2026-10-17/research-radar-infrasound-ohasisbio.md,repo,56112,6daa0c9f13d8,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-sweep-2026-10-17/research-satellite-imagery-2014.md,repo,37677,bb4f50f84552,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-sweep-2026-10-17/research-surface-search-pod.md,repo,35766,de6e22b917fd,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-sweep-2026-10-17/royer_table5.json,repo,4361,0da72a9ab6c4,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/evidence-sweep-2026-10-17/surface-search-2014-map.png,repo,391650,e7fb7e6f9013,input,yes,exclude,owned by another module; referenced by composer
+claude-science-sep29:Claude Science Project Sep 29/results/hydroacoustics-composition-run-j-evidence.pdf,repo,40627,28a768342617,output,no,exclude,hydroacoustics: live; captured later
+claude-science-sep29:Claude Science Project Sep 29/results/hydroacoustics-composition-run-j-evidence.png,repo,278366,3e07aac5783a,output,no,exclude,hydroacoustics: live; captured later
+claude-science-sep29:Claude Science Project Sep 29/results/hydroacoustics-composition-run-j-limits.pdf,repo,35155,e0f28ca7ad34,output,no,exclude,hydroacoustics: live; captured later
+claude-science-sep29:Claude Science Project Sep 29/results/hydroacoustics-composition-run-j-limits.png,repo,253101,767382938522,output,no,exclude,hydroacoustics: live; captured later
+claude-science-sep29:Claude Science Project Sep 29/results/hydroacoustics-composition-run-j.md,repo,57920,625620e9f318,doc,no,exclude,hydroacoustics: live; captured later
+claude-science-sep29:Claude Science Project Sep 29/results/hydroacoustics-synthetic-composer-test.csv,repo,18458,5cba2861cf71,output,no,exclude,hydroacoustics: live; captured later
+claude-science-sep29:Claude Science Project Sep 29/results/hydroacoustics-synthetic-composer-test.md,repo,4720,69643abf5263,doc,no,exclude,hydroacoustics: live; captured later
+claude-science-sep29:Claude Science Project Sep 29/results/hydroacoustics-synthetic-composer-test.pdf,repo,22691,b9a4578935ee,output,no,exclude,hydroacoustics: live; captured later
+claude-science-sep29:Claude Science Project Sep 29/results/hydroacoustics-synthetic-composer-test.png,repo,133816,c555da3eaa91,output,no,exclude,hydroacoustics: live; captured later
+claude-science-sep29:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,19233,28901a8cd981,doc,yes,include,
+claude-science-sep29:Claude Science Project Sep 29/threads/work-orders/e2e-calibration-protocol-2026-10-19.md,repo,19099,aefce514c6fd,doc,yes,include,
+core/composer:Claude Science Project Sep 29/engine/crates/compose/src/lib.rs,repo,45761,248869eadca8,code,no,exclude,differs from working branch (branch core/composer); history in git
+core/composer:Claude Science Project Sep 29/engine/crates/compose/src/tests.rs,repo,39451,83502cdff419,code,no,exclude,differs from working branch (branch core/composer); history in git
+core/composer:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,5302,8308c4c004f3,doc,no,exclude,differs from working branch (branch core/composer); history in git
+core/composer-pass0:Claude Science Project Sep 29/engine/crates/compose/examples/pass0.rs,repo,20705,2876dface13a,code,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/engine/crates/compose/src/lib.rs,repo,45761,248869eadca8,code,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/engine/crates/compose/src/tests.rs,repo,39451,83502cdff419,code,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b.md,repo,20522,9a9b3c3bafda,doc,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b/coverage-ess.csv,repo,49511,b44326cd61e0,output,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b/families.csv,repo,28260,929c11c57c57,output,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig1-impact-latitude.pdf,repo,43445,348f1faf7df2,output,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig2-impact-regions.pdf,repo,1494656,a3beacccaff4,output,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig3-tension-and-ess.pdf,repo,37325,f3e1dfde37eb,output,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b/fig4-families.pdf,repo,32124,7bcd2e618199,output,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b/interface-gaps.csv,repo,7719,af49255b9265,output,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b/pass0-results.json,repo,92582,a06497560fb6,output,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0-next-run-b/products-per-stratum.csv,repo,47266,fc40e05567a3,output,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0/report.py,repo,25170,7ecc949dd48e,code,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0/run_pass0.sh,repo,1001,a9872b7be8f6,code,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/results/composer-pass0/summarise_stratum.py,repo,9685,a406707b9044,code,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass0:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch core/composer-pass0); history in git
+core/composer-pass1-runc:Claude Science Project Sep 29/results/composer-pass1-run-c.md,repo,34091,1190d69cc3a2,doc,no,exclude,differs from working branch (branch core/composer-pass1-runc); history in git
+core/composer-pass1-runc:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch core/composer-pass1-runc); history in git
+core/composer-pass1:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch core/composer-pass1); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j.md,repo,50653,9196f8d1de67,doc,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/bands-1deg-mixture.csv,repo,241700,d61cec359262,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/compose_views.py,repo,21236,7aa93b65befe,code,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/coverage-ess.csv,repo,26177,1c70bc305ca1,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/disagreement-influence.csv,repo,273444,d7eb35c4349c,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/fig1-evidence-alone-along-arc.pdf,repo,43315,d8a3ec3b717d,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/fig1-evidence-alone-along-arc.png,repo,365159,ccfc48e8c9cd,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/fig2-disagreement-influence.pdf,repo,34656,69dd759fe107,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/fig2-disagreement-influence.png,repo,220213,378b793805f0,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/fig3-hpd-map-core-vs-all.pdf,repo,63988,20919ea13dc5,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/fig3-hpd-map-core-vs-all.png,repo,244139,214d49f1253a,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/modes.csv,repo,256307,ab9af2218e29,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/note-tables.md,repo,30445,55f20dc2d8d9,doc,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/pleiades-odds-factors.csv,repo,1393,f50df9a74fe5,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/products.csv,repo,481157,80764a766aa0,output,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/reduce_seed_views.py,repo,13861,5c4f13501ee8,code,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/report_figures.py,repo,15877,79865e217532,code,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/report_note_tables.py,repo,9261,cb5024c8efec,code,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/report_tables.py,repo,8997,eccaecf462bf,code,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/run_all.sh,repo,896,14ca1a2da4cd,code,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/results/composer-views-run-j/views_common.py,repo,5662,2e6d65a4e730,code,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,17124,a5b2f75b978a,doc,no,exclude,differs from working branch (branch core/composer-views-run-j); history in git
+core/composer-views-run-j-oi:Claude Science Project Sep 29/results/composer-views-run-j/views_common.py,repo,5662,2e6d65a4e730,code,no,exclude,differs from working branch (branch core/composer-views-run-j-oi); history in git
+core/composer-views-run-j-oi:Claude Science Project Sep 29/results/evidence-sweep-2026-10-17/research-radar-infrasound-ohasisbio.md,repo,56063,6ad2d701bfac,input,yes,exclude,owned by another module; referenced by composer
+core/composer-views-run-j-oi:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,17124,a5b2f75b978a,doc,no,exclude,differs from working branch (branch core/composer-views-run-j-oi); history in git
+core/ocean-transport:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch core/ocean-transport); history in git
+core-request21:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch core-request21); history in git
+core-tau-h:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch core-tau-h); history in git
+hypothesis/debris-drift:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch hypothesis/debris-drift); history in git
+hypothesis/debris-drift-smoke-wide:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch hypothesis/debris-drift-smoke-wide); history in git
+hypothesis/end-of-flight:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch hypothesis/end-of-flight); history in git
+hypothesis/hydroacoustics:Claude Science Project Sep 29/engine/crates/compose/src/lib.rs,repo,45761,248869eadca8,code,no,exclude,differs from working branch (branch hypothesis/hydroacoustics); history in git
+hypothesis/hydroacoustics:Claude Science Project Sep 29/engine/crates/compose/src/tests.rs,repo,39451,83502cdff419,code,no,exclude,differs from working branch (branch hypothesis/hydroacoustics); history in git
+hypothesis/hydroacoustics:Claude Science Project Sep 29/results/hydroacoustics-synthetic-composer-test.md,repo,3943,57a49f9c7304,doc,no,exclude,hydroacoustics: live; captured later
+hypothesis/hydroacoustics:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch hypothesis/hydroacoustics); history in git
+hypothesis/pleiades:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,10141,79e6124153df,doc,no,exclude,differs from working branch (branch hypothesis/pleiades); history in git
+hypothesis/seabed-search:Claude Science Project Sep 29/engine/crates/compose/src/lib.rs,repo,45761,248869eadca8,code,no,exclude,differs from working branch (branch hypothesis/seabed-search); history in git
+hypothesis/seabed-search:Claude Science Project Sep 29/engine/crates/compose/src/tests.rs,repo,39451,83502cdff419,code,no,exclude,differs from working branch (branch hypothesis/seabed-search); history in git
+hypothesis/seabed-search:Claude Science Project Sep 29/results/hydroacoustics-synthetic-composer-test.md,repo,3943,57a49f9c7304,doc,no,exclude,hydroacoustics: live; captured later
+hypothesis/seabed-search:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,7399,faf8623b5188,doc,no,exclude,differs from working branch (branch hypothesis/seabed-search); history in git
+hypothesis/settling:Claude Science Project Sep 29/engine/crates/compose/src/lib.rs,repo,45761,248869eadca8,code,no,exclude,differs from working branch (branch hypothesis/settling); history in git
+hypothesis/settling:Claude Science Project Sep 29/engine/crates/compose/src/tests.rs,repo,39451,83502cdff419,code,no,exclude,differs from working branch (branch hypothesis/settling); history in git
+hypothesis/settling:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,7399,faf8623b5188,doc,no,exclude,differs from working branch (branch hypothesis/settling); history in git
+registry/project:Claude Science Project Sep 29/coordination/COMPOSER.md,repo,12220,8b1976863737,doc,no,exclude,differs from working branch (branch registry/project); history in git
+registry/project:Claude Science Project Sep 29/registry/modules/composer/REGISTRY.json,repo,53911,dc6a090f9e38,doc,no,exclude,differs from working branch (branch registry/project); history in git
+registry/project:Claude Science Project Sep 29/registry/modules/composer/entries.yaml,repo,39202,7455d8140eed,doc,no,exclude,differs from working branch (branch registry/project); history in git
+registry/project:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.note.coordination-composer_md.tsv.gz,repo,191,fb96e3d625c8,doc,no,exclude,differs from working branch (branch registry/project); history in git
+registry/project:Claude Science Project Sep 29/registry/modules/composer/manifests/composer.note.threads-master-prompts-composer_md.tsv.gz,repo,204,31af2181a588,doc,no,exclude,differs from working branch (branch registry/project); history in git
+registry/project:Claude Science Project Sep 29/threads/master-prompts/composer.md,repo,18382,5f745704264a,doc,no,exclude,differs from working branch (branch registry/project); history in git
+/Users/pete/Downloads/mh370-exchange/composer/.DS_Store,Mac,8196,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/READY,Mac,86,3e1cc9d912e54d1baac18de7a77a957000db8573302e1aca69693add76cbdd90,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/BIN.sha256,Mac,108,299c7b80c3e288c76dc33a5f6fbfc4816c73edbf9707bddb7b12fb65ae679cbe,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/fig2-monte-carlo-noise.pdf,Mac,37379,9ed4febc2f0e4b2e2f7b45ee4281513316f5fff53d2c6b96bf967a58bae9874f,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/fig2-monte-carlo-noise.png,Mac,310802,a8cc559a32992351410ec5b3cde143d265c9631f66774039cc768c8404c38e7e,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/e2e-calibration-protocol-2026-10-19.md,Mac,16499,3358edcd2f2251088d0641b4218e427f14657c7d5a8409167186e0d5a93a6921,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/README.md,Mac,19697,6e1ef080fad9cc24245a0feb85651a1e432e54357fd6bc5f4de100863427efb8,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/fig1-posterior-vs-truth.pdf,Mac,46514,b21a6d2ce5572edc0acb2c69ff2fd82270054d77f9be5602c8581e03507c5a60,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/fig1-posterior-vs-truth.png,Mac,602536,707d7a2ee729ed267b1fcf5aec2e4c197e08e007c21a33af03d2c699ab6b0dad,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/deskstar-timeline.txt,Mac,6017,597d6a430af55d1395e95581e24787bb06b6ef2fb20577a6476a974dadb14938,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/smoke-cases-700k.csv,Mac,59420,c7b1c0c16313012d319ad53534e8acd5f45bca08b01c85adb8477da941814036,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/SHA256SUMS,Mac,5399,not in SHA256SUMS,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/fig3-cases-1-and-5-at-3.5M.png,Mac,551484,aa784741454904e7821c32f2d59465cef8703d38d6b00246fa32c19db608a763,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/fig3-cases-1-and-5-at-3.5M.pdf,Mac,39348,327d9376b9c913a9c6d3bccb416d2d9746b118460d00438593eb9660f3a3bda0,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-19001/case-stats.json,Mac,71141,d464fa3a8f7adc1da6e79396ccb6b8ac776a9b139e68f27fc0786ac508d8afa7,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-19001/walltimes.txt,Mac,214,56977744c198101177a889bdb3f7c1687f36e9a9945e469a98de62def84003bf,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-29001/case-stats.json,Mac,70979,fa438f8f84874205f992dd38c460d62ebaa3ca2e212cd60b9734bfbe77469d98,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-29001/truth.json,Mac,1682,03508613cf50f4f94cce68cc6da1c14633b1f58e7644474b0102154c9256013e,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-29001/walltimes.txt,Mac,184,11226b69c460fa269cc6460d6fe8a86229e97744c4673f47ff33aa0406f88df9,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9001/case-stats.json,Mac,67627,48b56c405b11fcc4ba08a0211573811bf8cecfaf7b35989226a39a4b98071893,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9001/truth.json,Mac,1674,79ea5258bd5b2255d1280f43403588a7e6ca75bd9d1e76cd6d2384ad722d3516,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9001/walltimes.txt,Mac,205,6f4d820f08eb448390aae59c3c117035e7631b55c76f23073c46a401a0c7f04c,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-19005/case-stats.json,Mac,72032,1ded08a50cea51f6736185a83aa2a755f0e2e92f007ea5a65fc572bf7c95c172,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-19005/truth.json,Mac,1658,e594d19a998a99fc0d4496dc49b8812ed781acb1c5eaf65360646115aef00869,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-19005/walltimes.txt,Mac,187,e887f8d7297e6080126fce0337c8c49b72a3dd7be90c0e40653414511341f112,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-19002/case-stats.json,Mac,71461,ab6f5630f27f5e0f2c11a5ae88350d12a69fad4537b41c2389479674705d0a03,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-19002/walltimes.txt,Mac,214,824dd9231ae385cc1971d4492edb9a4d9200c24636aa0b40e9973d6defa0678b,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9005/case-stats.json,Mac,72075,00a3e56f849242887824e1f8623daebabd3bb7e23b4a09b771b58d5c40f0fe16,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9005/truth.json,Mac,1658,e594d19a998a99fc0d4496dc49b8812ed781acb1c5eaf65360646115aef00869,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9005/walltimes.txt,Mac,262,6926bf14b29a27b04551385c84e4a0c1ec71e3c2623c2f12316eb00652b9d549,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9002/case-stats.json,Mac,71473,8c7d318e130c6e8b901244ef4d201216d0fb202c48fecb4996e7e8f3f4504d67,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9002/truth.json,Mac,1670,ce066313b81ae1d9abc481df12cd386b554ad2838dc644c5f5f3d1144e227ffb,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9002/walltimes.txt,Mac,262,90842f10c8b2a0e87afc900bfdd6c65130d57607cc8159557c5346d93511fd1e,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9003/case-stats.json,Mac,71672,f4d109f4b979861ae308fb75dbe25dbcc951a8a43924158f0d5dde17c9888c05,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9003/truth.json,Mac,1674,6d59f5a048a73594e0541b4be55f9d4ad737a37a1c31b6f56484105d1488720b,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9003/walltimes.txt,Mac,262,ae08486d634d0b3881cd5f00cedb305951177dc5c562207b29ecd37ece604249,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9004/case-stats.json,Mac,71832,cc68e6e3d358eca60d4103f44a9cdfef622303b71b662e37eac15f8237931fbd,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9004/truth.json,Mac,1651,0a27cef4b916ae6f052ba74468d27f2d11e71b126fa07e6529f796c416250940,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/case-stats/case-9004/walltimes.txt,Mac,262,1733afdc9161d5afdc44af7408838fa62e9e7e5d08556113d0700e45c0f7121a,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/case_pipeline.sh,Mac,2280,fcb8820357a510c6cdeb01b4083b44b3700af7aea93613e44f8bf2c1042baca6,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/case_pipeline_x5.sh,Mac,2283,b771e822011f673b05b47a3a42ed8599b4b2919b1cbe520bc6648c91ee02b88b,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/infer_case_x5.sh,Mac,2205,9db82cc73746a8d1f696de595b9ec932f6db0e8c01aadab757975da3bae18eb5,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/infer_case_lowdisk.sh,Mac,2318,cd84d6f965b3205a3e6abcbb056d81d38b20746656169fbe19cd6178cb710142,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/make_dummy.py,Mac,1391,f71ceb30b895509afca108f792112a6f039dd2749c1702ef1d0fcabd65900f2f,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/validate_bfo.py,Mac,2178,4dd24a940c5c869a679227837c7ecdd0c2efa56f287ec9cc22daa588773874b7,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/score_case.py,Mac,7556,8ce55d4c6f5a4218c89aefda5d2f2e0d2235084568006a669bbc12c6730ffcbf,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/e2e_common.py,Mac,2881,96e9f81cf9737f47e1c59cc5356c59bb1f43fb3ec224dbba0946c73357ee836c,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/orderD.sh,Mac,2217,f1cd04f74cacd8385fd73f8f13a7cccff570ad5fc7e2fed22dd6bee92b0061ee,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/infer_case.sh,Mac,1894,a5273d8bb6b380e051e913c3058d77fd34b488e8a2fac8e1a639297456a83e14,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/hist_case.py,Mac,1479,2c876888abb780b14849ec6ca8dabdb73588e92b59ac29f17063eb1bddcd19dd,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/parent_check.py,Mac,1373,9eb8f9d831f3d2d7eaa9e9b9bd3830792a9beaa784174d4737b326f1cca86c93,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/e2e_terms.py,Mac,7510,f5fdaea98e25b3ece8e8240ae4453e0c862971f07ab280c61f1975292cb55552,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/truth_core.sh,Mac,1280,cd77a1f2c32febc04d632bfb02f0b78ab73170584d7d2aa0b405a18c8571eb03,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/make_synth.py,Mac,4796,3c981015b9abe3419032041d628904640df8f005036cec816764d8cf36f6b1c6,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/watch29001.sh,Mac,906,3f6229a6ae1209ec7ca864bd691cf93d6059d3b621b077ce48943bc484106201,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/env.sh,Mac,1462,91d9740a8995e5515ef1aeced073865da1a579d7105007c83f456f17195c6aeb,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/truth_eof.sh,Mac,1066,edf2757fefd789bd49609d8b3fe76bb8e91c449172611df0941057539462d990,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-20-orderD/scripts/pick_truth.py,Mac,5987,4c137bd03ce80a8b5c990a936ed82cf1d50690de0210e1a59a6eda00491b5b9f,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/READY,Mac,70,6541b06833ff08cd71c9fef07e155df6bbb3752293dd67c9f5b8c9f6c30fe5fb,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/BIN.sha256,Mac,108,299c7b80c3e288c76dc33a5f6fbfc4816c73edbf9707bddb7b12fb65ae679cbe,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/fig2-monte-carlo-noise.pdf,Mac,30491,8c87c2888764f15a780f0cf55e98d55bdfb3f4e4298a81ad29c4828f9337e3ae,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/fig2-monte-carlo-noise.png,Mac,263981,3c626b2e9afb1859bd396ab5759efda0833085a02a5b4a3dd2ab0b90cb677368,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/e2e-calibration-protocol-2026-10-19.md,Mac,15899,2277e292e23ab7f726f9e3a78005726912a8370d4f0cf6d20d40fff0c2854049,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/README.md,Mac,14677,7ba1d94294d00f8871e8039da3f1c198c136150ccb92d0c2d19e72aaf6dc68f7,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/fig1-posterior-vs-truth.pdf,Mac,46514,b21a6d2ce5572edc0acb2c69ff2fd82270054d77f9be5602c8581e03507c5a60,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/fig1-posterior-vs-truth.png,Mac,602536,707d7a2ee729ed267b1fcf5aec2e4c197e08e007c21a33af03d2c699ab6b0dad,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/deskstar-timeline.txt,Mac,6017,597d6a430af55d1395e95581e24787bb06b6ef2fb20577a6476a974dadb14938,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/smoke-cases-700k.csv,Mac,59420,c7b1c0c16313012d319ad53534e8acd5f45bca08b01c85adb8477da941814036,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/SHA256SUMS,Mac,4213,not in SHA256SUMS,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-19001/case-stats.json,Mac,71141,d464fa3a8f7adc1da6e79396ccb6b8ac776a9b139e68f27fc0786ac508d8afa7,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-19001/walltimes.txt,Mac,214,56977744c198101177a889bdb3f7c1687f36e9a9945e469a98de62def84003bf,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9001/case-stats.json,Mac,67627,48b56c405b11fcc4ba08a0211573811bf8cecfaf7b35989226a39a4b98071893,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9001/truth.json,Mac,1674,79ea5258bd5b2255d1280f43403588a7e6ca75bd9d1e76cd6d2384ad722d3516,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9001/walltimes.txt,Mac,205,6f4d820f08eb448390aae59c3c117035e7631b55c76f23073c46a401a0c7f04c,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-19002/case-stats.json,Mac,71461,ab6f5630f27f5e0f2c11a5ae88350d12a69fad4537b41c2389479674705d0a03,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-19002/walltimes.txt,Mac,214,824dd9231ae385cc1971d4492edb9a4d9200c24636aa0b40e9973d6defa0678b,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9005/case-stats.json,Mac,72075,00a3e56f849242887824e1f8623daebabd3bb7e23b4a09b771b58d5c40f0fe16,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9005/truth.json,Mac,1658,e594d19a998a99fc0d4496dc49b8812ed781acb1c5eaf65360646115aef00869,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9005/walltimes.txt,Mac,262,6926bf14b29a27b04551385c84e4a0c1ec71e3c2623c2f12316eb00652b9d549,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9002/case-stats.json,Mac,71473,8c7d318e130c6e8b901244ef4d201216d0fb202c48fecb4996e7e8f3f4504d67,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9002/truth.json,Mac,1670,ce066313b81ae1d9abc481df12cd386b554ad2838dc644c5f5f3d1144e227ffb,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9002/walltimes.txt,Mac,262,90842f10c8b2a0e87afc900bfdd6c65130d57607cc8159557c5346d93511fd1e,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9003/case-stats.json,Mac,71672,f4d109f4b979861ae308fb75dbe25dbcc951a8a43924158f0d5dde17c9888c05,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9003/truth.json,Mac,1674,6d59f5a048a73594e0541b4be55f9d4ad737a37a1c31b6f56484105d1488720b,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9003/walltimes.txt,Mac,262,ae08486d634d0b3881cd5f00cedb305951177dc5c562207b29ecd37ece604249,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9004/case-stats.json,Mac,71832,cc68e6e3d358eca60d4103f44a9cdfef622303b71b662e37eac15f8237931fbd,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9004/truth.json,Mac,1651,0a27cef4b916ae6f052ba74468d27f2d11e71b126fa07e6529f796c416250940,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/case-stats/case-9004/walltimes.txt,Mac,262,1733afdc9161d5afdc44af7408838fa62e9e7e5d08556113d0700e45c0f7121a,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/case_pipeline.sh,Mac,2280,fcb8820357a510c6cdeb01b4083b44b3700af7aea93613e44f8bf2c1042baca6,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/case_pipeline_x5.sh,Mac,2283,b771e822011f673b05b47a3a42ed8599b4b2919b1cbe520bc6648c91ee02b88b,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/infer_case_x5.sh,Mac,2205,9db82cc73746a8d1f696de595b9ec932f6db0e8c01aadab757975da3bae18eb5,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/make_dummy.py,Mac,1391,f71ceb30b895509afca108f792112a6f039dd2749c1702ef1d0fcabd65900f2f,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/validate_bfo.py,Mac,2178,4dd24a940c5c869a679227837c7ecdd0c2efa56f287ec9cc22daa588773874b7,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/score_case.py,Mac,7198,48231552535655abf56bc2df0e922c5d1fbe9a9d12a50ee55d5276e3ffc31b18,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/e2e_common.py,Mac,2881,96e9f81cf9737f47e1c59cc5356c59bb1f43fb3ec224dbba0946c73357ee836c,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/infer_case.sh,Mac,1894,a5273d8bb6b380e051e913c3058d77fd34b488e8a2fac8e1a639297456a83e14,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/hist_case.py,Mac,1479,2c876888abb780b14849ec6ca8dabdb73588e92b59ac29f17063eb1bddcd19dd,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/e2e_terms.py,Mac,7510,f5fdaea98e25b3ece8e8240ae4453e0c862971f07ab280c61f1975292cb55552,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/truth_core.sh,Mac,1280,cd77a1f2c32febc04d632bfb02f0b78ab73170584d7d2aa0b405a18c8571eb03,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/make_synth.py,Mac,4796,3c981015b9abe3419032041d628904640df8f005036cec816764d8cf36f6b1c6,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/env.sh,Mac,1462,91d9740a8995e5515ef1aeced073865da1a579d7105007c83f456f17195c6aeb,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/truth_eof.sh,Mac,1066,edf2757fefd789bd49609d8b3fe76bb8e91c449172611df0941057539462d990,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/e2e-calibration-smoke-2026-10-19/scripts/pick_truth.py,Mac,5987,4c137bd03ce80a8b5c990a936ed82cf1d50690de0210e1a59a6eda00491b5b9f,code,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/READY,Mac,56,not in SHA256SUMS,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/fig1-seabed-hpd-by-0019-treatment-v3.1.png,Mac,425232,ec9b39919809b6139df4e37d4fd1e194c1482e8a1f9ca0b81645f144f6c5903b,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/fig1-seabed-hpd-by-0019-treatment-v3.1.pdf,Mac,42334,6014ad93844c4d62834f1b0770652fcbfb042358a3965cf64ac91943f0b93e74,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/compare-v2-v3.csv,Mac,4871,b9163e567369255093dcba4f65ad63430e87313a38a4a03649e5d6ad785eb78b,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/compare-v3-v3.1.csv,Mac,30568,56f2fe2f4502e4fcf185dd4f0606a3b53ae823a00424e2d29097d0095a7530d3,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/note-tables-v3.md,Mac,28099,6d4660a7d7c47ca541cf479647863ff8646ddee4d4231824cdd5a92dff1c09db,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/view-a-i-v3.npz,Mac,346475,51a963d0de39c77ea996b690a51b2a9f17e98a7ec768ade95f6a70949b2baf27,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/maps-v3.npz,Mac,773028,a592ce05981b823e8568799a7ce9f6463618d5f2603bbcf51091c9a1860b205d,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/views-v3-run-j.json,Mac,7914869,5899a60967a67a30a4d3104f5b9a2bb60fc81cd7b7dc494f679b8192c0cc5761,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/fig2-waypoints-vs-free-flight-v3.1.pdf,Mac,109321,82681eb8cb4b077d52cbeaf4d55d81d85342651e0ac07ed1cdc5b8b4cb5def42,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/fig3-search-model-sensitivity-v3.1.pdf,Mac,61453,ff59c16f3677aa753ce1c93cd1e43dd04765a7ecbc85bc541a2b1a96c23ab285,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/fig3-search-model-sensitivity-v3.1.png,Mac,638753,be20c7d2e7483bb63fef613ff29aa6b12485b5b04b5c4e1947f75aaf47321fa8,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/pdf01-v3.npz,Mac,15544596,34ea12ac8980e290a39bf3b117cc175b2db604fd3716e903f5de64636253c4a7,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/fig2-waypoints-vs-free-flight-v3.1.png,Mac,526894,eab10ea501cc093280e3e717b7d19042fd47ae7060beb539be349a86da129645,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/README.md,Mac,874,7353da48c9c0ef89766d274c9ec5928f25733ec1465fe75ae8e1d241614b64d7,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/fig4-evidence-alone-and-influence-v3.1.png,Mac,465802,e1d3248e8f16d1a540b363b23059e9bdde84181119525aac3b11b4e8fa3bfb78,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/fig4-evidence-alone-and-influence-v3.1.pdf,Mac,107377,dac5af325c77581b0f3371dfa50e7a2e7d8fecc237d9c7ae08ec50fa1519b812,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/sensitivity-v3.csv,Mac,21231,f0728d758f0188a64dd06d5845eea66e6ed9da780516ab67903f29c7b3df144d,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/products-v3.csv,Mac,1435216,6b1371db39113c6550266196fc7fc49c5d4378b44b90f9627a793adfbd6caa50,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/results-note.md,Mac,45347,335751ccfcbdc28d9dc0204e60c142f00a852ff2ef397d84f90b860e0dbc9886,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/pleiades-odds-v3.csv,Mac,572,a627f9fdc59b90e10c364ce212d455c46c0567c3119a9efe163c01806fb17e22,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/SHA256SUMS,Mac,1972,not in SHA256SUMS,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/compose.log,Mac,2469,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.1/influence-v3.csv,Mac,69997,75a9a1d05f4da7aabc9275619d5e3f0cedd919fc08229364070ea717a5037e61,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/READY,Mac,70,not in SHA256SUMS,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/maps-v3.npz,Mac,1042754,660ffba3be01d4bbc70148c2baaf00e7f3c5588c29be987b7b66759fc0444984,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/headline-australia-v3.2.csv,Mac,12941,1580b5b8d6a323559b70418269d3cdbf051298be3526ce9ef01ba6e9c1d522f1,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/views-v3-run-j.json,Mac,8695845,079716ebdb096da7fb161dd315e601a09132aaf324b26622e3ea65f4cb8f1a6d,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/fig1-seabed-hpd-with-australian-non-finds-reconstructed-level-0.5.pdf,Mac,43246,19233b5a7a0b1b44404d3701a84352a2ea91f0a6b6f0b81bd2f34a43d3c2fbda,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/fig1-seabed-hpd-with-australian-non-finds-reconstructed-level-0.5.png,Mac,488625,f030c996a53c9fa638a3ddb32ab83eaabb0de15ec7a2bed1a441ec2a3ba60d08,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/pdf01-v3.npz,Mac,18233787,f1c2584f8280bef671d8817e940603a11cde79e43df43d5663d82ecd74f691d0,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/README.md,Mac,9111,d3f1985e32401eaed5d8a268d2b89a8eee9a8a495673102d4e4b363922459970,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/maps-australia-v3.2.npz,Mac,217959,de71b62f2a30ecde6650f8a45c6f0e70039bcb881005c6fc61b56713af40a3df,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/headline-australia-v3.2.md,Mac,6004,1924f1a330663a144bfff236b3781bdfa790d8babbda099dfbedd44024c044f3,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/fig1-seabed-hpd-with-australian-non-finds-measured.png,Mac,437026,a9a1947cb39b4a26829d0b9a803609d53fc2a1b45621cbcc56880b2941da6a50,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/fig1-seabed-hpd-with-australian-non-finds-measured.pdf,Mac,42492,56b97ba8244ebda43cf795566d44525cdf2e8896b20c822dd675dd3b22149c32,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/SHA256SUMS,Mac,1132,not in SHA256SUMS,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2-australia/compose.log,Mac,2391,not in SHA256SUMS,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/products.csv,Mac,754626,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/view-a-i.npz,Mac,141466,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/bands-1deg-mixture.csv,Mac,362137,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/coverage-ess.csv,Mac,34415,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/pdf01-mix.npz,Mac,6235363,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/disagreement-influence.csv,Mac,426557,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/maps-D0-mix.npz,Mac,365065,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/not-computed.csv,Mac,2104,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/modes.csv,Mac,371155,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/fig2-disagreement-influence.png,Mac,253367,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/fig3-hpd-map-core-vs-all.png,Mac,309974,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/fig1-evidence-alone-along-arc.pdf,Mac,44528,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/fig2-disagreement-influence.pdf,Mac,36270,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/fig1-evidence-alone-along-arc.png,Mac,402276,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/fig3-hpd-map-core-vs-all.pdf,Mac,98711,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/arc-line.npz,Mac,16128,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/views-run-j.json,Mac,10813163,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/pleiades-odds-factors.csv,Mac,852,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/tests-8-9.json,Mac,3191,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/note-tables.md,Mac,44047,not in SHA256SUMS,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/excl-oi-v1/products.csv,Mac,481157,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/excl-oi-v1/bands-1deg-mixture.csv,Mac,241700,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/excl-oi-v1/coverage-ess.csv,Mac,26177,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/excl-oi-v1/disagreement-influence.csv,Mac,273444,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/excl-oi-v1/not-computed.csv,Mac,2104,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/excl-oi-v1/modes.csv,Mac,256307,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/excl-oi-v1/views-run-j.json,Mac,7012341,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/excl-oi-v1/pleiades-odds-factors.csv,Mac,1393,not in SHA256SUMS,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/excl-oi-v1/note-tables.md,Mac,30445,not in SHA256SUMS,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v4-run_all.log,Mac,10219,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arc-r.npz,Mac,387394,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5-run.log,Mac,34530,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/nodes.npz,Mac,77842,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6-run_all.log,Mac,34604,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_7.npz,Mac,39133457,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_13.npz,Mac,41297030,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_17.npz,Mac,40284617,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_16.npz,Mac,37292430,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_12.npz,Mac,43673077,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_6.npz,Mac,36619896,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_4.npz,Mac,40188137,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_10.npz,Mac,38066343,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_14.npz,Mac,39067298,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_15.npz,Mac,37530187,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_11.npz,Mac,39509844,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_5.npz,Mac,40369422,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_1.npz,Mac,38655770,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_15.npz,Mac,41819693,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_11.npz,Mac,39598855,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_10.npz,Mac,38413581,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_14.npz,Mac,43119771,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_2.npz,Mac,39266505,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_16.npz,Mac,40922714,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_12.npz,Mac,37940782,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_9.npz,Mac,38210473,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_8.npz,Mac,39252741,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_13.npz,Mac,41369009,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_3.npz,Mac,38971176,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_11.npz,Mac,42441389,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_9.npz,Mac,39323127,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/both_run-j-waypoints_3.npz,Mac,33291602,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_6.npz,Mac,40854666,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_7.npz,Mac,39433384,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/both_run-j-waypoints_2.npz,Mac,34983837,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_8.npz,Mac,39527165,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_10.npz,Mac,41860275,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_12.npz,Mac,40690944,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_5.npz,Mac,41439361,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_4.npz,Mac,40354099,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/both_run-j-waypoints_1.npz,Mac,31444705,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_13.npz,Mac,44737983,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_17.npz,Mac,41292672,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/both_run-j-waypoints_5.npz,Mac,33295936,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_1.npz,Mac,38108700,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/both_run-j-waypoints_4.npz,Mac,33306354,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_16.npz,Mac,42126631,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_14.npz,Mac,41399871,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/both_run-j-waypoints_6.npz,Mac,33617580,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_3.npz,Mac,42384969,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_2.npz,Mac,41955387,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/both_run-j-waypoints_7.npz,Mac,32958294,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_15.npz,Mac,40162981,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_24.npz,Mac,39336228,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_18.npz,Mac,39314240,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_1.npz,Mac,39286319,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_19.npz,Mac,39248359,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_3.npz,Mac,37090151,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/both_run-j-waypoints_8.npz,Mac,32258499,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_2.npz,Mac,40363513,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_22.npz,Mac,39495936,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_6.npz,Mac,38101367,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_9.npz,Mac,39028334,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_8.npz,Mac,38727027,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_7.npz,Mac,38142819,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_23.npz,Mac,41887793,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_21.npz,Mac,40576134,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_5.npz,Mac,37186408,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_4.npz,Mac,38064426,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-waypoints_20.npz,Mac,40240192,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_5.npz,Mac,44000213,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_14.npz,Mac,39506957,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_15.npz,Mac,38831103,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_4.npz,Mac,38725194,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_6.npz,Mac,38936182,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_7.npz,Mac,39980782,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_16.npz,Mac,37877596,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_8.npz,Mac,39687479,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_18.npz,Mac,39140246,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_12.npz,Mac,38096740,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_3.npz,Mac,40341641,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_2.npz,Mac,42401697,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_13.npz,Mac,39387975,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-free_9.npz,Mac,38403497,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_11.npz,Mac,38044401,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-descent-climb_10.npz,Mac,39969568,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v6/prod_run-j-repro-radar_1.npz,Mac,39996726,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_7.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_13.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_17.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_16.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_12.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_6.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_4.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_10.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_14.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_15.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_11.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_5.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_1.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_15.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_11.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_10.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_14.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_2.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_16.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_12.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_9.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_8.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_13.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_3.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_11.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_9.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/both_run-j-waypoints_3.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_6.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_7.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/both_run-j-waypoints_2.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_8.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_10.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_12.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_5.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_4.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/both_run-j-waypoints_1.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_13.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_17.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/both_run-j-waypoints_5.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_1.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/both_run-j-waypoints_4.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_16.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_14.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/both_run-j-waypoints_6.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_3.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_2.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/both_run-j-waypoints_7.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_15.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_24.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_18.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_1.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_19.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_3.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/both_run-j-waypoints_8.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_2.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_22.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_6.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_9.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_8.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_7.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_23.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_21.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_5.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_4.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-waypoints_20.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_5.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_14.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_15.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_4.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_6.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_7.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_16.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_8.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_18.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_12.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_3.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_2.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_13.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-free_9.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_11.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-descent-climb_10.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/arcq/prod_run-j-repro-radar_1.npz,Mac,348930,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_7.npz,Mac,25049273,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_13.npz,Mac,26530815,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_17.npz,Mac,25841454,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_16.npz,Mac,23797293,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_12.npz,Mac,28161252,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_6.npz,Mac,23334116,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_4.npz,Mac,25774674,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_10.npz,Mac,24340265,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_14.npz,Mac,25003873,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_15.npz,Mac,23951189,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_11.npz,Mac,25320315,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_5.npz,Mac,25904560,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_1.npz,Mac,24722359,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_15.npz,Mac,26924283,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_11.npz,Mac,25346597,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_10.npz,Mac,24559001,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_14.npz,Mac,27791644,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_2.npz,Mac,25151687,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_16.npz,Mac,26296919,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_12.npz,Mac,24232339,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_9.npz,Mac,24411775,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_8.npz,Mac,25146736,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_13.npz,Mac,26580966,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_3.npz,Mac,24926676,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_11.npz,Mac,27414335,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_9.npz,Mac,25167277,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/both_run-j-waypoints_3.npz,Mac,21075616,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_6.npz,Mac,26323087,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_7.npz,Mac,25358749,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/both_run-j-waypoints_2.npz,Mac,22255643,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_8.npz,Mac,25343042,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_10.npz,Mac,26991111,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_12.npz,Mac,26213191,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_5.npz,Mac,26732867,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_4.npz,Mac,25979879,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/both_run-j-waypoints_1.npz,Mac,19861501,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_13.npz,Mac,28992221,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_17.npz,Mac,26634043,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/both_run-j-waypoints_5.npz,Mac,21097126,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_1.npz,Mac,24473650,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/both_run-j-waypoints_4.npz,Mac,21095094,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_16.npz,Mac,27215594,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_14.npz,Mac,26706505,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/both_run-j-waypoints_6.npz,Mac,21315956,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_3.npz,Mac,27361095,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_2.npz,Mac,27085051,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/both_run-j-waypoints_7.npz,Mac,20848010,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_15.npz,Mac,25864180,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_24.npz,Mac,25308494,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_18.npz,Mac,25290549,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_1.npz,Mac,25161145,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_19.npz,Mac,25226664,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_3.npz,Mac,23695261,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/both_run-j-waypoints_8.npz,Mac,20320557,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_2.npz,Mac,25875805,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_22.npz,Mac,25376403,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_6.npz,Mac,24346956,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_9.npz,Mac,25083778,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_8.npz,Mac,24828023,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_7.npz,Mac,24367662,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_23.npz,Mac,27037960,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_21.npz,Mac,26131992,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_5.npz,Mac,23716272,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_4.npz,Mac,24298852,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-waypoints_20.npz,Mac,25873073,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_5.npz,Mac,28383964,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_14.npz,Mac,25309020,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_15.npz,Mac,24834471,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_4.npz,Mac,24773123,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_6.npz,Mac,24925450,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_7.npz,Mac,25632555,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_16.npz,Mac,24187125,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_8.npz,Mac,25442079,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_18.npz,Mac,25053243,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_12.npz,Mac,24340057,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_3.npz,Mac,25872209,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_2.npz,Mac,27280212,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_13.npz,Mac,25230412,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-free_9.npz,Mac,24556704,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_11.npz,Mac,24300827,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-descent-climb_10.npz,Mac,25630011,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views/work/v5/prod_run-j-repro-radar_1.npz,Mac,25647606,not in SHA256SUMS,input,no,exclude,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/READY,Mac,54,not in SHA256SUMS,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/fig4-evidence-alone-and-influence.pdf,Mac,107102,56e1066b7c1d68a7d0aa0fa9c10575241e3a38bf58e74de7a023546eae81bc8f,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/compare-v2-v3.csv,Mac,4865,456cbb8218a3b2cb5ffe206b685ec348f705346a372b27e17efd8d41944eb862,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/fig4-evidence-alone-and-influence.png,Mac,450084,204d4e520c6654ec20b9f7e28a21a22d4571ab8e7ff053ce05d3732915c4d5b4,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/note-tables-v3.md,Mac,27895,d8368935723abe9ad6689f9a8cf975fe4cc7364a8a5943887686a16cdcd04312,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/view-a-i-v3.npz,Mac,346475,51a963d0de39c77ea996b690a51b2a9f17e98a7ec768ade95f6a70949b2baf27,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/maps-v3.npz,Mac,770051,4caca76d1102bd6827777078e57b9b22ac948402647924d603f20ee01c98fe5b,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/views-v3-run-j.json,Mac,7901452,dbf6f23cdd8e59c075914edca39944cf56117addb8dc0ea2236b15354b4bb384,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/pdf01-v3.npz,Mac,15515560,47c34bb8d0aa81fa6bdc64481f125fb47bb326ee6b4884d456867f80bda36f3c,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/README.md,Mac,1057,1c20f4618ba88a41422f9882a1024f9ab76a281fff96a0dca759367cc7fdd1ff,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/fig1-seabed-hpd-by-0019-treatment.pdf,Mac,41801,e3dbadae37420f768bf4e3dd24a5e024d6b49cbbe830e90a7b0fc499dbe7853e,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/fig1-seabed-hpd-by-0019-treatment.png,Mac,409433,aa272f5c606dd5ad21cb08f9bad318584f9bd8fcc6333ccd8df48c683f357185,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/fig2-waypoints-vs-free-flight.png,Mac,510775,871e6707854eb94acf4aec72b23980e4c4979580754b0863b796827bda3af90e,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/sensitivity-v3.csv,Mac,21198,cc83da80840fe6416780352c2c39fbad6be85bf759c922f2e842191badf4d259,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/products-v3.csv,Mac,1433834,f494dbd382b72ff03efbdf852373d228a59dac507a55bfb86e71597ec73ce4c4,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/fig2-waypoints-vs-free-flight.pdf,Mac,107632,5bf0e22e6b6c4c838bcda7af42f5379ed899ed5e4de5c7d5f26fc3ebec2d77ef,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/results-note.md,Mac,40212,fb556b759937f84f958bbef0b513f2ec89b56bed7702f88d12698d47de085dd7,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/fig3-search-model-sensitivity.pdf,Mac,61136,821a4163ef313d8ee709c2063a8608a77b1290c948b50fd5cb2244df9e1368e3,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/pleiades-odds-v3.csv,Mac,571,292544335540200f3d9667f55f358cd15555678095156d83830bc58b895c1bb0,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/fig3-search-model-sensitivity.png,Mac,636692,27f4a0038c09f1bef0cf741b0ca6bab262c0c6ea0b7ddf40b159243b9de65cea,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/SHA256SUMS,Mac,2686,not in SHA256SUMS,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/influence-v3.csv,Mac,70033,1b0f0349632aeae890fecb368cc582a35ed0d4f947ef8882657c3002b108286b,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/work/run-j-both-burst-waypoints.npz,Mac,92701143,e9c6e10b111e6e030dcf3ee680a38a23b374f649caea800294e67df07f0f609a,input,yes,large-file-reference,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/work/run-j-a1branch-waypoints.npz,Mac,116104980,2b81295a0bb4d26b4f86f2d19b19fb051b01e33c317db57d2e3c26bde1810309,input,yes,large-file-reference,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/work/run-j-repro-radar.npz,Mac,132233802,34acc662d98c67114b057acc68cc0f8e5c36b10a1df91ae7c6842b32c37fa6bf,input,yes,large-file-reference,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/work/run-j-waypoints.npz,Mac,145805119,692a99adf0a676c52347b901a461ffa5038eea4dbc1a6493c6dea8345b7472ac,input,yes,large-file-reference,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/work/supp-ruleB.npz,Mac,157345474,5f23e6cf020e2622bc349bb41d0c5189548e55021d8e57f902cf0cf3b99e5a70,input,yes,large-file-reference,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/work/run-j-free.npz,Mac,134134629,01ad766a75d449d1ebc6be5a05d237da1c5c12caecdc2519d436bd360a053b0b,input,yes,large-file-reference,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/work/run-j-descent-climb.npz,Mac,134268178,2089ea837fa0c35319f3f8540d8123f2f565053bf39fd66f724b4905b7aa3ee2,input,yes,large-file-reference,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/work/supp-a1strat.npz,Mac,77970646,ccf1b3e7e3e06114b9f58f37cb5fc737386dcf0be37528be0e28a239235c4ed0,input,yes,large-file-reference,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3/work/compose.log,Mac,2476,a1a44c5bf1a519abcf30bf23e7e3c6176de7c13917140c006f160657880f82ea,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/fig1-seabed-hpd-by-0019-treatment-v3.2.pdf,Mac,42466,7f0daa12f6ab29e624ab24a1bbda0a2639355f2a25400a2270115e4af06620c5,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/READY,Mac,56,not in SHA256SUMS,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/compare-v2-v3.csv,Mac,4875,941decf7cdd9687b02372248d99670547dd6c4ab4648e875f3748fa020149fbf,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/fig1-seabed-hpd-by-0019-treatment-v3.2.png,Mac,440702,8f90a6e46a3a550aa81f923ceb5ffd1bea6c52bad4186fa9f4a7e3cbc6e2c34c,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/note-tables-v3.md,Mac,28605,078fe76a65193463900f424326f1605fc15fedf0ee07de898754cfc2f7de8df4,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/view-a-i-v3.npz,Mac,346692,8ad98ff98d4028aca855054615931b1b3376ff9bec68eeaf3361c58c346f210e,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/maps-v3.npz,Mac,861141,99a7268ffa39dcbca495eb168a4f86860e73aed0b56b0d2fccb537bc21ef1b77,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/decomposition-v3.1-v3.2.csv,Mac,24896,6219f508c6e8a774db229a809acfd832658d7b0723a8d5de4f848e048a3075a3,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/views-v3-run-j.json,Mac,7736998,6faea9c9158ff5c28d506bbfe12f7b84640b58fe198d67f75216d592d5ff7d23,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/fig3-search-model-sensitivity-v3.2.png,Mac,643887,03923043070ccb3440d2c5fe9aa4d2116c28bc6f1327dfa01c900d5955cb2636,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/fig2-waypoints-vs-free-flight-v3.2.png,Mac,541208,b6a78ca8262dee5e7656cef21f6d2d35555dba28eb31a20105aa3c1627417b75,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/fig2-waypoints-vs-free-flight-v3.2.pdf,Mac,101327,ae3de26567432fefb3822d04be22cd7a91352ed27cc0cd40b59e6b50cbc1993b,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/pdf01-v3.npz,Mac,16198145,6234e421d67a3e57ab240362ff1cb1be8596dee429af4fb678d3ab4850a4df24,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/fig3-search-model-sensitivity-v3.2.pdf,Mac,61800,9efd08c138f0b98279574c02a0c0749086e1d81a9832c1481b87bc475e913e40,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/fig4-evidence-alone-and-influence-v3.2.pdf,Mac,107961,86b4fa92188f31e96b8323ca8ff14b7e025e069ce27364b155205e13b4798647,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/README.md,Mac,957,7c923a19eb5f7dfa29caeeef410e52972dc1f719b932a03096c2c5af5bda6279,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/fig4-evidence-alone-and-influence-v3.2.png,Mac,493885,58474de4044cb81d85e020c497e18d32c673111f27cf445cdea95ac3ef7d47e9,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/sensitivity-v3.csv,Mac,21233,4b7e23765f56b381548acdf4be6dc7b30b8376c9e7aada3b6cbb11726f60b7d5,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/products-v3.csv,Mac,1406578,85d914a6c8151fdfa25fc70e0d8839047fb673dd1530f77d0dde09ed49417721,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/results-note.md,Mac,56562,45ebb5e95fe455c1a052bea528a41caaef416d2119840df80b3344c3bb9c7c86,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/pleiades-odds-v3.csv,Mac,579,8a57ebda6089a576194113bd49f5bfdcff5e36daa760eaa5d808f9bd8a8186f7,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/SHA256SUMS,Mac,2766,not in SHA256SUMS,doc,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/influence-v3.csv,Mac,69897,737ee3ea1dc1e297c24169871a6c27741715a72bad512594310cf1cf1e4fcba8,output,yes,include,
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/compose-v31-dext.log,Mac,2505,not in SHA256SUMS,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/compose-v32.log,Mac,2382,not in SHA256SUMS,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/compose-v32-nodext.log,Mac,2357,not in SHA256SUMS,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/v32-nodext/view-a-i-v3.npz,Mac,346692,8ad98ff98d4028aca855054615931b1b3376ff9bec68eeaf3361c58c346f210e,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/v32-nodext/maps-v3.npz,Mac,860390,a5c13c266be59aa96fe30889e2fae0d3ebf78801f8204fc83cd9b0256f84d144,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/v32-nodext/views-v3-run-j.json,Mac,7781561,57590885a57f3f5054965ce60e73eeaaf9cc562b8b7e3227489d683cb4e64699,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/v32-nodext/pdf01-v3.npz,Mac,16196860,c8a5601babb4a8b6468433752b63466fc26f1f198161435d7d0e6d02c558850f,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/v31-dext/view-a-i-v3.npz,Mac,346692,8ad98ff98d4028aca855054615931b1b3376ff9bec68eeaf3361c58c346f210e,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/v31-dext/maps-v3.npz,Mac,773212,72b46c901b0c4fa14f1c1317b981cf968d798caacb59baf9a8074ca6d3550bc0,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/v31-dext/views-v3-run-j.json,Mac,7901021,fec9b57d52d526fcb7dc9e94d1d3c633a044e1a2596764ca57e0a930efae76c0,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-j-views-v3.2/work/v31-dext/pdf01-v3.npz,Mac,15545968,d9563a5cca42d6b28150d595825655b1ce874e933b1da9ca57f788f208850e14,input,yes,include,composer outcome tables; drift columns hold v3 values
+/Users/pete/Downloads/mh370-exchange/composer/run-i/READY,Mac,0,not in SHA256SUMS,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-i/products.csv,Mac,1576343,986d50b727ccf1306f9ee4cfc88fee70d524b23efae4d59296394c47d88721f1,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-i/evidence.csv,Mac,4021,ed4681a40a8b3f44a5b6d81f2fbd087041803392279399a419e67bc24cbf3acf,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-i/README.md,Mac,1447,9a1ce57556c007c279f96650ef46f9144c8ad3f8c45a25f747187535a0291477,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-i/seabed.csv,Mac,42951,9d6979f86d7ab5069c2dce7ac4735762b22dc8f09b5614011bf163a2a316c43b,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-i/seabed-maps.npz,Mac,1413090,ca64f8264154be20b064d0129e0b271becdbacb233b6958cba6b3b54d7c358e5,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-i/SHA256SUMS,Mac,557,not in SHA256SUMS,doc,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-i/maps.npz,Mac,26619476,363bb0300a9deed2b08e3f7f8542ff5bb1f0845e8c2981fd08eb09b91668f07a,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+/Users/pete/Downloads/mh370-exchange/composer/run-i/ess-by-cell-family.csv,Mac,3457,9050c490a01acb6f17e0773451efa7025632883dc749b0a5983fe2485604716a,output,no,exclude,superseded (views v2 / v3 / v3.1 / run I)
+artifact composer_joint_profile.py version 686dc797-84c4-4079-8fe7-cd3a35b628e3,artifact,4221,store checksum,code,yes,include,independent check 27 Oct 2026; not committed to repo
+artifact composer-check-bins.csv version 4067506a-ae02-455e-829c-e096f4f2afe3,artifact,19625,store checksum,output,yes,include,independent check 27 Oct 2026; not committed to repo
+artifact composer-check-posterior-summaries.csv version 42298319-64c1-4552-9c5e-ad68b469f1c9,artifact,4682,store checksum,output,yes,include,independent check 27 Oct 2026; not committed to repo
+artifact composer-bayesian-arc-summaries.csv version e30943b7-cda3-4d38-bf83-bcb91a9144bb,artifact,3829,store checksum,output,yes,include,independent check 27 Oct 2026; not committed to repo
+artifact composer_drift_check.py version a851b1f1-b3b8-4eaf-a5b5-3a5a171132cc,artifact,7377,store checksum,code,yes,include,independent check 27 Oct 2026; not committed to repo
+artifact composer_rowprofiles.npz version ada2ce74-5a17-4c31-ac7d-6ef9c630436f,artifact,34442,store checksum,output,yes,include,independent check 27 Oct 2026; not committed to repo
+artifact composer-brief-amended-2026-10-17.md version e962164d-fcbb-4a25-b8ce-08f3963429bf,artifact,17124,store checksum,doc,no,exclude,artifact-only brief amendment; content superseded by threads/master-prompts/composer.md (22 Oct)
+Drive 10Gqlx8W_Bry_MNwBDuWCq3QPqG1VuBCe thr_6wkhvpqx8k-core-stages-composer.events.json.zst,Drive,599458,Drive file id,doc,no,exclude,September thread record of the core-stages composer (pre Sep 29 snapshot)
+Drive 1OQkHfmkPwKzxJfgT1sTEFPrV6cgklQo4 compose_final_contact_evidence.py,Drive,,Drive file id,code,no,exclude,September predecessor (pre Sep 29 snapshot); frozen
+claude-science-sep29:Claude Science Project Sep 29/engine/hypotheses/seabed-search/spatial/score_spatial_run_j.py,repo,12347,8c58f285ce83,code,yes,include,searched-areas module code imported by build_outcomes_v32.py line 20-23

@@ -1,0 +1,18 @@
+round,fail_number,file,item,action,evidence
+1,1,ocean-drift-data-inventory.csv,BRAN2016 row,fixed,"Drive file 17FJn93eOpGwQeds6z-yLs7TbycZW91Fj bran2016-currents-20140307-20160831.mhgrid, 2,843,014,636 bytes, confirmed by get_file_metadata"
+1,2,ocean-drift-README.md,section 4 BRAN2016,fixed,held Drive grid now stated; raw NetCDF not held
+1,3,ocean-drift-data-inventory.csv,NOAA OISST row,fixed,"artifact 3edd57c8 sst.mnmean.nc, 64,038,940 bytes"
+1,4,ocean-drift-data-inventory.csv; ocean-drift-online-search-log.csv,Durgadoo row,fixed,"artifact d0e705e5 durgadoo.pdf, 5,011,736 bytes"
+1,5,ocean-drift-README.md,defect D1,fixed,controlled test OD-H-1110w (30.0 / 33.2 / 34.6 S) now cited; item-set difference stated
+1,6,ocean-drift-README.md,section 2 Davey comparison,fixed,"Davey p.109 ""shifted very slightly to the North, but the effect is negligible"" (results/davey-ch11-alignment.md line 32); our shift -0.11 deg south"
+1,7,ocean-drift-current-results.csv,"OD-X-mossel-bay-*, OD-X-Saint-Luce-*",fixed,Davey clause removed from non-flaperon rows; flaperon rows state the sign difference (results/davey-ch11-alignment.md line 32)
+1,8,ocean-drift-current-results.csv; ocean-drift-README.md,OD-T09,fixed,"row added, value read by code from the source in its source_location column"
+1,9,ocean-drift-current-results.csv; ocean-drift-README.md,OD-T10,fixed,"row added, value read by code from the source in its source_location column"
+1,10,ocean-drift-current-results.csv; ocean-drift-README.md,OD-T11,fixed,"row added, value read by code from the source in its source_location column"
+1,11,ocean-drift-current-results.csv; ocean-drift-README.md,"OD-T12, OD-T13",fixed,"row added, value read by code from the source in its source_location column"
+1,12,ocean-drift-current-results.csv; ocean-drift-README.md,OD-T14,fixed,"row added, value read by code from the source in its source_location column"
+1,13,ocean-drift-current-results.csv; ocean-drift-README.md,OD-T15,fixed,"row added, value read by code from the source in its source_location column; README now states the 49-point GlobCurrent scope"
+1,14,ocean-drift-superseded.csv,ISO Sept 28 drift inputs,fixed,exact words from the onboarding answer in the project context; project created 2026-09-29 (projects table)
+1,15,ocean-drift-earlier-choices.csv,Tension metric settings,fixed,exact quote from the user message of 21 Nov 2026 in thread Ocean Drift Results Summary and Graphics
+1,16,ocean-drift-README.md,section 6 item 8,fixed,"exact quote ""4. Yes on both optional legs."" thread New Ocean Run Definition, 11 Nov 2026"
+2,1,ocean-drift-current-results.csv; ocean-drift-README.md,OD-T16 BRAN2016 grid end date,fixed,row added; value 2016-08-31 read by code from last_utc in Drive file 1zgSq3ByMohOCE8Ldjd3vb6OFsfC3ZrGm (bran2016-currents-20140307-20160831.mhgrid.json); README cites OD-T16

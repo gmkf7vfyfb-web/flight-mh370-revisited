@@ -1,0 +1,28 @@
+fail_number,file,item,action,evidence
+1,composer-current-results.csv,CMP-116,fixed,Status text names the 15 Nov first score (final-score-latitude-summary.csv line 56; README line 4-6 Not final); new row CMP-152
+2,composer-current-results.csv,CMP-117,fixed,As fail 1
+3,composer-current-results.csv,CMP-131,fixed,"Branch file list: next-steps/inputs/calib-cases-hist.tgz 1,660,114 bytes, blob f853109b00bd; next_steps.py line 49 extracts it"
+4,composer-current-results.csv,CMP-001 to CMP-066,fixed,Caveat added; Mac searched-areas/spatial-fields/SUPERSEDED.md and spatial-fields-v2/README.md; SEARCHED_AREAS.md:1370-1371
+5,composer-current-results.csv,CMP-067 to CMP-096,fixed,Status text corrected; differences recomputed from ledger-subsets-v32.csv and v3.2/products-v3.csv (new rows CMP-135 to CMP-137)
+6,composer-data-inventory.csv,row 16 (staged calibration),fixed,"Branch file list: calib-cases-hist.tgz 1,660,114 bytes, blob f853109b00bd; next_steps.py line 49"
+6,composer-earlier-choices.csv; composer-reproduce.md,staged calibration files said to be on deskstar only,fixed,Related wording fixed (tension calibration test; next_steps.py input)
+7,composer-data-inventory.csv,row 19 (Davey frequency-model comparison),fixed,next_steps.py lines 46-47
+8,composer-data-inventory.csv,row 11 (hydroacoustic likelihood columns run J),fixed,"Mac file list sums: 9,432,027,221 + 7,484,079,749 + 9,540,934,585 bytes"
+9,composer-data-inventory.csv,new row: final drift run first score (15 Nov 2026),fixed,results/drift/final-run-scoring-2026-11-15/README.md; also new rows CMP-152 to CMP-154 and status text of CMP-116/117
+10,composer-README.md,"Open problems, staged calibration line",fixed,Line rewritten: per-case files held in repo tar; per-row files deleted
+11,composer-README.md,"Data held but not used, endurance runs",fixed,Endurance runs and davey-bto-only moved to Data used (CMP-097 to CMP-101)
+12,composer-current-results.csv,CMP-131,fixed,As fail 3
+13,composer-README.md,Suspected defect 3,fixed,"Scope extended to four D0 medians (CMP-137 = 3.14e-4 deg max) and area (CMP-135, CMP-136)"
+14,composer-README.md,Suspected defect 4,fixed,"Scope extended to three drift x core rows (CMP-146 to CMP-148 recomputed 6.94, 10.61, 9.77 %)"
+15,composer-README.md / composer-current-results.csv,"434,663 km2 and -0.18 %",fixed,"Added CMP-135 (434,662.8 km2) and CMP-136 (-0.001767); README now -0.177 %"
+16,composer-README.md / composer-current-results.csv,-30.75 and 66.1 % recomputed,fixed,Added CMP-144 (-30.75) and CMP-145 (66.085 %)
+17,composer-README.md / composer-current-results.csv,-37.07 drift tension core median,fixed,Added CMP-149 (-37.069943)
+18,composer-README.md / composer-current-results.csv,0.99 GB,fixed,"Added CMP-150 (990,563,971 bytes); README states bytes"
+19,composer-README.md / composer-current-results.csv,nine tests,fixed,Added CMP-151 (9)
+20,composer-README.md; composer-earlier-choices.csv,half or more of the KL in every treatment,fixed,"Added CMP-138 to CMP-143 (D4 0.4978, flag False); README and two earlier-choices cells (search detection level; Ocean Infinity coverage) corrected"
+R2-1,composer-README.md,"Open problems, KL share line",fixed,"Five values 0.525-0.694 (influence-v3.csv; CMP-138 to CMP-141, CMP-143); D4 0.498 (CMP-142)"
+R2-2,composer-earlier-choices.csv,row 5 (search detection level) evidence_against,fixed,0.50-0.69 replaced by 0.525-0.694
+R2-3,composer-data-inventory.csv,row 27 (searched-areas fields v2) used_by,fixed,"make_prelim.py line 39 and make_prelim_v2.py line 41 load spatial-fields-v2/fields.npz; used_by CMP-106 to CMP-111, CMP-129"
+R2-4,composer-README.md,fields v2 under Data held but not used,fixed,Moved to Data used with decision-table use and composer caveat
+R2-5,composer-README.md / composer-current-results.csv,Z +0.00002 to +0.00008,fixed,Added CMP-155 (0.00002) and CMP-156 (0.00008) from SEARCHED_AREAS.md line 1371; README cites them
+R2-6,composer-README.md / composer-current-results.csv,table values 11.75 and 10.64,fixed,Added CMP-157 (11.7525) and CMP-158 (10.6431) from combination-fit-vs-prior-volume.csv; README cites them

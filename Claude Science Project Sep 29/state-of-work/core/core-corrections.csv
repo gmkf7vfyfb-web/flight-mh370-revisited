@@ -1,0 +1,28 @@
+round,fail_number,file,item,action,evidence
+1,1,core-current-results.csv,RJ.waypoints.allpart_equal,fixed,recomputed over all 1352078 partitions: 0.934013; RJ.waypoints.allpart_pooled likewise 0.930246
+1,2,core-current-results.csv; core-README.md,RJ.free.allpart_equal,fixed,exact over 24310 partitions: 0.872743; README s.2 and SD-1 updated
+1,3,core-current-results.csv; core-README.md,RJ.free.allpart_pooled,fixed,exact: 0.839705; README s.2 and SD-1 updated
+1,4,core-current-results.csv,DAVEY.fig10_3.* (5 rows),fixed,"hand-copy rows set superseded; added DAVEY.fig10_3_vector.* (median -37.433, mass 34.5-36.5 S 0.271) computed from the vector CSV; agrees with README-vector.md"
+1,5,core-current-results.csv; core-README.md,H.davey2016.bto-bfo.* (6 rows),fixed,"status superseded; replaced by results/bfo-sd-check-2026-10-15/summary-bfo7.json (15 Oct, Inmarsat states, 4 x 7M) and Mac core/fuel-feasibility-7m-2026-10-30/summary-7m.json (30 Oct); item DAVEY.repro_inmarsat.*; README SD-4 (formerly SD-5) now quotes the later run against the vector Davey curve"
+1,6,core-current-results.csv; core-README.md,H.davey2016_base.bto-bfo.* (6 rows),fixed,"status superseded; replaced by results/bfo-sd-check-2026-10-15/summary-bfo7.json (15 Oct, Inmarsat states, 4 x 7M) and Mac core/fuel-feasibility-7m-2026-10-30/summary-7m.json (30 Oct); item DAVEY.repro_inmarsat.*; README SD-4 (formerly SD-5) now quotes the later run against the vector Davey curve"
+1,7,core-current-results.csv,H.davey2016.bto-only.* (6 rows),fixed,status superseded by results/davey-bto-only-2026-10-18
+1,8,core-current-results.csv,H.davey2016_base.bto-only.* (6 rows),fixed,status superseded by results/davey-bto-only-2026-10-18
+1,9,core-current-results.csv,FF15.davey_internal.* (4 rows),fixed,"status superseded by FF30.davey_internal_7M, matching core-superseded.csv"
+1,10,core-current-results.csv,FF30.davey_internal_rebuild.* (4 rows),fixed,"rationale corrected to 1,750,000 particles per seed (final.npy shape); status superseded by FF30.davey_internal_7M"
+1,11,core-current-results.csv,FF30.davey_tables_rebuild.* (4 rows),fixed,"rationale corrected to 1,750,000 particles per seed; status kept current_with_caveats"
+1,12,core-data-inventory.csv,internal-v1 fuel-flow grid,fixed,"held_where now lists the 3 artifact versions; sha256 c5fe32e3523cbb50 computed here on all three (8,286,105 bytes)"
+1,13,core-README.md,"s.4 ""internal-v1 grid (lost; must be rebuilt)""",fixed,removed; s.3 now says the grid is in the artifact store
+1,14,core-reproduce.md,section 2 item 2,fixed,now names the three artifact versions and the checked sha256
+1,15,core-online-search-log.csv,internal-v1 fuel grid copy,fixed,result changed to FOUND with the three artifact versions
+1,16,core-README.md,SD-2,fixed,SD-2 now lists all four families; README values added to current-results (RJ.README.shoulder.*)
+1,17,core-README.md; core-earlier-choices.csv,SD-4 and next step 2,fixed,"SD-4 removed (grid held, sha256 equal); next step 2 removed; consequential fix: earlier-choices ""Fuel model and flow factor"" no longer claims the file is not held and is now keep (reopen/test count 10 -> 9); remaining suspected defects renumbered SD-1 to SD-9"
+1,18,core-README.md,"""97 result folders""",fixed,"README now says 100 superseded items under results/ (48 folders, 52 files), counted from core-superseded.csv after adding results/davey2016 and results/davey2016_base (fails 5-6) "
+1,19,core-current-results.csv,README 0.374,fixed,added RJ.README.shoulder.free (value read from results/run-j/README.md)
+1,20,core-current-results.csv,README 0.427,fixed,added RJ.README.shoulder.repro (value read from results/run-j/README.md)
+1,21,core-README.md,README 0.998,fixed,README now quotes 0.99817 (RJ.family_posterior.waypoints)
+1,22,core-README.md,abbreviations,fixed,"added a ""Terms used below"" block explaining SITA, KL-LSTRP, ACCESS-G, sha256, nat, SD, MANIFEST, and also BTO, BFO, SATCOM, ERA5, IGRF-14, Run J"
+1,23,core-superseded.csv,engine/config/sensitivity/early-families/README.md (line 133),fixed,"replaced_by now says no replacement exists (file only on other branches); same correction applied to all 1 rows that carried ""blob none"""
+2,1,core-current-results.csv,DAVEY.fig10_3_vector.shoulder,fixed,"value 0.270711 from exact integer-indexed 0.001 deg grid (the float arange grid had dropped an edge point, giving 0.2705); equals bto-only-comparison-stats.json davey_bottom_bto_bfo_vector.shoulder 0.270711"
+2,2,core-README.md,s.2 and SD-1 free-flight values,fixed,"README now quotes 0.872743 and 0.839705, the values in core-current-results.csv (RJ.free.allpart_equal, RJ.free.allpart_pooled)"
+2,3,core-README.md,s.2 and SD-4 vector shoulder,fixed,README now quotes 0.270711 (DAVEY.fig10_3_vector.shoulder)
+2,4,core-reproduce.md,s.4 partition method,fixed,"text now describes exact means over all balanced partitions (1,352,078; 24,310; 6,435; 35)"

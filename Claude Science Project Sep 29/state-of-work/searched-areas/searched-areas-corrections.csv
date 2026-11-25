@@ -1,0 +1,26 @@
+fail_number,file,item,action,evidence
+1,searched-areas-data-inventory.csv,Malaysia MOT updates,fixed,"pypdf text of ed004e8e and 6b42aa9c contains ""7,571""; 02742e37 contains ""7,428.54"""
+2,searched-areas-data-inventory.csv,Session-workspace inputs of the 22 Nov computation,fixed,"a14412d9 feature ids = OI2025_inferred_searched_band, OI2025_inferred_next_area; f995c73d has tag d35, 140 nodes, columns as above; branch list holds Nov 8 EOF output/data/arc7-001929-sea-level.csv"
+3,searched-areas-data-inventory.csv,Legacy search evidence package,fixed,"branch list: search_footprints.geojson blob 45184f2fae7f identical in outputs/, library_full_audit/, Archive Sep 29 loose files/ and Sept 27 backup combined_panel_versions/ (read by build_oi_2025_layer.py line 37)"
+4,searched-areas-bundle-manifest.csv,holland-region-arrival-windows-planning-2026-11-24.csv,fixed,SHA-256 equal to /Users/pete/Downloads/mh370-exchange/hydroacoustics/work-orders-2026-11-22/holland-region-arrival-windows-planning-2026-11-24.csv; all 285 artifact rows re-checked by size and SHA-256 against the Mac inventory: 3 match(es)
+5,searched-areas-README.md,suspected defect 8,fixed,"text now names the held equivalents (f995c73d, a14412d9, Nov 8 EOF output/data/arc7-001929-sea-level.csv) and states that a rebuild has not been tested"
+6,searched-areas-current-results.csv,"README number 112,000",fixed,"row(s) added with source file, line and value read by code"
+7,searched-areas-current-results.csv,"README number 7,571",fixed,"row(s) added with source file, line and value read by code"
+8,searched-areas-current-results.csv,README number 606.7,fixed,"row(s) added with source file, line and value read by code"
+9,searched-areas-current-results.csv,README number 119.29,fixed,"row(s) added with source file, line and value read by code"
+10,searched-areas-current-results.csv,"README number 9,696.9",fixed,"row(s) added with source file, line and value read by code"
+11,searched-areas-current-results.csv,README number 0.7808,fixed,"row(s) added with source file, line and value read by code"
+12,searched-areas-current-results.csv,"README number 9,363.6",fixed,"row(s) added with source file, line and value read by code"
+13,searched-areas-current-results.csv,README number 0.8086,fixed,"row(s) added with source file, line and value read by code"
+14,searched-areas-current-results.csv,"README number 6,072",fixed,"row(s) added with source file, line and value read by code"
+15,searched-areas-current-results.csv,"README number 6,122",fixed,"row(s) added with source file, line and value read by code"
+16,searched-areas-current-results.csv,README number 771.41,fixed,"row(s) added with source file, line and value read by code"
+17,searched-areas-current-results.csv,README number 769.3,fixed,"row(s) added with source file, line and value read by code"
+18,searched-areas-current-results.csv,README number 860,fixed,"row(s) added with source file, line and value read by code"
+19,searched-areas-current-results.csv,README number 33.2 S 95.3 E,fixed,"row(s) added with source file, line and value read by code"
+20,searched-areas-current-results.csv,README number 43,fixed,"row(s) added with source file, line and value read by code"
+21,searched-areas-README.md,5-10 min CPU,fixed,estimate removed from README; next step now says run time was not recorded
+22,searched-areas-current-results.csv,112 rows (how_status_was_determined),fixed,"attribution replaced by exact quotes with thread and date (frame b4458a4e messages 297, 22 Nov 2026, and 699, 24 Nov 2026)"
+23,searched-areas-superseded.csv,Supplement and A1-branch V1-V3 columns built on v1 fields,fixed,replaced_by now states no replacement was made; Mac exchange has no v2 re-score of run-j-supplement or run-j-a1branch (only run-j-spatial-v2)
+auditor-1,searched-areas-current-results.csv,"SA-SRC-FPR-LPD, SA-SRC-FPR-gaps commit_or_blob",fixed,hashes computed by hashlib: Mac copy 1e03cc813a8a371b39a78e4a093b95614fffc118963cd300cd9f2cb6d43b96ce; artifact 5b08ea64 7962523cac4c06b4adfccf51ae4b28b83191559ffda550aceac7b51b4c1ea445; the column now names each file
+round2-1,searched-areas-current-results.csv,README suspected defect 8 number 140 (drift nodes),fixed,row SA-SRC-drift-nodes added; nunique(node) = 140 in artifact f995c73d

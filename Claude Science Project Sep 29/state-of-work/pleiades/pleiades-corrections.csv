@@ -1,0 +1,20 @@
+round,fail_number,file,item,action,evidence
+1,1,pleiades-current-results.csv,PL-SF-01,fixed,"commit_or_blob now gives the toml sha256 f71216d5... (mac_hashes, shasum -a 256) and names the f32 hash separately"
+1,2,pleiades-current-results.csv,PL-RJ-NC,fixed,"label restricted to the headline setting; new row PL-RJ-NC-ALL = 1.6245e-05 (D0 x C1, gcrel-0) read from pleiades-runj-table.json"
+1,3,pleiades-current-results.csv; pleiades-superseded.csv,PL-D39-A90,fixed,"status superseded by PL-PB-A90 (artifact 29484a76, 22 Nov, 35 items); drift35 artifacts of 21 Nov also later; superseded.csv row added"
+1,4,pleiades-current-results.csv,PL-D39-SRCH,fixed,status superseded by PL-PB-SRCH; superseded.csv row added
+1,5,pleiades-current-results.csv,PL-CMP-CSIRO-RJ,fixed,recomputed by haversine (R 6371.0088 km): 30.75 NM; earlier 30.7 came from a coarser spherical formula (60 NM per degree)
+1,6,pleiades-current-results.csv,"PL-D39-*, PL-D20-*",fixed,"quote changed to 'the result is not final' (latitude-map captions 9e7539aa, 0bef70c2)"
+1,7,pleiades-data-inventory.csv,row 9 release tables,fixed,"artifacts 644f142e (sha256 cced4a95 = data-manifest.md:88), 19364d56 and 7a31b36c found by host.query on artifact_versions; release-grid.f32 hash a2f501f2 differs from the manifest value af04a2d7 (noted)"
+1,8,pleiades-data-inventory.csv,row 19 prior-work BRAN2016 forward inversion,fixed,s11_western_reach.py:69 reads model-averaged-impact-density.csv (pd.read_csv); rerun_reference.py:52 holds the path to the same file (grep 24 Nov); rows PL-S11-* use it
+1,9,pleiades-data-inventory.csv,row 25 Space-Track 2014 TLEs,fixed,repo results/satellite-coverage-2014-03/data/tle-2014-03.csv holds the sets (counts read by awk)
+1,10,pleiades-README.md,held but not used: BRAN2016,fixed,README now says only superseded rows PL-S11-* used the BRAN2016 prior-work grid
+1,11,pleiades-README.md,held but not used: searched-area columns,fixed,"README now says run J does not use them; older runs and PL-POS-D0, PL-PB-*, PL-D39-*, PL-RC0-* do"
+1,12,pleiades-README.md,open problems: release tables,fixed,"now: wide-box tables not found; old-box tables and cosmo-tracks.csv held as artifacts 19364d56, 7a31b36c, 644f142e"
+1,13,pleiades-reproduce.md,Step 1,fixed,heading and output text name the held old-box artifacts and the hash difference
+1,14,pleiades-reproduce.md,two-epoch test,fixed,cosmo-tracks.csv cited as artifact 644f142e (sha256 cced4a95 = data-manifest.md:88)
+1,15,pleiades-earlier-choices.csv,row 21 (correlated multi-object likelihood),fixed,"test_and_cost now names the held old-box tables (artifacts 19364d56, 7a31b36c) and the missing wide-box tables"
+1,16,pleiades-README.md; pleiades-current-results.csv,defect 1; PL-RJ-D5-ESS,fixed,"pairing now like-for-like (production seeds alone): 2502.7 (a1branch JSON variants/prodonly/D5.../production/all/eff_impacts, 7 Hz) against 1741.4 (supplement JSON cells/D5/alone, 4.3177 Hz); new rows PL-A1-D5-PROD, PL-SU-D5-PROD"
+1,17,pleiades-current-results.csv,"PL-IN-15, PL-IN-16",fixed,"README byte counts now rows PL-IN-15 (17973019, Drive metadata) and PL-IN-16 (17973396, data-manifest.md:14)"
+1,18,pleiades-README.md,abbreviations,fixed,"added a Codes line explaining F1-F4, D0-D14 (D0, D5, D7, D10), A1 and A1-branch, CSIRO and PL-* codes at first use"
+2,1,pleiades-current-results.csv,PL-A1-D5-PROD,fixed,"superseded_by changed from ""PL-SU-D5-A1ESS (20 Oct supplement), itself superseded"" to PL-SU-D5-PROD (value 1741.4), the like-for-like all-family production-alone value"

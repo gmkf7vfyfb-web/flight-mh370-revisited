@@ -1,0 +1,24 @@
+fail_number,file,item,action,evidence,round
+1,current-results; README; bundle-manifest,later figure sets 20-21 Nov and 15 Nov,fixed,"Added EOF-R485-EOF-R557 and EOF-R558-EOF-R573 (read by code from the later tables); README names the later figures; manifest +409 rows (2,986 to 3,395) (379 artifacts of session c6a0f6f9, 10 of 15 Nov, sources); data-inventory rows 30-32",1
+2,data-inventory,row 9 Davey curve,fixed,"Row 9 now names engine/.sources/davey-2016/fig10-3-bto-bfo-latitude-pdf-vector.csv (blob 5e1922e4e2e8; artifact d9b61257) as held and in use; Fig. number corrected to 10.3; comparison rows EOF-R587-EOF-R592, EOF-R593-EOF-R596",1
+3,data-inventory,row 10 ATSB 3 Dec 2015,fixed,"held_where now artifact 5ccd966e (version 7203665a) and Mac ~/Documents/.../Scanned for Excel Summary Sheet/ (file exists, sha256 in manifest)",1
+4,data-inventory,row 11 ATSB Nov 2016 update and First Principles Review,fixed,"held_where now Drive and Mac ~/Documents (update; file name says aug2017, edition to check) and artifact 1d6c952f / text 82fbad83 / Mac ~/Documents (review)",1
+5,data-inventory,row 21 Lyne,fixed,held_where now Mac ~/Downloads/resolution/agents/alternative_redteam/sources/lyne_2024.pdf (artifact 8bd46d86) and text artifact 6247aae3; action changed to test as a conditional hypothesis,1
+6,data-inventory,row 23 debris reports,fixed,held_where now lists Drive and Mac ~/Documents ATSB debris examination reports 1-5 and the 2 Nov 2016 update,1
+7,README,Data held but not used; next step 5,fixed,Davey curve removed from held-not-used; next step 5 replaced by: find the cause of the northward shift against the curve (new SD11),1
+8,online-search-log,G2,fixed,"Result now gives the held vector curve values from README-vector.md and this audit (median 37.433 S, 2.5-97.5 % 39.209-34.819 S, peak 0.354 at 37.75 S; note gives 0.352)",1
+9,online-search-log,G3,fixed,Result now records Lyne (2024) as held (Mac and artifact store),1
+10,online-search-log,G5,fixed,stopped_where now records the held copies (artifact 5ccd966e; Mac ~/Documents),1
+11,data-inventory,row 21 Lyne year and DOI,fixed,"Lyne (2024) The Journal of Navigation 77(2):201-218, doi:10.1017/S0373463324000262 (first line of text artifact 6247aae3)",1
+12,current-results,"README ""9 headline treatments""",fixed,EOF-R574-EOF-R575 (counted from eof-treatments.csv),1
+13,current-results,"README ""52 cases""",fixed,EOF-R576 (rows of artifact 76db848a),1
+14,current-results,"README ""89 rows""",fixed,EOF-R577 (rows of end-of-flight-superseded.csv),1
+15,current-results,"README SD1 ""80.18 GB""",fixed,EOF-R578 (REGISTRY.json entry eof.ex.end-of-flight-run-j-joined-v2),1
+16,current-results; README,"README SD2 ""about Mach 1.0""",fixed,"EOF-R579-EOF-R582: no-pilot median max Mach 0.990 / 0.990 (df D9/D10), 1.000 / 0.998 (wp); README now states 0.99 to 1.00",1
+17,current-results,"README SD4 ""10 T15 values""",fixed,EOF-R583 (10 from the pre-registration text; 11 from case-prior.json),1
+18,current-results,README SD6 file sizes,fixed,EOF-R584 (os.path.getsize of artifact 0a1e7103 and repo eof-spec.json),1
+19,current-results,"README next step 4 ""7 Hz"" and ""62 us""",fixed,"EOF-R585 (spec observations ""BFO sd""); EOF-R586 (davey_reference.json)",1
+20,README,No independent check,fixed,"README now states the 7 Nov pre-production review (artifact 6ed3a13c, version 21b5528c; NO-GO with one blocker; fixed or declared) and that no check of the final outputs exists",1
+R2-1,data-inventory,row 9 origin (Fig. 11 wording),fixed,"Recoverable-data list Davey2016 rows are p6-p9 Fig. 11.1-11.3 (drift, debris, Inmarsat posterior with Reunion update); wording replaced: the list has no Fig. 10.3 entry",2
+R2-2,README,open problem 12 (two sets of areas),fixed,"Now lists three sets with rows: D10 62,050 (EOF-R334), 66,737 (EOF-R538), 66,588 (EOF-R552); D7 161,998 (EOF-R313), 163,333 (EOF-R520), 162,967 (EOF-R553) km2",2
+R2-3,reproduce.md,section 7 (later figures),fixed,"Section 7 now states the figures are not reproducible from held code; lists the 15 and 13 undefined names, the 11 defined in other saved cells (eofmapfigs.py, three_panel_build_v3.py), the 10 names with no saved definition (script header line 4 expects KE, LON, LAT, SUM from the kernel), and a costed test (1-2 h)",2
