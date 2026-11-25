@@ -1,10 +1,10 @@
-# State of the work, 24 November 2026
+# State of the work, 24-25 November 2026
 
 This folder records the current state of each module of the MH370 Bayesian estimation project. It was built from result files, code and data, not from memory notes. Hydroacoustics is not included: that work is still running and will be recorded when it stops.
 
 ## Summary (ASD-STE100)
 
-- Each module has one folder with nine files and a checks folder.
+- Each module has one folder with nine files and a checks folder. The seismographic record was added on 25 November 2026.
 - An independent checker checked every record. The builder then corrected the record. The checker checked the corrections. This was done twice.
 - Technical decisions in these records follow data and evidence.
 - Three small items are still open (section 4).
@@ -40,7 +40,8 @@ Rules for builders and checkers: [STATE-OF-WORK-CONTRACT.md](STATE-OF-WORK-CONTR
 | GNSS | 171 / 10 / 1 | 24 / 0 | 3 / 1 |
 | Composer | 322 / 20 / 1 | 48 / 6 | 7 / 0 |
 | Paper | 114 / 16 / 4 | 19 / 4 | 5 / 0 |
-| **Total** | **3444 / 187 / 18** | **963 / 23** | **33 / 3** |
+| Seismographic (added 25 Nov) | 199 / 14 / 3 | 51 / 1 (1 could not check) | not run |
+| **Total, nine modules of 24 Nov** | **3444 / 187 / 18** | **963 / 23** | **33 / 3** |
 
 The re-checks covered only the earlier failures and the rows that the builders changed. The most frequent failure in the first check was a claim that data were "not held" or "not used" when the project held or used them.
 
@@ -100,11 +101,18 @@ Folder: [paper/](paper/) ; start with paper-README.md.
 
 The newest author draft is the NOV 6 DRAFT PDF, exported 22 Nov. It has 25 pages and seven open parts. 52 of 55 result rows agree with a source file. We found 13 suspected defects. Examples: the 81 % Davey overlap is out of date (now 0.825), the debris counts in sections 2.3 and 3.4 disagree, and the radar sigma text is wrong. Most paper inputs are not in the repository.
 
+### Seismographic (added 25 November 2026)
+
+Folder: [seismographic/](seismographic/) ; start with seismographic-README.md.
+
+551 seismometer stations within 3,000 km of the full 7th arc were open on 8 March 2014; 274 returned data, 198 refused by BMKG (HTTP 403; nearest IA.JCJI 10.19 km); nearest with data GE.CISI 25.82 km. Held 8 March 2014 records: 23 three-hour survey records (noise level only) and 22 island records (12 full-day, 10 twelve-hour) used by the 24 Oct island test before the blind rule. Two later Swissair 111 analyses are suspected defects (glitch at 103.3 s). All 14 checker fails corrected; a live seismograph session (371c6157, pre-registered 8 March test) is recorded as live; captured later.
+
 ## 4. Items still open after the second re-check
 
 1. End of flight, reproduce.md section 7: the list of names that have no saved definition is partly wrong. Only ARC_LAT, ARC_LON, KE, LAT, LON and SA_SEGS lack a saved definition; YLIM, E, SUM and SA_LS are defined in saved scripts (eofmapfigs.py, c16_restore.py, version 9739fde1). The conclusion stands: the 20-21 Nov figures cannot be rebuilt from the saved code.
 2. GNSS, data inventory: the provenance note for Wen, Shi and Li (2026) cites session cell 154, which holds failed page fetches; the source of the author names is the researcher's table in message 150. Authors and title remain unverified.
 3. Settling, README: the abbreviation NASA is not written out at first use. The README also names Davey et al. (2016) and Holland (2018) without full reference entries; both are real publications and need entries in the module references.
+4. Seismographic, README section 7 step 4 (after its one re-check): a test added in the correction mixes two tests and two costs in one step. The README also cites a manifest row count (327) that is in the manifest, not in current-results.csv.
 
 ## 5. Limits that apply to all records
 
@@ -113,3 +121,4 @@ The newest author draft is the NOV 6 DRAFT PDF, exported 22 Nov. It has 25 pages
 - The external Porsche drive and the remote host deskstar could not be read by the builders. "Not on the Mac" does not mean "not held".
 - No model runs were made. Proposed tests carry cost estimates that are not measured.
 - Each module README and the deviations in each record give the module-specific limits.
+- Seismographic: work of session 371c6157 written after 18:10 UTC on 25 Nov 2026 (transfer measurement, pre-registered 8 March 2014 test) is live and not captured. Island waveform files were read for headers, checksums and gaps only, under the blind protocol.
