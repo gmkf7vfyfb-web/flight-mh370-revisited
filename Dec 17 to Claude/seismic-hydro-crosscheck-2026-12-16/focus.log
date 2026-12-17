@@ -1,0 +1,20 @@
+bands  rank                           sites        station1     station2  n impact50  arc_S50
+seven     3 H01W/PerthCanyon/SSEIR/Portland Amsterdam early Diego Garcia  1 00:25:55 37.82058
+ mode  association    row        site    clock  residual_s  allowance_s  measured_excess_dB
+seven          132 461063        H01W 00:51:05   19.900024    30.367798            0.940747
+seven          132 461063 PerthCanyon 00:53:28    9.252946    30.367798            4.902448
+seven          132 461063       SSEIR 00:45:35  -20.300049    30.367920            1.361850
+seven          132 461063    Portland 01:15:55   25.297009    30.367920            3.117168
+  two            6  23490        H01W 00:44:35   15.700073    16.218872            1.455888
+  two            6 176893        H01W 00:44:35   11.900024    18.197876            1.455888
+  two            6 368557        H01W 00:44:35   18.500000    18.786621            1.455888
+  two            6  23490 PerthCanyon 00:46:46   -0.355645    16.218872            2.296437
+  two            6 176893 PerthCanyon 00:46:46   -3.255670    18.197998            2.296437
+  two            6 368557 PerthCanyon 00:46:46    2.344428    18.786621            2.296437
+   row source_UTC     arc_S  impact_S  impact_E      D10           D7  energy_GJ Cocos_UTC  Cocos_residual_s Amsterdam early_UTC  Amsterdam early_residual_s Amsterdam late_UTC  Amsterdam late_residual_s Christmas_UTC  Christmas_residual_s Mauritius_UTC  Mauritius_residual_s Diego Garcia_UTC  Diego Garcia_residual_s  fit_gain_dB bands  association
+461063   00:25:55 37.820584 38.413017 89.040215 0.000040 2.206969e-08   1.412258  00:59:46        436.286804            00:37:16                   15.886336           00:37:16               -1014.113664      01:05:29            468.463344      01:06:37            226.648409         01:08:54                 4.350140     0.069847 seven          132
+ 23490   00:21:14 36.471885 36.696899 90.923271 0.000007 9.225423e-09   6.327617  00:52:31          1.004957            00:34:38                 -142.292511           00:34:38               -1172.292511      00:58:00             18.563956      01:02:50             -0.089648         01:03:24              -325.539496     1.226096   two            6
+176893   00:21:13 36.485728 36.779053 90.971809 0.000007 4.676117e-09   6.033466  00:52:36          5.521463            00:34:39                 -141.214119           00:34:39               -1171.214119      00:58:03             21.592573      01:02:54              4.023135         01:03:30              -319.577027     1.236009   two            6
+368557   00:21:22 36.430177 36.678165 91.010529 0.000007 9.853001e-09   6.070506  00:52:36          6.377009            00:34:51                 -128.874023           00:34:51               -1158.874023      00:58:04             22.650714      01:03:02             12.355406         01:03:34              -315.715255     1.235236   two            6
+Seven band top3 same two seismic sites bands  association  rank                           sites                              clocks        station1     station2   rows  n  mass_pct  effective_rows impact05 impact50 impact95  arc_S05  arc_S50  arc_S95  surface_S05  surface_S50  surface_S95  surface_E05  surface_E50  surface_E95
+seven          132     3 H01W/PerthCanyon/SSEIR/Portland 00:51:05/00:53:28/00:45:35/01:15:55 Amsterdam early Diego Garcia 461063  1     0.004             1.0 00:25:55 00:25:55 00:25:55 37.82058 37.82058 37.82058     38.41302     38.41302     38.41302     89.04021     89.04021     89.04021

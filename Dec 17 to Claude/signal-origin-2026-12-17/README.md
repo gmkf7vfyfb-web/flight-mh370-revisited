@@ -1,0 +1,43 @@
+# MH370 signal origin checks, 17 December 2026
+
+## Interpretation
+
+Neither retained association supplies persuasive evidence of an aircraft. The previous six-site description referred to a combination of time windows. Four hydrophone spectra passed a permissive score test, and two seismic peak windows were compatible with the same simulated flight row. None of this establishes six independent detections. These retrospective sensitivity tests use previously inspected data. They do not produce new false-alarm probabilities or impact weights.
+
+## Reproduction on this Mac
+
+Use the mh370-hydro Python environment. In this folder run probe.py, perth.py, diego.py, field.py, extra.py, spectral.py, timing.py, narrow.py, swiss.py, context.py and ridge.py in that order. Standard output is supplied in the logs, with dg.log for diego.py. The required full project inputs reside in the adjacent project directories, Downloads and the existing Claude Science project archive. The package includes processed data and scripts. It omits the original large input archives. No source files or flight weights were changed. All clocks are UTC.
+
+## Swissair 111
+
+Swissair-LMN.png and Swissair-LMN.npz use the three original 40 Hz CN.LMN channels from Downloads/mh370-inputs/seismic/swissair111/fdsnws.mseed and query.xml. The reference is 1998-09-03 01:31:18, the TSB estimate. The Canadian catalogue origin is one second earlier. LMN is Caledonia Mountain in New Brunswick. The Halifax record was unavailable. The P and S markers are the project's earlier causal picks at +27.53 and +48.30 seconds. These agree with the visible arrivals. A later simultaneous spike near +102 s was flagged as a probable instrument artefact in the earlier project and lies outside the plotted and scored intervals.
+
+Response removal to velocity uses a 0.2, 0.5, 15, 18 Hz prefilter. Waveforms use a fourth-order zero-phase 3–15 Hz bandpass. The spectrum and spectrogram use velocity before that display bandpass and sum power over the three components. Hann window lengths are 2 s with 0.1 s steps for the spectrogram and 4 s with 75% overlap for the Welch spectrum. The 27–72 s interval has 13.0 dB more integrated 6–8 Hz power than the −240 to −15 s background. The waveform at this regional, shallow-water example is a poor template for remote sound converted into ground motion at an island.
+
+Official investigation at https://www.tsb-bst.gc.ca/eng/rapports-reports/aviation/1998/a98h0003/a98h0003.html and Canadian seismic review at https://publications.gc.ca/collections/collection_2022/rncan-nrcan/m183-2/M183-2-8253-eng.pdf
+
+## Diego Garcia
+
+H2 row 461063 has a surface position of 38.4130°S, 89.0402°E at 00:25:54.96. The seventh-arc projection is 37.8206°S. Two timing models matter. The December acoustic forecast gives H08S 01:08:26.7. At 1.48 km/s on the WGS84 geodesic, H08S is predicted at 01:08:37.84 and II.DGAR at 01:08:54.35. The latter pair shares a propagation assumption and gives a differential of 16.51 s. Aligning with the strongest land second implies a hydrophone time near 01:08:46. Peak, onset and conversion time can differ.
+
+Diego-crosscheck.png uses Kadri 2024 Fig. 9d digitized pressure and the project's pre-existing H08S survey subtraction. The measured median pulse gap is 9.925 s. The separate Curtin Fig. 7 plotted detections have 20.2 s spacing near the candidate. Plot spacing cannot be taken as the airgun firing rate. No usable complete spectral H08S cell survives near H2. The digitized pressure envelope was still examined. Using the original local median template subtraction, cadence gate and 3 median-absolute-deviation score screen, 23 residual peaks survive the 10-minute panel. Only one is within ±40 s of 01:08:37.84, at 01:08:54.13 with score 3.2. None is within two seconds of any of the three hydrophone times above. A peak in this display is not an array detection. The Kadri 2019 Fig. 4 merged mark near 149° spans 11 by 12 pixels with roughly 15 s and 2.45° per pixel, so an exact time or bearing cannot be recovered from its centre. Curtin's nearby detections are on the known survey track near 35°, far from the predicted 156.5°. No raw synchronized H08S triplet was available for beamforming.
+
+The 2–6 Hz vertical velocity correlation of the two co-located instruments is 0.983 over 01:08:59–01:09:06. The 15 s horizontal axis calculated with the archived five-second Hann power method is 38.93° modulo 180°, linearity 0.355. It varies by band. The previously trained rotation of −33.72° would yield 72.65° modulo 180°, but the held-out calibration did not beat shuffled bearings (53 events, p = 0.329). The 39° axis cannot be used to identify a survey or rule out the flight row. Stacking energy relative to the actual published pulse times gives different peak lags across the two ten-minute panels. No stable pulse-to-land relation was established.
+
+The same 2–6 Hz three-component six-second RMS statistic reached 222 nm/s in the burst. On 1–7 March, in roughly two hours per day, 21 peaks separated by at least 15 s equalled or exceeded it across six dates. These are local amplitude peaks, not necessarily independent events. The largest absolute six-second normalized waveform correlation elsewhere in the control hours was 0.608. Neither measure establishes source identity. The separate original 15 s normalized detector scored 8.06 dB, below the 32.61 dB threshold. No matching simple water-path arrival was found for DGAR, COCO or OLIV in the local regional USGS extract using 1.40–1.55 km/s and 60 s additional error. This limited check does not rule out small events, indirect conversions, direct body waves or other sources.
+
+Hydrophone evidence includes https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf#page=373 and https://www.nature.com/articles/s41598-024-60529-1
+
+## Perth, Cape, Portland and the ridge
+
+Perth-context.png uses calibrated 250 Hz IMOS voltages with 10 s Hann windows stepped every second. The display uses zero padding to 0.05 Hz spacing. Recorders 3315 and 3376 sample different five-minute periods. Peak frequencies near 10.8 Hz recur in earlier files on both. The second through sixth harmonics do not form a stable simultaneous series above neighbouring frequencies. The archived whale-call catalogue has no secure species assignment for this line. Ship, animal and instrument-related explanations cannot be separated here.
+
+narrow.py reproduces the original target and background energies and then removes frequency bins from both. It scales model power by the retained fraction of bins within the affected one-third-octave band, assuming uniform model density inside that band. This is a sensitivity test. Removing 10.55–11.05 Hz reduces H1's two-band Perth excess from 2.30 to 0.62 dB and makes both original common fits negative. H2 falls from 4.90 to 1.85 dB but still passes at a weakest-site improvement of just 0.070 dB. Omitting the entire Perth 10 Hz band instead makes H2 negative. The file spectral.log gives exact details, including Cape bearing checks. Receiver ranks are descriptive within each available stream. Publication and recorder coverage differ.
+
+Ridge-context.png uses native Royer display columns. At the nominal H2 forecast of 00:45:14.7 a column was excluded by the earlier pulse-train screen. Eighteen preceding picked pulses fit a 10.027 s spacing, with an RMS residual of 0.455 s. The selected low-band maximum at 00:45:34.71 sits 0.76 s from an extrapolated pulse at 00:45:33.94, within one 1.56 s column. The earlier strong high-band pattern has weakened. This is a contamination warning, without a source identification.
+
+The original hydrophone allowance contains 5 s for half a cell, 9 s for the path and an extra guard for sparse flight samples. For H2 it totals 30.37 s. With only the first 14 s the selected quartet has zero qualifying rows, and the original joint row fails even at 25 s. One H1 sample still meets 14 s but fails the seven-band spectral comparison. A tighter test cannot exclude unmodelled physical travel-time variation.
+
+## Wider seismic context
+
+H1-context.png shows one-second vertical RMS in 2.817–7.082 Hz relative to each station's median from −300 to −30 s. One Mauritius station dominates. The four others show no comparable onset. A local source or site-specific amplification is plausible. Duration alone is inadequate for classifying these events. The existing four-island seismic-only timing search ranked 8th of 24 dates by the strongest paired match, and the 100-representative-station network test gave an empirical aggregate p of 0.259. See seismic-audit-2026-12-16/results.txt and network.txt in the project.

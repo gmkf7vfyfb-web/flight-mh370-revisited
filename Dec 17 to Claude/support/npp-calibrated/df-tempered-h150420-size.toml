@@ -1,0 +1,12 @@
+name = "df-tempered-h150420"
+particles_per_mode = [25000,12500,62500,12500,62500]
+seeds = [11,12,13,14]
+[output]
+handoff_rows = 3000
+route_samples = 500
+
+[sampler]
+temper_epochs = ["m1839","csl","m1941","m2041","m2141","m2241","m0011"]
+temper_stages = 16
+temper_target_ess = 0.35
+temper_max_stages = 32

@@ -1,0 +1,13 @@
+# Ulich and Bodin Candidate Suomi Light (CSL) as a position fix. Published apparent position 5.36855 N 94.12915 E, scan 18:55:37 UTC
+# (granule VNP02DNB.A2014066.1854, row 873 col 1310, scan 18:55:37.3). Aircraft position corrected for parallax (9.3 km east, FL380) as published:
+# 5.35385 N 94.21238 E. sd 1.0 NM: pixel 0.74 km, parallax spread for FL250-FL430 (1.2 km), 2 s scan-time uncertainty at 250 m/s (0.5 km).
+# Arrays replace on overlay, so all radar fixes are repeated unchanged. Heading and later turns are left free.
+[hypotheses.radar-fix]
+fixes = [
+  { epoch = "r0414", unix_s = 1394215454.0, latitude_deg = 5.7847, longitude_deg = 98.7552, sd_nm = 5.0 },
+  { epoch = "r0515", unix_s = 1394215515.0, latitude_deg = 5.8538, longitude_deg = 98.5485, sd_nm = 5.0 },
+  { epoch = "r0716", unix_s = 1394215636.0, latitude_deg = 5.9331, longitude_deg = 98.3613, sd_nm = 3.0 },
+  { epoch = "r1336", unix_s = 1394216016.0, latitude_deg = 6.196413, longitude_deg = 97.530141, sd_nm = 5.0 },
+  { epoch = "r1822", unix_s = 1394216532.0, latitude_deg = 6.5779, longitude_deg = 96.3410, sd_nm = 5.0 },
+  { epoch = "v1855c", unix_s = 1394218537.0, latitude_deg = 5.35385, longitude_deg = 94.21238, sd_nm = 1.0, outlier_fraction = 0.0 },
+]

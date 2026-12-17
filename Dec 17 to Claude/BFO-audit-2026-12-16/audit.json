@@ -1,0 +1,1436 @@
+{
+  "kind": "Numerical reproduction and sign diagnostics, no posterior rerun",
+  "python": "3.11.16 (main, Sep  2 2026, 23:33:55) [Clang 21.1.8 ]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "pandas": "2.3.3",
+  "rustc": "rustc 1.98.0 (88d9e12ae 2026-08-18)",
+  "sources": [
+    "https://arxiv.org/pdf/1702.02432#page=2",
+    "https://doi.org/10.1017/S037346331400068X",
+    "https://doi.org/10.1007/978-981-10-0379-0_5"
+  ],
+  "coordinates": "Signed degrees, east and north positive, vertical speed positive upward. Descent bounds positive down.",
+  "recorded_hz": [
+    182,
+    -2
+  ],
+  "level_flight_hz": [
+    260,
+    280
+  ],
+  "error_predicted_minus_measured_hz": [
+    -28,
+    18
+  ],
+  "noise_sd_run_j": 4.3177,
+  "cutoff": "Cruise BFO through 00:10:59 UTC. Final bursts separately at 00:19:29.416 and 00:19:37.443 UTC.",
+  "randomness": "Deterministic, fixed probes and existing saved rows. Archived seeds listed below.",
+  "Holland_Hz_per_100fpm": 1.7483887340032787,
+  "rates_order": [
+    "south minimum",
+    "north minimum",
+    "south maximum",
+    "north maximum"
+  ],
+  "rates": [
+    {
+      "treatment": "published",
+      "observed_hz": 182,
+      "startup": "warm-up",
+      "startup_hz": [
+        17,
+        136
+      ],
+      "adjusted_hz": [
+        28,
+        193
+      ],
+      "fpm": [
+        3941.1764705882356,
+        5117.64705882353,
+        13647.058823529413,
+        14823.529411764706
+      ],
+      "nearest100": [
+        3900,
+        5100,
+        13600,
+        14800
+      ]
+    },
+    {
+      "treatment": "Section III-A convention",
+      "observed_hz": 182,
+      "startup": "warm-up",
+      "startup_hz": [
+        17,
+        136
+      ],
+      "adjusted_hz": [
+        18,
+        183
+      ],
+      "fpm": [
+        4529.411764705883,
+        5705.882352941177,
+        14235.29411764706,
+        15411.764705882353
+      ],
+      "nearest100": [
+        4500,
+        5700,
+        14200,
+        15400
+      ]
+    },
+    {
+      "treatment": "Section III-A and full coefficient",
+      "observed_hz": 182,
+      "startup": "warm-up",
+      "startup_hz": [
+        17,
+        136
+      ],
+      "adjusted_hz": [
+        18,
+        183
+      ],
+      "fpm": [
+        4404.054916534117,
+        5547.965284465056,
+        13841.315451964369,
+        14985.225819895308
+      ],
+      "nearest100": [
+        4400,
+        5500,
+        13800,
+        15000
+      ]
+    },
+    {
+      "treatment": "published signs and full coefficient",
+      "observed_hz": 182,
+      "startup": "warm-up",
+      "startup_hz": [
+        17,
+        136
+      ],
+      "adjusted_hz": [
+        28,
+        193
+      ],
+      "fpm": [
+        3832.099732568647,
+        4976.010100499587,
+        13269.360267998898,
+        14413.270635929837
+      ],
+      "nearest100": [
+        3800,
+        5000,
+        13300,
+        14400
+      ]
+    },
+    {
+      "treatment": "published",
+      "observed_hz": -2,
+      "startup": "warm-up",
+      "startup_hz": [
+        17,
+        130
+      ],
+      "adjusted_hz": [
+        -150,
+        9
+      ],
+      "fpm": [
+        14764.705882352942,
+        15941.176470588236,
+        24117.64705882353,
+        25294.117647058825
+      ],
+      "nearest100": [
+        14800,
+        15900,
+        24100,
+        25300
+      ]
+    },
+    {
+      "treatment": "Section III-A convention",
+      "observed_hz": -2,
+      "startup": "warm-up",
+      "startup_hz": [
+        17,
+        130
+      ],
+      "adjusted_hz": [
+        -160,
+        -1
+      ],
+      "fpm": [
+        15352.94117647059,
+        16529.41176470588,
+        24705.88235294118,
+        25882.352941176472
+      ],
+      "nearest100": [
+        15400,
+        16500,
+        24700,
+        25900
+      ]
+    },
+    {
+      "treatment": "Section III-A and full coefficient",
+      "observed_hz": -2,
+      "startup": "warm-up",
+      "startup_hz": [
+        17,
+        130
+      ],
+      "adjusted_hz": [
+        -160,
+        -1
+      ],
+      "fpm": [
+        14928.03030149876,
+        16071.9406694297,
+        24022.117726549728,
+        25166.02809448067
+      ],
+      "nearest100": [
+        14900,
+        16100,
+        24000,
+        25200
+      ]
+    },
+    {
+      "treatment": "published signs and full coefficient",
+      "observed_hz": -2,
+      "startup": "warm-up",
+      "startup_hz": [
+        17,
+        130
+      ],
+      "adjusted_hz": [
+        -150,
+        9
+      ],
+      "fpm": [
+        14356.075117533292,
+        15499.98548546423,
+        23450.16254258426,
+        24594.0729105152
+      ],
+      "nearest100": [
+        14400,
+        15500,
+        23500,
+        24600
+      ]
+    },
+    {
+      "treatment": "published",
+      "observed_hz": 182,
+      "startup": "none",
+      "startup_hz": [
+        0,
+        0
+      ],
+      "adjusted_hz": [
+        164,
+        210
+      ],
+      "fpm": [
+        2941.1764705882356,
+        4117.64705882353,
+        5647.058823529412,
+        6823.529411764706
+      ],
+      "nearest100": [
+        2900,
+        4100,
+        5600,
+        6800
+      ]
+    },
+    {
+      "treatment": "Section III-A convention",
+      "observed_hz": 182,
+      "startup": "none",
+      "startup_hz": [
+        0,
+        0
+      ],
+      "adjusted_hz": [
+        154,
+        200
+      ],
+      "fpm": [
+        3529.4117647058824,
+        4705.882352941177,
+        6235.294117647059,
+        7411.764705882353
+      ],
+      "nearest100": [
+        3500,
+        4700,
+        6200,
+        7400
+      ]
+    },
+    {
+      "treatment": "Section III-A and full coefficient",
+      "observed_hz": 182,
+      "startup": "none",
+      "startup_hz": [
+        0,
+        0
+      ],
+      "adjusted_hz": [
+        154,
+        200
+      ],
+      "fpm": [
+        3431.7311037928184,
+        4575.641471723758,
+        6062.724950033979,
+        7206.635317964919
+      ],
+      "nearest100": [
+        3400,
+        4600,
+        6100,
+        7200
+      ]
+    },
+    {
+      "treatment": "published signs and full coefficient",
+      "observed_hz": 182,
+      "startup": "none",
+      "startup_hz": [
+        0,
+        0
+      ],
+      "adjusted_hz": [
+        164,
+        210
+      ],
+      "fpm": [
+        2859.775919827349,
+        4003.6862877582885,
+        5490.76976606851,
+        6634.680133999449
+      ],
+      "nearest100": [
+        2900,
+        4000,
+        5500,
+        6600
+      ]
+    },
+    {
+      "treatment": "published",
+      "observed_hz": -2,
+      "startup": "none",
+      "startup_hz": [
+        0,
+        0
+      ],
+      "adjusted_hz": [
+        -20,
+        26
+      ],
+      "fpm": [
+        13764.705882352942,
+        14941.176470588236,
+        16470.58823529412,
+        17647.058823529413
+      ],
+      "nearest100": [
+        13800,
+        14900,
+        16500,
+        17600
+      ]
+    },
+    {
+      "treatment": "Section III-A convention",
+      "observed_hz": -2,
+      "startup": "none",
+      "startup_hz": [
+        0,
+        0
+      ],
+      "adjusted_hz": [
+        -30,
+        16
+      ],
+      "fpm": [
+        14352.94117647059,
+        15529.411764705883,
+        17058.823529411766,
+        18235.29411764706
+      ],
+      "nearest100": [
+        14400,
+        15500,
+        17100,
+        18200
+      ]
+    },
+    {
+      "treatment": "Section III-A and full coefficient",
+      "observed_hz": -2,
+      "startup": "none",
+      "startup_hz": [
+        0,
+        0
+      ],
+      "adjusted_hz": [
+        -30,
+        16
+      ],
+      "fpm": [
+        13955.706488757462,
+        15099.6168566884,
+        16586.700334998623,
+        17730.610702929564
+      ],
+      "nearest100": [
+        14000,
+        15100,
+        16600,
+        17700
+      ]
+    },
+    {
+      "treatment": "published signs and full coefficient",
+      "observed_hz": -2,
+      "startup": "none",
+      "startup_hz": [
+        0,
+        0
+      ],
+      "adjusted_hz": [
+        -20,
+        26
+      ],
+      "fpm": [
+        13383.751304791993,
+        14527.661672722932,
+        16014.745151033154,
+        17158.655518964093
+      ],
+      "nearest100": [
+        13400,
+        14500,
+        16000,
+        17200
+      ]
+    }
+  ],
+  "published_midpoint_accel_g": 0.6928461809078534,
+  "differential_g_unchanged_level_and_equal_noise": [
+    0.6570096927099501,
+    0.6791560868462408
+  ],
+  "linear_fit_0019_Hz": 253.51735870268973,
+  "common_probe": "Both Rust modules and November Python run with the same satellite inputs at 37.2 S, 89.64043622 E, 35000 ft, 450 kt due south, bias 150 Hz. Vectors are level BFO and changes for -1000 and +1000 ft/min, in Hz.",
+  "hashes": {
+    "/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/eof_fast_lib.py": "54cf365023229544f2a3aa44a87623050bdba13ac3211ff77d9cd2197870bf09",
+    "/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/a1gen_final.py": "5abd93e734da264ebb5d476394628b167c6f2f2e9da80b4910b4275f11c8ccf6",
+    "/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/repo/Claude Science Project Sep 29/engine/data/satellite-ephemeris-inmarsat.csv": "3601c96ca1ce9236b9f157a5c7484e6bb5e7eeaf843553f26fee0ece70ca7aff",
+    "/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/repo/Claude Science Project Sep 29/engine/data/satcom-observations.csv": "8ec8c211cf53dd765d4f1da26a39778124b7710c0e1710380d1bb0e3704f0187",
+    "/Users/pete/Documents/MH370-analysis/BFO-audit-2026-12-16/probe.rs": "3c08224c89d5694d87b5ab4ff461c9bdc28a54d04e54f173660700d39734469f",
+    "/Users/pete/Projects/MH370/research/sept-29-Claude Code-advances/code/crates/geo/src/lib.rs": "f1ea036367f66edf72f38c47e7bd5f71bc3cc0d8da926791df7f367306ba2170",
+    "/Users/pete/Projects/MH370/research/sept-29-Claude Code-advances/code/crates/satcom/src/lib.rs": "31d686b2fb6ac26140821eec6dd28042d7c934233a94ddc63551dc763a49d6ac",
+    "/Users/pete/Downloads/mh370-settling-work-j/settling-engine/crates/geo/src/lib.rs": "f1ea036367f66edf72f38c47e7bd5f71bc3cc0d8da926791df7f367306ba2170",
+    "/Users/pete/Downloads/mh370-settling-work-j/settling-engine/crates/satcom/src/lib.rs": "e40d04a691c02c93bcbb7cc96d65c1a7b97ddbbe12f0a7d6b1206e6f4877b1e0",
+    "/private/tmp/mh370-dec16-analysis/engine/crates/geo/src/lib.rs": "f1ea036367f66edf72f38c47e7bd5f71bc3cc0d8da926791df7f367306ba2170",
+    "/private/tmp/mh370-dec16-analysis/engine/crates/satcom/src/lib.rs": "e40d04a691c02c93bcbb7cc96d65c1a7b97ddbbe12f0a7d6b1206e6f4877b1e0"
+  },
+  "probes": {
+    "/Users/pete/Projects/MH370/research/sept-29-Claude Code-advances/code": {
+      "m0019a": [
+        258.5258814472,
+        -17.5263437704,
+        17.5263437704
+      ],
+      "KLIA": [
+        88.3147179395
+      ],
+      "ideal": [
+        0.0
+      ],
+      "m0019b": [
+        258.5876291514,
+        -17.5266696767,
+        17.5266696767
+      ]
+    },
+    "/Users/pete/Downloads/mh370-settling-work-j/settling-engine": {
+      "m0019a": [
+        258.5258814472,
+        -17.5263437704,
+        17.5263437704
+      ],
+      "KLIA": [
+        88.3147179395
+      ],
+      "ideal": [
+        0.0
+      ],
+      "m0019b": [
+        258.5876291514,
+        -17.5266696767,
+        17.5266696767
+      ]
+    },
+    "/private/tmp/mh370-dec16-analysis/engine": {
+      "m0019a": [
+        258.5258814472,
+        -17.5263437704,
+        17.5263437704
+      ],
+      "KLIA": [
+        88.3147179395
+      ],
+      "ideal": [
+        0.0
+      ],
+      "m0019b": [
+        258.5876291514,
+        -17.5266696767,
+        17.5266696767
+      ]
+    }
+  },
+  "unit_tests": {
+    "/Users/pete/Projects/MH370/research/sept-29-Claude Code-advances/code": "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+    "/Users/pete/Downloads/mh370-settling-work-j/settling-engine": "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+    "/private/tmp/mh370-dec16-analysis/engine": "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+  },
+  "build_record": {
+    "source_commit": "1244b7c6f0843b9f7f5a8621c577fd1ef4943c23",
+    "tags": "run-j",
+    "compared_compiler_and_runtime_files": 358,
+    "differences_from_source_worktree": [],
+    "executable_sha256": "dc1e15b7ab69f8228449b27c86a8e1f8a4d95df2b867148d73b2a71117f86f9d",
+    "worktree_changes": "M \"Claude Science Project Sep 29/engine/hypotheses/radar-fix/lib.rs\""
+  },
+  "Python_probe": {
+    "m0019a": [
+      258.52588144719306,
+      -17.526343770399535,
+      17.526343770399762
+    ],
+    "m0019b": [
+      258.5876291514118,
+      -17.526669676724737,
+      17.52666967672485
+    ]
+  },
+  "cruise": {
+    "/Users/pete/Projects/MH370/research/sept-29-Claude Code-advances/code/runs/davey2016/run.json": {
+      "revision": "e83eb49-dirty",
+      "files": [
+        "config/davey2016.toml"
+      ],
+      "vertical_rate": "zero per original filter source",
+      "bfo_sd": 7.0,
+      "assignment": {
+        "m0011.bfo": "cruise filter",
+        "m0011.bto": "cruise filter",
+        "m0019a.bto": "cruise filter",
+        "m0019b.bto": "cruise filter",
+        "m1825.bto": "cruise filter",
+        "m1828a.bfo": "cruise filter",
+        "m1828a.bto": "cruise filter",
+        "m1828b.bfo": "cruise filter",
+        "m1828b.bto": "cruise filter",
+        "m1839.bfo": "cruise filter",
+        "m1941.bfo": "cruise filter",
+        "m1941.bto": "cruise filter",
+        "m2041.bfo": "cruise filter",
+        "m2041.bto": "cruise filter",
+        "m2141.bfo": "cruise filter",
+        "m2141.bto": "cruise filter",
+        "m2241.bfo": "cruise filter",
+        "m2241.bto": "cruise filter",
+        "m2315.bfo": "cruise filter"
+      }
+    },
+    "/Users/pete/Downloads/mh370-exchange/core/run-j/run-j-repro-r600/run.json": {
+      "revision": "1244b7c",
+      "files": [
+        "config/davey2016-inmarsat.toml",
+        "config/sensitivity/no-exhaustion-prior.toml",
+        "config/sensitivity/fuel-fixes/s1-factor.toml",
+        "config/sensitivity/fuel-fixes/s2-temperature.toml",
+        "config/sensitivity/fuel-fixes/s3-internal.toml",
+        "config/sensitivity/fuel-fixes/s4-ceiling.toml",
+        "config/sensitivity/fuel-fixes/s5-hard-reject.toml",
+        "config/sensitivity/fuel-fixes/s6-tanks.toml",
+        "config/sensitivity/reference-snapshots.toml",
+        "config/sensitivity/early-families/radar-full.toml",
+        "config/sensitivity/fuel-fixes/s7-single-engine.toml",
+        "config/sensitivity/fuel-fixes/s8-hold-taper.toml",
+        "config/sensitivity/fuel-fixes/inop-flow-fix.toml",
+        "config/sensitivity/handoff-lookahead-d.toml",
+        "config/sensitivity/run-j/obs-bfo432.toml",
+        "config/sensitivity/run-j/kx.toml",
+        "config/sensitivity/run-j/size-repro-r600.toml",
+        "config/sensitivity/run-j/companion-r600.toml"
+      ],
+      "vertical_rate": true,
+      "bfo_sd": 4.3177,
+      "assignment": {
+        "m0011.bfo": "cruise filter",
+        "m0011.bto": "cruise filter",
+        "m0019a.bto": "cruise filter",
+        "m0019b.bto": "cruise filter",
+        "m1825.bto": "cruise filter",
+        "m1825r600.bfo": "cruise filter",
+        "m1825r600.bto": "cruise filter",
+        "m1828a.bfo": "cruise filter",
+        "m1828a.bto": "cruise filter",
+        "m1828b.bfo": "cruise filter",
+        "m1828b.bto": "cruise filter",
+        "m1839.bfo": "cruise filter",
+        "m1941.bfo": "cruise filter",
+        "m1941.bto": "cruise filter",
+        "m2041.bfo": "cruise filter",
+        "m2041.bto": "cruise filter",
+        "m2141.bfo": "cruise filter",
+        "m2141.bto": "cruise filter",
+        "m2241.bfo": "cruise filter",
+        "m2241.bto": "cruise filter",
+        "m2315.bfo": "cruise filter",
+        "radar:b1815": "radar-fix",
+        "radar:b1817": "radar-fix",
+        "radar:b1819": "radar-fix",
+        "radar:b1821": "radar-fix",
+        "radar:r0414": "radar-fix",
+        "radar:r0515": "radar-fix",
+        "radar:r0716": "radar-fix",
+        "radar:r1336": "radar-fix",
+        "radar:r1822": "radar-fix"
+      }
+    },
+    "/Users/pete/Downloads/mh370-exchange/core/run-j/run-j-repro-r600bfo/run.json": {
+      "revision": "1244b7c",
+      "files": [
+        "config/davey2016-inmarsat.toml",
+        "config/sensitivity/no-exhaustion-prior.toml",
+        "config/sensitivity/fuel-fixes/s1-factor.toml",
+        "config/sensitivity/fuel-fixes/s2-temperature.toml",
+        "config/sensitivity/fuel-fixes/s3-internal.toml",
+        "config/sensitivity/fuel-fixes/s4-ceiling.toml",
+        "config/sensitivity/fuel-fixes/s5-hard-reject.toml",
+        "config/sensitivity/fuel-fixes/s6-tanks.toml",
+        "config/sensitivity/reference-snapshots.toml",
+        "config/sensitivity/early-families/radar-full.toml",
+        "config/sensitivity/fuel-fixes/s7-single-engine.toml",
+        "config/sensitivity/fuel-fixes/s8-hold-taper.toml",
+        "config/sensitivity/fuel-fixes/inop-flow-fix.toml",
+        "config/sensitivity/handoff-lookahead-d.toml",
+        "config/sensitivity/run-j/obs-bfo432.toml",
+        "config/sensitivity/run-j/kx.toml",
+        "config/sensitivity/run-j/size-repro-r600bfo.toml",
+        "config/sensitivity/run-j/companion-r600bfo.toml"
+      ],
+      "vertical_rate": true,
+      "bfo_sd": 4.3177,
+      "assignment": {
+        "m0011.bfo": "cruise filter",
+        "m0011.bto": "cruise filter",
+        "m0019a.bto": "cruise filter",
+        "m0019b.bto": "cruise filter",
+        "m1825.bto": "cruise filter",
+        "m1825r600.bfo": "cruise filter",
+        "m1828a.bfo": "cruise filter",
+        "m1828a.bto": "cruise filter",
+        "m1828b.bfo": "cruise filter",
+        "m1828b.bto": "cruise filter",
+        "m1839.bfo": "cruise filter",
+        "m1941.bfo": "cruise filter",
+        "m1941.bto": "cruise filter",
+        "m2041.bfo": "cruise filter",
+        "m2041.bto": "cruise filter",
+        "m2141.bfo": "cruise filter",
+        "m2141.bto": "cruise filter",
+        "m2241.bfo": "cruise filter",
+        "m2241.bto": "cruise filter",
+        "m2315.bfo": "cruise filter",
+        "radar:b1815": "radar-fix",
+        "radar:b1817": "radar-fix",
+        "radar:b1819": "radar-fix",
+        "radar:b1821": "radar-fix",
+        "radar:r0414": "radar-fix",
+        "radar:r0515": "radar-fix",
+        "radar:r0716": "radar-fix",
+        "radar:r1336": "radar-fix",
+        "radar:r1822": "radar-fix"
+      }
+    },
+    "/Users/pete/Downloads/mh370-exchange/core/run-j/run-j-repro-radar/run.json": {
+      "revision": "1244b7c",
+      "files": [
+        "config/davey2016-inmarsat.toml",
+        "config/sensitivity/no-exhaustion-prior.toml",
+        "config/sensitivity/fuel-fixes/s1-factor.toml",
+        "config/sensitivity/fuel-fixes/s2-temperature.toml",
+        "config/sensitivity/fuel-fixes/s3-internal.toml",
+        "config/sensitivity/fuel-fixes/s4-ceiling.toml",
+        "config/sensitivity/fuel-fixes/s5-hard-reject.toml",
+        "config/sensitivity/fuel-fixes/s6-tanks.toml",
+        "config/sensitivity/reference-snapshots.toml",
+        "config/sensitivity/early-families/radar-full.toml",
+        "config/sensitivity/fuel-fixes/s7-single-engine.toml",
+        "config/sensitivity/fuel-fixes/s8-hold-taper.toml",
+        "config/sensitivity/fuel-fixes/inop-flow-fix.toml",
+        "config/sensitivity/handoff-lookahead-d.toml",
+        "config/sensitivity/run-j/obs-bfo432.toml",
+        "config/sensitivity/run-j/kx.toml",
+        "config/sensitivity/run-j/size-repro.toml"
+      ],
+      "vertical_rate": true,
+      "bfo_sd": 4.3177,
+      "assignment": {
+        "m0011.bfo": "cruise filter",
+        "m0011.bto": "cruise filter",
+        "m0019a.bto": "cruise filter",
+        "m0019b.bto": "cruise filter",
+        "m1825.bto": "cruise filter",
+        "m1828a.bfo": "cruise filter",
+        "m1828a.bto": "cruise filter",
+        "m1828b.bfo": "cruise filter",
+        "m1828b.bto": "cruise filter",
+        "m1839.bfo": "cruise filter",
+        "m1941.bfo": "cruise filter",
+        "m1941.bto": "cruise filter",
+        "m2041.bfo": "cruise filter",
+        "m2041.bto": "cruise filter",
+        "m2141.bfo": "cruise filter",
+        "m2141.bto": "cruise filter",
+        "m2241.bfo": "cruise filter",
+        "m2241.bto": "cruise filter",
+        "m2315.bfo": "cruise filter",
+        "radar:b1815": "radar-fix",
+        "radar:b1817": "radar-fix",
+        "radar:b1819": "radar-fix",
+        "radar:b1821": "radar-fix",
+        "radar:r0414": "radar-fix",
+        "radar:r0515": "radar-fix",
+        "radar:r0716": "radar-fix",
+        "radar:r1336": "radar-fix",
+        "radar:r1822": "radar-fix"
+      }
+    },
+    "/Users/pete/Downloads/mh370-exchange/core/run-j/run-j-waypoints/run.json": {
+      "revision": "1244b7c",
+      "files": [
+        "config/davey2016-inmarsat.toml",
+        "config/sensitivity/no-exhaustion-prior.toml",
+        "config/sensitivity/fuel-fixes/s1-factor.toml",
+        "config/sensitivity/fuel-fixes/s2-temperature.toml",
+        "config/sensitivity/fuel-fixes/s3-internal.toml",
+        "config/sensitivity/fuel-fixes/s4-ceiling.toml",
+        "config/sensitivity/fuel-fixes/s5-hard-reject.toml",
+        "config/sensitivity/fuel-fixes/s6-tanks.toml",
+        "config/sensitivity/reference-snapshots.toml",
+        "config/sensitivity/early-families/radar-full.toml",
+        "config/sensitivity/fuel-fixes/s7-single-engine.toml",
+        "config/sensitivity/fuel-fixes/s8-hold-taper.toml",
+        "config/sensitivity/fuel-fixes/inop-flow-fix.toml",
+        "config/sensitivity/early-families/speed-envelope-throughout.toml",
+        "config/sensitivity/handoff-lookahead-d.toml",
+        "config/sensitivity/run-j/obs-bfo432.toml",
+        "config/sensitivity/run-j/kx.toml",
+        "config/sensitivity/early-families/route-sampler.toml",
+        "config/sensitivity/run-j/size-sampler.toml"
+      ],
+      "vertical_rate": true,
+      "bfo_sd": 4.3177,
+      "assignment": {
+        "m0011.bfo": "cruise filter",
+        "m0011.bto": "cruise filter",
+        "m0019a.bto": "cruise filter",
+        "m0019b.bto": "cruise filter",
+        "m1825.bto": "cruise filter",
+        "m1828a.bfo": "cruise filter",
+        "m1828a.bto": "cruise filter",
+        "m1828b.bfo": "cruise filter",
+        "m1828b.bto": "cruise filter",
+        "m1839.bfo": "cruise filter",
+        "m1941.bfo": "cruise filter",
+        "m1941.bto": "cruise filter",
+        "m2041.bfo": "cruise filter",
+        "m2041.bto": "cruise filter",
+        "m2141.bfo": "cruise filter",
+        "m2141.bto": "cruise filter",
+        "m2241.bfo": "cruise filter",
+        "m2241.bto": "cruise filter",
+        "m2315.bfo": "cruise filter",
+        "radar:b1815": "radar-fix",
+        "radar:b1817": "radar-fix",
+        "radar:b1819": "radar-fix",
+        "radar:b1821": "radar-fix",
+        "radar:r0414": "radar-fix",
+        "radar:r0515": "radar-fix",
+        "radar:r0716": "radar-fix",
+        "radar:r1336": "radar-fix",
+        "radar:r1822": "radar-fix"
+      }
+    }
+  },
+  "archive_method": "First 8192 rows per seed. Unweighted regression of predicted BFO (observation minus innovation) on vertical speed where available, as a sign diagnostic only. Independently check up to 16 finite stored joint log likelihoods per seed against a two-dimensional Gaussian with covariance from the 00:11 bias and quadrature over second offset U[17,130] Hz and independent first-minus-second U[0,6] Hz. Compressed archives use float32.",
+  "archive": [
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-1",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-1/impacts32.npy",
+      "m0019a": {
+        "rows": 5210,
+        "Hz_per_1000_fpm": 17.565816190352876
+      },
+      "m0019b": {
+        "rows": 5158,
+        "Hz_per_1000_fpm": 17.5676327330697
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.967459444074393e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-10",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-10/impacts32.npy",
+      "m0019a": {
+        "rows": 5447,
+        "Hz_per_1000_fpm": 17.51730493959007
+      },
+      "m0019b": {
+        "rows": 5504,
+        "Hz_per_1000_fpm": 17.572436552840454
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.600121284184297e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-11",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-11/impacts32.npy",
+      "m0019a": {
+        "rows": 4164,
+        "Hz_per_1000_fpm": 17.50293302809114
+      },
+      "m0019b": {
+        "rows": 4169,
+        "Hz_per_1000_fpm": 17.540573443335308
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.1715100370679465e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-12",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-12/impacts32.npy",
+      "m0019a": {
+        "rows": 4237,
+        "Hz_per_1000_fpm": 17.601296908484354
+      },
+      "m0019b": {
+        "rows": 4314,
+        "Hz_per_1000_fpm": 17.642833497876474
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.03502928997068e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-13",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-13/impacts32.npy",
+      "m0019a": {
+        "rows": 3948,
+        "Hz_per_1000_fpm": 17.58668233173056
+      },
+      "m0019b": {
+        "rows": 3973,
+        "Hz_per_1000_fpm": 17.63898366596154
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.2686262294892003e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-14",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-14/impacts32.npy",
+      "m0019a": {
+        "rows": 4759,
+        "Hz_per_1000_fpm": 17.58666591443549
+      },
+      "m0019b": {
+        "rows": 4815,
+        "Hz_per_1000_fpm": 17.616844204951292
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.819560011995236e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-15",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-15/impacts32.npy",
+      "m0019a": {
+        "rows": 3865,
+        "Hz_per_1000_fpm": 17.493513496859205
+      },
+      "m0019b": {
+        "rows": 3890,
+        "Hz_per_1000_fpm": 17.562163725664647
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.0599495766427935e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-16",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-16/impacts32.npy",
+      "m0019a": {
+        "rows": 3903,
+        "Hz_per_1000_fpm": 17.58766831236588
+      },
+      "m0019b": {
+        "rows": 3888,
+        "Hz_per_1000_fpm": 17.597081505253023
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.670679128868869e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-2",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-2/impacts32.npy",
+      "m0019a": {
+        "rows": 4863,
+        "Hz_per_1000_fpm": 17.499927464192147
+      },
+      "m0019b": {
+        "rows": 4852,
+        "Hz_per_1000_fpm": 17.570020912824724
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.839635359919157e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-3",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-3/impacts32.npy",
+      "m0019a": {
+        "rows": 4075,
+        "Hz_per_1000_fpm": 17.543628269561122
+      },
+      "m0019b": {
+        "rows": 4049,
+        "Hz_per_1000_fpm": 17.625552552109212
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.2584385132186071e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-4",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-4/impacts32.npy",
+      "m0019a": {
+        "rows": 4053,
+        "Hz_per_1000_fpm": 17.540384656978905
+      },
+      "m0019b": {
+        "rows": 4432,
+        "Hz_per_1000_fpm": 17.568705928665143
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.0739686871374943e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-5",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-5/impacts32.npy",
+      "m0019a": {
+        "rows": 4030,
+        "Hz_per_1000_fpm": 17.477758983473283
+      },
+      "m0019b": {
+        "rows": 4020,
+        "Hz_per_1000_fpm": 17.546392724148596
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.803035436864775e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-6",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-6/impacts32.npy",
+      "m0019a": {
+        "rows": 5174,
+        "Hz_per_1000_fpm": 17.472311084377274
+      },
+      "m0019b": {
+        "rows": 5450,
+        "Hz_per_1000_fpm": 17.524118333486953
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.56066608525407e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-7",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-7/impacts32.npy",
+      "m0019a": {
+        "rows": 4520,
+        "Hz_per_1000_fpm": 17.584360887180143
+      },
+      "m0019b": {
+        "rows": 4513,
+        "Hz_per_1000_fpm": 17.625632039561854
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.974834097495659e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-8",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-8/impacts32.npy",
+      "m0019a": {
+        "rows": 4220,
+        "Hz_per_1000_fpm": 17.681317551616935
+      },
+      "m0019b": {
+        "rows": 4200,
+        "Hz_per_1000_fpm": 17.660010511147433
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.8737203902219335e-05
+    },
+    {
+      "family": "run-j-repro-radar",
+      "seed": "seed-9",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-repro-radar/seed-9/impacts32.npy",
+      "m0019a": {
+        "rows": 4461,
+        "Hz_per_1000_fpm": 17.543910808765585
+      },
+      "m0019b": {
+        "rows": 4428,
+        "Hz_per_1000_fpm": 17.572879167579945
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.3029956082609715e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-1",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-1/impacts32.npy",
+      "m0019a": {
+        "rows": 3426,
+        "Hz_per_1000_fpm": 17.576006558154628
+      },
+      "m0019b": {
+        "rows": 3444,
+        "Hz_per_1000_fpm": 17.62517577840525
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.7109136109638712e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-10",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-10/impacts32.npy",
+      "m0019a": {
+        "rows": 4192,
+        "Hz_per_1000_fpm": 17.4419877697367
+      },
+      "m0019b": {
+        "rows": 4195,
+        "Hz_per_1000_fpm": 17.509292241403916
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.741593666793051e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-11",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-11/impacts32.npy",
+      "m0019a": {
+        "rows": 4850,
+        "Hz_per_1000_fpm": 17.344321273742036
+      },
+      "m0019b": {
+        "rows": 4863,
+        "Hz_per_1000_fpm": 17.43059593210888
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.4970257851132374e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-12",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-12/impacts32.npy",
+      "m0019a": {
+        "rows": 3890,
+        "Hz_per_1000_fpm": 17.460672417629237
+      },
+      "m0019b": {
+        "rows": 3874,
+        "Hz_per_1000_fpm": 17.540330864867386
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.8778022820242768e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-13",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-13/impacts32.npy",
+      "m0019a": {
+        "rows": 4363,
+        "Hz_per_1000_fpm": 17.522590344625424
+      },
+      "m0019b": {
+        "rows": 4362,
+        "Hz_per_1000_fpm": 17.570133303139517
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.4358537669068028e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-14",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-14/impacts32.npy",
+      "m0019a": {
+        "rows": 4400,
+        "Hz_per_1000_fpm": 17.52131449179854
+      },
+      "m0019b": {
+        "rows": 4385,
+        "Hz_per_1000_fpm": 17.590021494778142
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.564807439535798e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-15",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-15/impacts32.npy",
+      "m0019a": {
+        "rows": 4013,
+        "Hz_per_1000_fpm": 17.569309110135176
+      },
+      "m0019b": {
+        "rows": 4028,
+        "Hz_per_1000_fpm": 17.60300971640419
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.2490477459436988e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-16",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-16/impacts32.npy",
+      "m0019a": {
+        "rows": 3587,
+        "Hz_per_1000_fpm": 17.669242080948926
+      },
+      "m0019b": {
+        "rows": 3591,
+        "Hz_per_1000_fpm": 17.671391744733455
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.54303499755315e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-17",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-17/impacts32.npy",
+      "m0019a": {
+        "rows": 4314,
+        "Hz_per_1000_fpm": 17.45012095224711
+      },
+      "m0019b": {
+        "rows": 4342,
+        "Hz_per_1000_fpm": 17.55352762450658
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 9.386513568188093e-06
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-18",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-18/impacts32.npy",
+      "m0019a": {
+        "rows": 4123,
+        "Hz_per_1000_fpm": 17.472140031533566
+      },
+      "m0019b": {
+        "rows": 4143,
+        "Hz_per_1000_fpm": 17.535549803830456
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.6133694543896127e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-19",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-19/impacts32.npy",
+      "m0019a": {
+        "rows": 4850,
+        "Hz_per_1000_fpm": 17.447869746035536
+      },
+      "m0019b": {
+        "rows": 4855,
+        "Hz_per_1000_fpm": 17.51554367681126
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.7885473684818862e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-2",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-2/impacts32.npy",
+      "m0019a": {
+        "rows": 4685,
+        "Hz_per_1000_fpm": 17.469210547193008
+      },
+      "m0019b": {
+        "rows": 4676,
+        "Hz_per_1000_fpm": 17.529587900455297
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.4260960540468659e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-20",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-20/impacts32.npy",
+      "m0019a": {
+        "rows": 4607,
+        "Hz_per_1000_fpm": 17.50664932295559
+      },
+      "m0019b": {
+        "rows": 4606,
+        "Hz_per_1000_fpm": 17.554570591702355
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.309576390757684e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-21",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-21/impacts32.npy",
+      "m0019a": {
+        "rows": 4785,
+        "Hz_per_1000_fpm": 17.417113137941104
+      },
+      "m0019b": {
+        "rows": 4776,
+        "Hz_per_1000_fpm": 17.48296672711321
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.4881713216018397e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-22",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-22/impacts32.npy",
+      "m0019a": {
+        "rows": 4373,
+        "Hz_per_1000_fpm": 17.495077889478964
+      },
+      "m0019b": {
+        "rows": 4373,
+        "Hz_per_1000_fpm": 17.562848693468545
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.6380971175067316e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-23",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-23/impacts32.npy",
+      "m0019a": {
+        "rows": 3823,
+        "Hz_per_1000_fpm": 17.472967621358343
+      },
+      "m0019b": {
+        "rows": 3818,
+        "Hz_per_1000_fpm": 17.538479414680065
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.31072407927968e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-24",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-24/impacts32.npy",
+      "m0019a": {
+        "rows": 5576,
+        "Hz_per_1000_fpm": 17.445199982887544
+      },
+      "m0019b": {
+        "rows": 5872,
+        "Hz_per_1000_fpm": 17.49229515247744
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 8.184639938235705e-06
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-3",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-3/impacts32.npy",
+      "m0019a": {
+        "rows": 5088,
+        "Hz_per_1000_fpm": 17.527958539692033
+      },
+      "m0019b": {
+        "rows": 5093,
+        "Hz_per_1000_fpm": 17.56041925965801
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 3.044479680625045e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-4",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-4/impacts32.npy",
+      "m0019a": {
+        "rows": 4626,
+        "Hz_per_1000_fpm": 17.436557165036913
+      },
+      "m0019b": {
+        "rows": 4663,
+        "Hz_per_1000_fpm": 17.524010306527998
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 9.853716562702175e-06
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-5",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-5/impacts32.npy",
+      "m0019a": {
+        "rows": 4178,
+        "Hz_per_1000_fpm": 17.469307501146265
+      },
+      "m0019b": {
+        "rows": 4232,
+        "Hz_per_1000_fpm": 17.51655440556942
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.5548400827801743e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-6",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-6/impacts32.npy",
+      "m0019a": {
+        "rows": 3425,
+        "Hz_per_1000_fpm": 17.542829890625633
+      },
+      "m0019b": {
+        "rows": 3433,
+        "Hz_per_1000_fpm": 17.60043290871782
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.0776047389526866e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-7",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-7/impacts32.npy",
+      "m0019a": {
+        "rows": 4123,
+        "Hz_per_1000_fpm": 17.480953791979633
+      },
+      "m0019b": {
+        "rows": 4112,
+        "Hz_per_1000_fpm": 17.551425200584973
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 1.2633603034828411e-05
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-8",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-8/impacts32.npy",
+      "m0019a": {
+        "rows": 4078,
+        "Hz_per_1000_fpm": 17.49414887003028
+      },
+      "m0019b": {
+        "rows": 4080,
+        "Hz_per_1000_fpm": 17.575382095576934
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 9.660307611625285e-06
+    },
+    {
+      "family": "run-j-waypoints",
+      "seed": "seed-9",
+      "terminal_revision": "16f2eb1",
+      "path": "/Users/pete/Downloads/mh370-exchange/end-of-flight/run-j/run-j-waypoints/seed-9/impacts32.npy",
+      "m0019a": {
+        "rows": 4856,
+        "Hz_per_1000_fpm": 17.48749472622201
+      },
+      "m0019b": {
+        "rows": 4863,
+        "Hz_per_1000_fpm": 17.548508760004996
+      },
+      "scores": 16,
+      "max_abs_loglik_difference": 2.135138012704374e-05
+    }
+  ]
+}

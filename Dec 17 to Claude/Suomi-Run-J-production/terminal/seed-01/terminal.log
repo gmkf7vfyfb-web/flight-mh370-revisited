@@ -1,0 +1,44 @@
+wrote /Users/pete/Documents/MH370-analysis/Suomi-Run-J-production/terminal/seed-01/raw (497.3 s)
+{
+"weight": 5.9551143072934054e-08,
+"unix_s": 0.000244140625,
+"takeover_unix_s": 0.000244140625,
+"latent:realised_flameout_unix_s": 0.000244140625,
+"latent:onset_unix_s": 0.000244140625,
+"latitude_deg": 5.955821929450512e-08,
+"loglik:r600/no-offset": 5.956246511738657e-08
+}
+/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/a1gen_final.py:638: RuntimeWarning: divide by zero encountered in log1p
+  surv = np.log1p(-np.clip(g("latent:inflight_p_breakup_to_m0019b"), 0, 1))
+/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/a1gen_final.py:293: RuntimeWarning: invalid value encountered in logaddexp
+  rr = (-2.0 - s2) - (p37 + m1); acc = np.logaddexp(acc, np.log(ws) + N_(rr, v1 + SD_BFO ** 2))
+/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/a1gen_final.py:319: RuntimeWarning: invalid value encountered in logaddexp
+  acc = np.logaddexp(acc, np.log(ws * wd) + N_(r29, S) + N_((-2.0 - s2) - (p37 + m1), v1 + SD_BFO ** 2))
+/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/a1gen_final.py:236: RuntimeWarning: invalid value encountered in logaddexp
+  acc = np.logaddexp(acc, np.log(ws * wd) + l1 + l2)
+/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/a1gen_final.py:230: RuntimeWarning: invalid value encountered in logaddexp
+  l2, _, _ = kal(m1, v1, p37, -2.0 - s2, SD_BFO); acc = np.logaddexp(acc, np.log(ws) + l2)
+/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/kernel_params.py:90: RuntimeWarning: invalid value encountered in subtract
+  return a, lp_tr - lq
+/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/a1gen_final.py:546: RuntimeWarning: invalid value encountered in subtract
+  logw = np.where(np.isfinite(lp_d) & np.isfinite(lq_d) & np.isfinite(lra), lp_d + lpf - lzf - lq_d + lra - np.log(M), -np.inf)
+/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/a1gen_final.py:731: RuntimeWarning: invalid value encountered in subtract
+  lr_don[alt] = np.nan_to_num(np.where((dd >= 10) & (dd <= 300), -np.log(dd * np.log(30.0)), -np.inf) - don_logpdf(dd), nan=-np.inf)
+/Users/pete/Downloads/mh370-exchange/end-of-flight/final-2026-11-07/a1gen_final.py:770: RuntimeWarning: overflow encountered in cast
+  comp.update({"R_" + k: v[K_].astype(np.float32) for k, v in LR.items()})
+{"seed": 1, "n_rows": 8245760, "n_kept": 300317, "n_a1": 2456446}
+D0 lnZ -8.224 A1/A2/B 0.488/0.512/0.000 essA1 27539 lat50 -36.78 w25 0.68
+D1 lnZ -13.667 A1/A2/B 0.495/0.505/0.000 essA1 35919 lat50 -36.86 w25 0.71
+D2 lnZ -19.843 A1/A2/B 0.634/0.366/0.000 essA1 1213 lat50 -36.73 w25 0.81
+D3 lnZ -29.028 A1/A2/B 0.519/0.481/0.000 essA1 26 lat50 -37.03 w25 0.90
+D4 lnZ -28.786 A1/A2/B 0.685/0.315/0.000 essA1 510 lat50 -37.02 w25 0.93
+D5 lnZ -29.275 A1/A2/B 0.570/0.430/0.000 essA1 14 lat50 -36.91 w25 0.80
+D6 lnZ -29.271 A1/A2/B 0.558/0.442/0.000 essA1 18 lat50 -36.91 w25 0.81
+D14 lnZ -33.925 A1/A2/B 0.610/0.390/0.000 essA1 537 lat50 -37.02 w25 0.91
+D7 lnZ -18.668 A1/A2/B 0.503/0.497/0.000 essA1 35788 lat50 -36.85 w25 0.73
+D8 lnZ -24.848 A1/A2/B 0.662/0.338/0.000 essA1 1346 lat50 -36.74 w25 0.83
+D9 lnZ -34.091 A1/A2/B 0.495/0.505/0.000 essA1 26 lat50 -37.03 w25 0.89
+D10 lnZ -33.909 A1/A2/B 0.635/0.365/0.000 essA1 468 lat50 -37.01 w25 0.92
+D11 lnZ -34.373 A1/A2/B 0.576/0.424/0.000 essA1 12 lat50 -36.91 w25 0.83
+D12 lnZ -34.366 A1/A2/B 0.556/0.444/0.000 essA1 15 lat50 -36.91 w25 0.84
+D13 lnZ -0.955 A1/A2/B 0.492/0.508/0.000 essA1 247650 lat50 -36.87 w25 0.44

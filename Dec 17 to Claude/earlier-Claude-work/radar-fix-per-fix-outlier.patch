@@ -1,0 +1,43 @@
+diff --git a/Claude Science Project Sep 29/engine/hypotheses/radar-fix/lib.rs b/Claude Science Project Sep 29/engine/hypotheses/radar-fix/lib.rs
+index 2bb1957..90d5139 100644
+--- a/Claude Science Project Sep 29/engine/hypotheses/radar-fix/lib.rs	
++++ b/Claude Science Project Sep 29/engine/hypotheses/radar-fix/lib.rs	
+@@ -16,6 +16,14 @@ struct Fix {
+     latitude_deg: f64,
+     longitude_deg: f64,
+     sd_nm: f64,
++    /// Optional per-fix override of the hypothesis-level outlier fraction (probability that this
++    /// plot is unrelated to the aircraft). Absent = use the hypothesis-level value, so existing
++    /// configurations are unchanged.
++    #[serde(default)]
++    outlier_fraction: Option<f64>,
++    /// Optional per-fix override of the outlier standard deviation (NM).
++    #[serde(default)]
++    outlier_sd_nm: Option<f64>,
+ }
+ 
+ /// A plot whose time is known but whose along-track position is not usable: scored only by its
+@@ -58,6 +66,12 @@ pub fn new(params: &toml::Value) -> Result<Box<dyn Hypothesis>, String> {
+     let params: Params = params.clone().try_into().map_err(|e| format!("radar-fix: {e}"))?;
+     let ok = params.fixes.iter().all(|f| f.sd_nm > 0.0 && f.unix_s.is_finite())
+         && params.tracks.iter().all(|t| t.sd_nm > 0.0 && t.unix_s.is_finite());
++    let fix_outliers_ok = params.fixes.iter().all(|f| {
++        f.outlier_fraction.map_or(true, |e| (0.0..1.0).contains(&e)) && f.outlier_sd_nm.map_or(true, |s| s > 0.0)
++    });
++    if !fix_outliers_ok {
++        return Err("radar-fix: per-fix outlier_fraction must be in [0, 1) and outlier_sd_nm positive".into());
++    }
+     if (params.fixes.is_empty() && params.tracks.is_empty()) || !ok {
+         return Err("radar-fix: need at least one fix or track, each with positive sd_nm and finite unix_s".into());
+     }
+@@ -129,7 +143,9 @@ impl Hypothesis for RadarFix {
+         }
+         let Some(f) = self.params.fixes.iter().find(|f| f.epoch == epoch.id) else { return 0.0 };
+         let d = distance_nm(state.latitude_deg, state.longitude_deg, f.latitude_deg, f.longitude_deg);
+-        score(d, f.sd_nm, self.params.outlier_fraction, self.params.outlier_sd_nm)
++        let eps = f.outlier_fraction.unwrap_or(self.params.outlier_fraction);
++        let outlier_sd = f.outlier_sd_nm.unwrap_or(self.params.outlier_sd_nm);
++        score(d, f.sd_nm, eps, outlier_sd)
+     }
+ }
+ 

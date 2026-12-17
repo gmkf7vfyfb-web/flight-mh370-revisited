@@ -1,0 +1,37 @@
+# MH370 expanded drift analysis, 16 December 2026
+
+## Interpretation
+
+Read pages 3 and 4 of the Word report for the source test and flight comparison. The nominal site is 33.00°S, 100.28°E. The original grid ended 102.87 NM from the site at its nearest release. The extension places the site within the convex hull. Node 36011, at 33.166667°S, 100.164754°E, lies 11.55 NM away. The production model did not release all 35 items at the exact coordinates.
+
+The selected set comprises all 39 scorable items except the four Saint-Luce records. The weighting preserves each item's graded identity probability. Unknown motion classes use an equal mixture. The model uses a 20-day mean discovery delay, a 50 km coastal kernel, 32 environmental realisations and 1,024 draws of reporting levels per ocean. Both ocean models have equal prior weight. Each model's likelihood enters the arithmetic mean before normalisation. The Australian treatment sets populated inner coasts to 1.0, outer coasts to 0.3 and remote coasts effectively to zero. The unrelated-debris background retains the original 140 node weights.
+
+With finds alone the nearest release ranks 87/196. With Australian non-finds it ranks 74/196, or 73/163 if restricted to releases with photo coverage. Its likelihood falls by a factor of about 19, while some alternatives lose more. The leading release with non-finds lies at 30.8333°S, 94.6012°E. At the nominal site, six-neighbour interpolation gives 3.24% of the leading likelihood. The Australian multiplier there is 0.0550. Neither a relative likelihood nor a rank measures probability in a search area.
+
+Assigning the RNZAF panel to the Réunion flaperon moves the adjacent release to 1/163. The main estimate uses a single consistent photo surface, interpolating joint and recovery likelihoods separately. An additional simulated flaperon release at the exact coordinates, paired with the interpolated 35-item likelihood, gives 1.22 times the best gridded photo score. Only 22.4 and 21.2 effective joint flaperon samples support that named release. The photo and debris ensembles are separate. The 25 NM uncertainty and the identification are assumptions. The release ranking does not establish the panel's identity.
+
+The timing-only flight results disagree on inclusion in the 99% region. Of six samples only the revised Davey-plus-fuel sample with the photo and without NPP includes the site. Its 4.68% mass within 50 NM falls to 3.11% when all impacts beyond the grid hull are removed. Omitting seed 14 gives 0.81% and puts the site outside the contour. At the main photo setting the archive has 0.044% within 50 NM. This supersedes the extrapolated 0.091% from the 140-point grid. A single weighted row contributes 99.2% of that local estimate. These cases share data and are sensitivity tests, not independent votes. No search-coverage update or explicit special-purpose trajectory to the hole was imposed.
+
+## Reading the results
+
+* expanded/items35.csv identifies the 35 records. expanded/expanded-drift35.csv contains 2,352 scores from 196 nodes, two oceans, two treatments and three partitions. All 1,680 scores on the old grid match the archived 35-item table exactly. The 56 added IDs and coordinates match the production design.
+* expanded/coefficient-check.csv compares all 784 full scores with a fresh calculation from the 56 saved coefficient files. Maximum absolute error is below 5e-10 log units. Transport trajectories were reused.
+* expanded/release-ranking.csv gives one record per release. AU is the treatment with Australian non-finds. Probability ratios are relative likelihoods within each treatment. Empty photo cells indicate unavailable coverage. Coordinates use signed degrees.
+* expanded/site-comparison.csv separates the simulated nearest release, the six-neighbour estimate and a planar linear interpolation check. Rank counts grid values strictly above the test score plus one. For an interpolated point this is an insertion position. The nearest point contributes 89.15% of the inverse-squared chord-distance weights in expanded/neighbours.csv. The main method interpolates log likelihoods within each ocean before averaging likelihoods. The triangle check uses latitude and longitude. WGS84 distances identify the nearest release. Impact radii use the original 3,440.065 NM sphere.
+* expanded/named-photo-check.csv shows the additional flaperon-only check. The main analysis uses the same gridded photo field for every impact. The 19 by 19 coarse surface is supplemented by finer GlobCurrent coverage. The numerator pairs the candidate position with subsequent recovery on the same trajectory. Dividing by the recovery term avoids counting the flaperon twice. The 60-day sensitivity changes only this paired flaperon calculation.
+* expanded/impact-comparison.csv contains all 96 impact summaries. df and wp are November Davey-plus-fuel and waypoint samples. The large runs use revised radar. The radar suffix omits the light and csl assigns it to MH370. D7 uses both final timing offsets. D10 adds both final frequency offsets with the Holland startup treatment. Positive latitude quantiles are degrees south. Masses are fractions. Effective rows equal the reciprocal sum of squared normalised weights. Shared ancestry can reduce the number of independent paths further.
+* flight omits debris. finds adds 35 finds. drift adds Australian non-finds. drift_common limits the drift comparison to the photo domain. photo25d20 includes the photo at 25 NM with 20-day mean delay. The same convention applies to other widths and delays. hpd_0.3 is the fraction at equal or higher density than the nominal site after Gaussian smoothing on a 0.1° grid and area correction. Values above 0.99 place the site outside the 99% region. Zero local weight in D10 expresses the numerical support of these samples. It cannot prove physical impossibility.
+* expanded/support.csv measures sensitivity to the grid boundary, largest local row and individual seeds. expanded/contours.geojson supplies complete D7 contour lines in longitude, latitude order for 90%, 95% and 99% regions. The figures show selected views. The NPZ files contain impact masses and smoothed latitude densities.
+* The original flight configuration and diagnostics are retained. The original-records folder contains historical results including the earlier nine-item pilot. Only the expanded directory contains the updated conclusions.
+
+## Reproduction
+
+Run the following in the unpacked package root with Python, NumPy, pandas, SciPy, pyproj and Matplotlib. The saved flight rows and photo grids allow a full reweighting without a live SSH connection. The first command independently recomputes all full scores using the coefficient files and may take several minutes.
+
+    python analysis/verify35.py coefficients
+    python analysis/lyne35.py
+    python analysis/impact35.py
+    python analysis/support35.py
+    python analysis/plots35.py
+
+The original Deskstar scorer and input metadata are in deskstar. The inputs for the independent check come from drift/coef/final/score on Deskstar. The analysis does not require a new transport simulation. The original flight engine and raw ocean current fields are outside this package. The saved gridded flaperon inputs came from the archived V0, GLORYS V4 and fine GlobCurrent simulations. The Word report is included as a finished document. SHA256SUMS.txt covers the files shipped in this package.

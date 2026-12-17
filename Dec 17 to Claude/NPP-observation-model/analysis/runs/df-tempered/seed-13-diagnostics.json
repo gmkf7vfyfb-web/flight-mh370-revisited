@@ -1,0 +1,1432 @@
+{
+  "case": "bto-bfo",
+  "seed": 13,
+  "particles_per_mode": [
+    25000,
+    12500,
+    62500,
+    12500,
+    62500
+  ],
+  "log_evidence": -162.202687701283,
+  "modes": [
+    {
+      "mode": "TrueHeading",
+      "prior_weight": 1.0,
+      "log_evidence": -165.2762777446809,
+      "posterior_probability": 0.009250959937345052,
+      "final_ess": 19749.07711246432,
+      "distinct_origins": 2,
+      "lookahead_resamples": 0,
+      "handoff_lookahead": [
+        {
+          "epoch": "m2241",
+          "horizon": "m0011",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 1.0000000000004168,
+          "g_positive_fraction": 0.00484,
+          "ess_fraction_uniform": 0.0013616848464302865,
+          "ess_fraction_lookahead": 0.8009190809841908
+        },
+        {
+          "epoch": "m0011",
+          "horizon": "m0019b",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 1.0000000000005689,
+          "g_positive_fraction": 0.45828,
+          "ess_fraction_uniform": 0.2761452480770896,
+          "ess_fraction_lookahead": 0.8760079414798553
+        }
+      ],
+      "rejuvenation_accepted": 32424,
+      "rejuvenation_proposed": 200000,
+      "epochs": [
+        {
+          "epoch": "r0414",
+          "ess_after_update": 24035.95678051116,
+          "log_evidence_increment": -5.403746499025544,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 25000,
+          "seconds": 0.033331458
+        },
+        {
+          "epoch": "r0515",
+          "ess_after_update": 21096.66453313033,
+          "log_evidence_increment": -5.943552596054408,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 25000,
+          "seconds": 0.028174292
+        },
+        {
+          "epoch": "r0716",
+          "ess_after_update": 12003.082204050093,
+          "log_evidence_increment": -5.003747351763305,
+          "resampled": true,
+          "distinct_parents": 16510,
+          "distinct_origins": 16510,
+          "seconds": 0.112979375
+        },
+        {
+          "epoch": "r0937",
+          "ess_after_update": 21799.32762133964,
+          "log_evidence_increment": -5.82621875914787,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 16510,
+          "seconds": 0.072687541
+        },
+        {
+          "epoch": "r1336",
+          "ess_after_update": 17863.90414202593,
+          "log_evidence_increment": -5.572429716074474,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 16510,
+          "seconds": 0.073723667
+        },
+        {
+          "epoch": "b1815",
+          "ess_after_update": 13217.084281178773,
+          "log_evidence_increment": -1.8789445408721743,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 16510,
+          "seconds": 0.067325875
+        },
+        {
+          "epoch": "b1817",
+          "ess_after_update": 9441.660918505244,
+          "log_evidence_increment": -1.9058716548044599,
+          "resampled": true,
+          "distinct_parents": 11849,
+          "distinct_origins": 9136,
+          "seconds": 0.163848084
+        },
+        {
+          "epoch": "b1819",
+          "ess_after_update": 16966.490255891993,
+          "log_evidence_increment": -2.0832398064489777,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 9136,
+          "seconds": 0.04952075
+        },
+        {
+          "epoch": "b1821",
+          "ess_after_update": 8085.512622183732,
+          "log_evidence_increment": -2.2695857984342123,
+          "resampled": true,
+          "distinct_parents": 11051,
+          "distinct_origins": 5302,
+          "seconds": 0.224044958
+        },
+        {
+          "epoch": "r1822",
+          "ess_after_update": 14159.824836544723,
+          "log_evidence_increment": -6.191104494007606,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 5302,
+          "seconds": 0.046396708
+        },
+        {
+          "epoch": "m1825",
+          "ess_after_update": 15441.595802431564,
+          "log_evidence_increment": -5.471076706741623,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 5302,
+          "seconds": 0.069198042
+        },
+        {
+          "epoch": "m1828a",
+          "ess_after_update": 8246.540669468033,
+          "log_evidence_increment": -10.490885748520181,
+          "resampled": true,
+          "distinct_parents": 12908,
+          "distinct_origins": 3620,
+          "seconds": 0.28140325
+        },
+        {
+          "epoch": "m1828b",
+          "ess_after_update": 20477.101106855607,
+          "log_evidence_increment": -7.494672082591373,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 3620,
+          "seconds": 0.007147
+        },
+        {
+          "epoch": "m1839",
+          "ess_after_update": 430.0548108683255,
+          "log_evidence_increment": -6.529288906046499,
+          "resampled": true,
+          "distinct_parents": 1117,
+          "distinct_origins": 744,
+          "seconds": 0.465281125
+        },
+        {
+          "epoch": "csl",
+          "ess_after_update": 8749.999615678687,
+          "log_evidence_increment": -17.35160103272073,
+          "resampled": true,
+          "distinct_parents": 22895,
+          "distinct_origins": 7,
+          "temper_stage_ess": [
+            8749.999615678687,
+            8750.000031734202,
+            8750.000002280865,
+            8750.000001262359,
+            8750.000000347023,
+            8750.000000049284,
+            8750.000000028758,
+            8750.000000018374,
+            23675.7201784817
+          ],
+          "temper_stage_beta": [
+            0.00003262530481151771,
+            0.00016503252586169486,
+            0.0006502771506905821,
+            0.0030502250762256163,
+            0.013973617068535647,
+            0.11138589864032555,
+            0.5141467142205962,
+            0.9176096874422314,
+            1.0
+          ],
+          "seconds": 5.730668709
+        },
+        {
+          "epoch": "m1941",
+          "ess_after_update": 88.8771725987284,
+          "log_evidence_increment": -12.406359383270445,
+          "resampled": true,
+          "distinct_parents": 464,
+          "distinct_origins": 5,
+          "seconds": 1.575635291
+        },
+        {
+          "epoch": "m2041",
+          "ess_after_update": 75.62078532395049,
+          "log_evidence_increment": -12.52430858638652,
+          "resampled": true,
+          "distinct_parents": 396,
+          "distinct_origins": 5,
+          "seconds": 2.027999416
+        },
+        {
+          "epoch": "m2141",
+          "ess_after_update": 210.7261538350694,
+          "log_evidence_increment": -11.790251556606048,
+          "resampled": true,
+          "distinct_parents": 686,
+          "distinct_origins": 5,
+          "seconds": 1.9213407500000002
+        },
+        {
+          "epoch": "m2241",
+          "ess_after_update": 649.4399063861764,
+          "log_evidence_increment": -10.190781082804149,
+          "resampled": true,
+          "distinct_parents": 2192,
+          "distinct_origins": 5,
+          "seconds": 1.689108667
+        },
+        {
+          "epoch": "m2315",
+          "ess_after_update": 7433.350653710668,
+          "log_evidence_increment": -3.6400558295001053,
+          "resampled": true,
+          "distinct_parents": 14228,
+          "distinct_origins": 5,
+          "seconds": 0.945024583
+        },
+        {
+          "epoch": "m0011",
+          "ess_after_update": 34.03784510077889,
+          "log_evidence_increment": -13.974629894494944,
+          "resampled": true,
+          "distinct_parents": 126,
+          "distinct_origins": 2,
+          "seconds": 2.065219666
+        },
+        {
+          "epoch": "m0019a",
+          "ess_after_update": 10234.047908113815,
+          "log_evidence_increment": -6.203452018477012,
+          "resampled": true,
+          "distinct_parents": 11457,
+          "distinct_origins": 2,
+          "seconds": 0.710149958
+        },
+        {
+          "epoch": "m0019b",
+          "ess_after_update": 19749.07711246432,
+          "log_evidence_increment": -5.130473699888189,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 2,
+          "seconds": 0.01494275
+        }
+      ],
+      "runtime_s": 18.395368125
+    },
+    {
+      "mode": "MagneticHeading",
+      "prior_weight": 1.0,
+      "log_evidence": -268.3450827385258,
+      "posterior_probability": 1.5994605578333442e-47,
+      "final_ess": 12499.999999999181,
+      "distinct_origins": 1,
+      "lookahead_resamples": 0,
+      "handoff_lookahead": [
+        {
+          "epoch": "m2241",
+          "horizon": "m0011",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 1.000000000006704,
+          "g_positive_fraction": 0.00016,
+          "ess_fraction_uniform": 0.00008014092390380778,
+          "ess_fraction_lookahead": 0.7999996716234027
+        },
+        {
+          "epoch": "m0011",
+          "horizon": "m0019b",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 0.9999999999997233,
+          "g_positive_fraction": 0.16248,
+          "ess_fraction_uniform": 0.08042515956351658,
+          "ess_fraction_lookahead": 0.8385401202471732
+        }
+      ],
+      "rejuvenation_accepted": 15653,
+      "rejuvenation_proposed": 100000,
+      "epochs": [
+        {
+          "epoch": "r0414",
+          "ess_after_update": 11931.789873396794,
+          "log_evidence_increment": -5.402023360257989,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 12500,
+          "seconds": 0.039942041
+        },
+        {
+          "epoch": "r0515",
+          "ess_after_update": 10363.405143025575,
+          "log_evidence_increment": -5.938939932083807,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 12500,
+          "seconds": 0.0095395
+        },
+        {
+          "epoch": "r0716",
+          "ess_after_update": 7079.699719431125,
+          "log_evidence_increment": -5.011234963356946,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 12500,
+          "seconds": 0.051231417
+        },
+        {
+          "epoch": "r0937",
+          "ess_after_update": 4371.099265396511,
+          "log_evidence_increment": -5.822428301563607,
+          "resampled": true,
+          "distinct_parents": 7356,
+          "distinct_origins": 7356,
+          "seconds": 0.096645208
+        },
+        {
+          "epoch": "r1336",
+          "ess_after_update": 10045.892385725896,
+          "log_evidence_increment": -5.567078836756243,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 7356,
+          "seconds": 0.057699333
+        },
+        {
+          "epoch": "b1815",
+          "ess_after_update": 7000.857729756111,
+          "log_evidence_increment": -1.8569589791206367,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 7356,
+          "seconds": 0.045975958
+        },
+        {
+          "epoch": "b1817",
+          "ess_after_update": 4908.481619495666,
+          "log_evidence_increment": -1.8812894595837033,
+          "resampled": true,
+          "distinct_parents": 6111,
+          "distinct_origins": 4456,
+          "seconds": 0.097328708
+        },
+        {
+          "epoch": "b1819",
+          "ess_after_update": 8666.41434962368,
+          "log_evidence_increment": -2.05064323766255,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 4456,
+          "seconds": 0.027059291
+        },
+        {
+          "epoch": "b1821",
+          "ess_after_update": 4342.630232210392,
+          "log_evidence_increment": -2.2220481853646934,
+          "resampled": true,
+          "distinct_parents": 5740,
+          "distinct_origins": 2619,
+          "seconds": 0.081650625
+        },
+        {
+          "epoch": "r1822",
+          "ess_after_update": 7063.702818444655,
+          "log_evidence_increment": -6.185458395409546,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 2619,
+          "seconds": 0.043701583
+        },
+        {
+          "epoch": "m1825",
+          "ess_after_update": 8119.589478912841,
+          "log_evidence_increment": -5.5099833676766465,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 2619,
+          "seconds": 0.062587
+        },
+        {
+          "epoch": "m1828a",
+          "ess_after_update": 4441.638164837059,
+          "log_evidence_increment": -10.54720723088413,
+          "resampled": true,
+          "distinct_parents": 6451,
+          "distinct_origins": 1799,
+          "seconds": 0.125329125
+        },
+        {
+          "epoch": "m1828b",
+          "ess_after_update": 10173.63128383076,
+          "log_evidence_increment": -7.51825615309798,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 1799,
+          "seconds": 0.003692834
+        },
+        {
+          "epoch": "m1839",
+          "ess_after_update": 200.6932653935782,
+          "log_evidence_increment": -6.734432965184712,
+          "resampled": true,
+          "distinct_parents": 454,
+          "distinct_origins": 336,
+          "seconds": 0.213413
+        },
+        {
+          "epoch": "csl",
+          "ess_after_update": 4374.99992916559,
+          "log_evidence_increment": -16.714282623740054,
+          "resampled": true,
+          "distinct_parents": 8023,
+          "distinct_origins": 6,
+          "temper_stage_ess": [
+            4374.99992916559,
+            4375.000014700579,
+            4375.000001310866,
+            4375.000000653354,
+            4375.000000016881,
+            4375.000000006554,
+            4375.000000029035,
+            4375.000000008274,
+            7907.363960868563
+          ],
+          "temper_stage_beta": [
+            0.000036275232560001314,
+            0.0002023360506585556,
+            0.0006900180664456901,
+            0.003930902204326011,
+            0.01783852762520207,
+            0.08147922043916242,
+            0.37118476416336454,
+            0.6462904911276117,
+            1.0
+          ],
+          "seconds": 2.9149121669999998
+        },
+        {
+          "epoch": "m1941",
+          "ess_after_update": 43.6818290965566,
+          "log_evidence_increment": -13.253079641820255,
+          "resampled": true,
+          "distinct_parents": 196,
+          "distinct_origins": 5,
+          "seconds": 0.890965417
+        },
+        {
+          "epoch": "m2041",
+          "ess_after_update": 48.582769138989754,
+          "log_evidence_increment": -13.06126334297795,
+          "resampled": true,
+          "distinct_parents": 158,
+          "distinct_origins": 1,
+          "seconds": 1.117680208
+        },
+        {
+          "epoch": "m2141",
+          "ess_after_update": 32.031312148187496,
+          "log_evidence_increment": -13.409271334325549,
+          "resampled": true,
+          "distinct_parents": 120,
+          "distinct_origins": 1,
+          "seconds": 1.1734560410000001
+        },
+        {
+          "epoch": "m2241",
+          "ess_after_update": 38.09352705984471,
+          "log_evidence_increment": -13.150939145396414,
+          "resampled": true,
+          "distinct_parents": 130,
+          "distinct_origins": 1,
+          "seconds": 1.155073666
+        },
+        {
+          "epoch": "m2315",
+          "ess_after_update": 1211.2902296847976,
+          "log_evidence_increment": -5.131822170628533,
+          "resampled": true,
+          "distinct_parents": 2225,
+          "distinct_origins": 1,
+          "seconds": 0.710513375
+        },
+        {
+          "epoch": "m0011",
+          "ess_after_update": 1.0017266975447163,
+          "log_evidence_increment": -108.64063380945841,
+          "resampled": true,
+          "distinct_parents": 2,
+          "distinct_origins": 1,
+          "seconds": 1.201814292
+        },
+        {
+          "epoch": "m0019a",
+          "ess_after_update": 4291.788434120986,
+          "log_evidence_increment": -6.904142597631905,
+          "resampled": true,
+          "distinct_parents": 7330,
+          "distinct_origins": 1,
+          "seconds": 0.214447959
+        },
+        {
+          "epoch": "m0019b",
+          "ess_after_update": 5609.294274116351,
+          "log_evidence_increment": -5.831664704543533,
+          "resampled": true,
+          "distinct_parents": 6356,
+          "distinct_origins": 1,
+          "seconds": 0.06971525
+        }
+      ],
+      "runtime_s": 10.414220875
+    },
+    {
+      "mode": "TrueTrack",
+      "prior_weight": 1.0,
+      "log_evidence": -160.6384772839326,
+      "posterior_probability": 0.9557800218424501,
+      "final_ess": 40993.5494166617,
+      "distinct_origins": 2,
+      "lookahead_resamples": 0,
+      "handoff_lookahead": [
+        {
+          "epoch": "m2241",
+          "horizon": "m0011",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 0.9762933333338355,
+          "g_positive_fraction": 0.006666666666666667,
+          "ess_fraction_uniform": 0.0012166855744227755,
+          "ess_fraction_lookahead": 0.7956336044502872
+        },
+        {
+          "epoch": "m0011",
+          "horizon": "m0019b",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 0.9995347215678717,
+          "g_positive_fraction": 1.0,
+          "ess_fraction_uniform": 0.6555968597359195,
+          "ess_fraction_lookahead": 0.9528762159162334
+        }
+      ],
+      "rejuvenation_accepted": 87464,
+      "rejuvenation_proposed": 437500,
+      "epochs": [
+        {
+          "epoch": "r0414",
+          "ess_after_update": 60313.32748960733,
+          "log_evidence_increment": -5.404936989368274,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 62500,
+          "seconds": 0.164352625
+        },
+        {
+          "epoch": "r0515",
+          "ess_after_update": 52941.824706705374,
+          "log_evidence_increment": -5.941324337644277,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 62500,
+          "seconds": 0.088240834
+        },
+        {
+          "epoch": "r0716",
+          "ess_after_update": 36192.22143420416,
+          "log_evidence_increment": -5.029777635329796,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 62500,
+          "seconds": 0.16448
+        },
+        {
+          "epoch": "r0937",
+          "ess_after_update": 28030.148609450713,
+          "log_evidence_increment": -5.852386761434437,
+          "resampled": true,
+          "distinct_parents": 36728,
+          "distinct_origins": 36728,
+          "seconds": 0.489867125
+        },
+        {
+          "epoch": "r1336",
+          "ess_after_update": 48673.006640563064,
+          "log_evidence_increment": -5.564699460757049,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 36728,
+          "seconds": 0.290532875
+        },
+        {
+          "epoch": "b1815",
+          "ess_after_update": 35371.55064507337,
+          "log_evidence_increment": -1.7941934547823175,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 36728,
+          "seconds": 0.115041833
+        },
+        {
+          "epoch": "b1817",
+          "ess_after_update": 24585.91222236393,
+          "log_evidence_increment": -1.8068588063947013,
+          "resampled": true,
+          "distinct_parents": 32885,
+          "distinct_origins": 22906,
+          "seconds": 0.471104625
+        },
+        {
+          "epoch": "b1819",
+          "ess_after_update": 45361.8216044226,
+          "log_evidence_increment": -1.9776767247943496,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 22906,
+          "seconds": 0.12054325
+        },
+        {
+          "epoch": "b1821",
+          "ess_after_update": 22539.65422576051,
+          "log_evidence_increment": -2.1851985170231574,
+          "resampled": true,
+          "distinct_parents": 30705,
+          "distinct_origins": 14630,
+          "seconds": 0.4508825
+        },
+        {
+          "epoch": "r1822",
+          "ess_after_update": 35480.22008429405,
+          "log_evidence_increment": -6.194225449213654,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 14630,
+          "seconds": 0.136764125
+        },
+        {
+          "epoch": "m1825",
+          "ess_after_update": 40844.62563831813,
+          "log_evidence_increment": -5.487647152155249,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 14630,
+          "seconds": 0.239648375
+        },
+        {
+          "epoch": "m1828a",
+          "ess_after_update": 20528.324459602758,
+          "log_evidence_increment": -10.535462776986073,
+          "resampled": true,
+          "distinct_parents": 32571,
+          "distinct_origins": 10173,
+          "seconds": 0.568506542
+        },
+        {
+          "epoch": "m1828b",
+          "ess_after_update": 50931.444137955965,
+          "log_evidence_increment": -7.507426232275932,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 10173,
+          "seconds": 0.036571875
+        },
+        {
+          "epoch": "m1839",
+          "ess_after_update": 1223.8645713199742,
+          "log_evidence_increment": -6.625189426343155,
+          "resampled": true,
+          "distinct_parents": 2719,
+          "distinct_origins": 1857,
+          "seconds": 1.020750792
+        },
+        {
+          "epoch": "csl",
+          "ess_after_update": 21874.999369561632,
+          "log_evidence_increment": -12.48328568912996,
+          "resampled": true,
+          "distinct_parents": 41844,
+          "distinct_origins": 14,
+          "temper_stage_ess": [
+            21874.999369561632,
+            21875.000026611724,
+            21875.000012723085,
+            21875.000000411426,
+            21875.000000004424,
+            21875.000000264637,
+            21874.99999999213,
+            41874.2900998465
+          ],
+          "temper_stage_beta": [
+            0.000029335912586248014,
+            0.0001655477729704595,
+            0.0006807836641124831,
+            0.002788972186171412,
+            0.012008169469675034,
+            0.0626806740192723,
+            0.38472662281590014,
+            1.0
+          ],
+          "seconds": 12.509410875
+        },
+        {
+          "epoch": "m1941",
+          "ess_after_update": 49.194467557197406,
+          "log_evidence_increment": -12.535010249455334,
+          "resampled": true,
+          "distinct_parents": 1001,
+          "distinct_origins": 5,
+          "seconds": 3.67596325
+        },
+        {
+          "epoch": "m2041",
+          "ess_after_update": 130.83993352569456,
+          "log_evidence_increment": -12.86995620096741,
+          "resampled": true,
+          "distinct_parents": 844,
+          "distinct_origins": 2,
+          "seconds": 4.747839792
+        },
+        {
+          "epoch": "m2141",
+          "ess_after_update": 349.3059038126004,
+          "log_evidence_increment": -12.106642492916981,
+          "resampled": true,
+          "distinct_parents": 1385,
+          "distinct_origins": 2,
+          "seconds": 5.06509975
+        },
+        {
+          "epoch": "m2241",
+          "ess_after_update": 2810.2791957398254,
+          "log_evidence_increment": -10.179953246433174,
+          "resampled": true,
+          "distinct_parents": 5467,
+          "distinct_origins": 2,
+          "seconds": 4.150934291
+        },
+        {
+          "epoch": "m2315",
+          "ess_after_update": 10237.591513869778,
+          "log_evidence_increment": -4.931559811660738,
+          "resampled": true,
+          "distinct_parents": 27161,
+          "distinct_origins": 2,
+          "seconds": 2.644739333
+        },
+        {
+          "epoch": "m0011",
+          "ess_after_update": 108.981337211811,
+          "log_evidence_increment": -13.113675883499987,
+          "resampled": true,
+          "distinct_parents": 521,
+          "distinct_origins": 2,
+          "seconds": 5.253000375
+        },
+        {
+          "epoch": "m0019a",
+          "ess_after_update": 49614.84940770512,
+          "log_evidence_increment": -5.530815881819988,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 2,
+          "seconds": 1.0102015
+        },
+        {
+          "epoch": "m0019b",
+          "ess_after_update": 40993.5494166617,
+          "log_evidence_increment": -4.980574103546589,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 2,
+          "seconds": 0.09445975
+        }
+      ],
+      "runtime_s": 43.574142208
+    },
+    {
+      "mode": "MagneticTrack",
+      "prior_weight": 1.0,
+      "log_evidence": -165.43454687450918,
+      "posterior_probability": 0.007896804573830437,
+      "final_ess": 8552.938066396391,
+      "distinct_origins": 1,
+      "lookahead_resamples": 0,
+      "handoff_lookahead": [
+        {
+          "epoch": "m2241",
+          "horizon": "m0011",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 1.0000000000069003,
+          "g_positive_fraction": 0.00056,
+          "ess_fraction_uniform": 0.0001249586237005213,
+          "ess_fraction_lookahead": 0.8003307831153247
+        },
+        {
+          "epoch": "m0011",
+          "horizon": "m0019b",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 1.000000000002475,
+          "g_positive_fraction": 1.0,
+          "ess_fraction_uniform": 0.6842350453115827,
+          "ess_fraction_lookahead": 0.943270897821422
+        }
+      ],
+      "rejuvenation_accepted": 17865,
+      "rejuvenation_proposed": 87500,
+      "epochs": [
+        {
+          "epoch": "r0414",
+          "ess_after_update": 11999.405424328146,
+          "log_evidence_increment": -5.401958222903761,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 12500,
+          "seconds": 0.020866125
+        },
+        {
+          "epoch": "r0515",
+          "ess_after_update": 10592.325867655178,
+          "log_evidence_increment": -5.941364330514204,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 12500,
+          "seconds": 0.0102405
+        },
+        {
+          "epoch": "r0716",
+          "ess_after_update": 7292.212375497712,
+          "log_evidence_increment": -5.033461400142615,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 12500,
+          "seconds": 0.028185208
+        },
+        {
+          "epoch": "r0937",
+          "ess_after_update": 5693.445479503137,
+          "log_evidence_increment": -5.859798394807486,
+          "resampled": true,
+          "distinct_parents": 7409,
+          "distinct_origins": 7409,
+          "seconds": 0.096928791
+        },
+        {
+          "epoch": "r1336",
+          "ess_after_update": 10164.820447620776,
+          "log_evidence_increment": -5.568301700464109,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 7409,
+          "seconds": 0.059788583
+        },
+        {
+          "epoch": "b1815",
+          "ess_after_update": 7690.809695912101,
+          "log_evidence_increment": -1.7906250510506503,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 7409,
+          "seconds": 0.033320542
+        },
+        {
+          "epoch": "b1817",
+          "ess_after_update": 5796.587319651426,
+          "log_evidence_increment": -1.7886748840208444,
+          "resampled": true,
+          "distinct_parents": 6716,
+          "distinct_origins": 4591,
+          "seconds": 0.145282291
+        },
+        {
+          "epoch": "b1819",
+          "ess_after_update": 9215.559065167552,
+          "log_evidence_increment": -1.9472468651464565,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 4591,
+          "seconds": 0.013460958
+        },
+        {
+          "epoch": "b1821",
+          "ess_after_update": 5096.601576480587,
+          "log_evidence_increment": -2.125853950643954,
+          "resampled": true,
+          "distinct_parents": 6301,
+          "distinct_origins": 3001,
+          "seconds": 0.065070958
+        },
+        {
+          "epoch": "r1822",
+          "ess_after_update": 7149.775156601855,
+          "log_evidence_increment": -6.1819608394865675,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 3001,
+          "seconds": 0.051407875
+        },
+        {
+          "epoch": "m1825",
+          "ess_after_update": 8254.760678907327,
+          "log_evidence_increment": -5.506881499520677,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 3001,
+          "seconds": 0.0502145
+        },
+        {
+          "epoch": "m1828a",
+          "ess_after_update": 3156.224562666414,
+          "log_evidence_increment": -10.560936086835806,
+          "resampled": true,
+          "distinct_parents": 6427,
+          "distinct_origins": 2087,
+          "seconds": 0.090631792
+        },
+        {
+          "epoch": "m1828b",
+          "ess_after_update": 10107.279085904906,
+          "log_evidence_increment": -7.518434892159259,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 2087,
+          "seconds": 0.003696
+        },
+        {
+          "epoch": "m1839",
+          "ess_after_update": 282.2614239800474,
+          "log_evidence_increment": -6.631477581090804,
+          "resampled": true,
+          "distinct_parents": 547,
+          "distinct_origins": 374,
+          "seconds": 0.252631625
+        },
+        {
+          "epoch": "csl",
+          "ess_after_update": 4374.999785511149,
+          "log_evidence_increment": -15.12779722474549,
+          "resampled": true,
+          "distinct_parents": 10733,
+          "distinct_origins": 4,
+          "temper_stage_ess": [
+            4374.999785511149,
+            4374.999998435239,
+            4375.0000024121055,
+            4375.000000459903,
+            4375.0000001097505,
+            4375.0000000074415,
+            4375.000000006564,
+            9471.05123125678
+          ],
+          "temper_stage_beta": [
+            0.000030892931135895196,
+            0.00019027728103783104,
+            0.0007106309922169573,
+            0.0037075815983189132,
+            0.02018263868493469,
+            0.07940790790933497,
+            0.520924158961597,
+            1.0
+          ],
+          "seconds": 2.583992417
+        },
+        {
+          "epoch": "m1941",
+          "ess_after_update": 66.41809657918138,
+          "log_evidence_increment": -12.62127910767653,
+          "resampled": true,
+          "distinct_parents": 188,
+          "distinct_origins": 2,
+          "seconds": 0.691607792
+        },
+        {
+          "epoch": "m2041",
+          "ess_after_update": 58.68693807833207,
+          "log_evidence_increment": -12.794149765638075,
+          "resampled": true,
+          "distinct_parents": 138,
+          "distinct_origins": 2,
+          "seconds": 0.90109025
+        },
+        {
+          "epoch": "m2141",
+          "ess_after_update": 118.42876051094036,
+          "log_evidence_increment": -11.95986769245577,
+          "resampled": true,
+          "distinct_parents": 291,
+          "distinct_origins": 2,
+          "seconds": 1.0917375
+        },
+        {
+          "epoch": "m2241",
+          "ess_after_update": 646.7630505819199,
+          "log_evidence_increment": -10.032859222286652,
+          "resampled": true,
+          "distinct_parents": 1338,
+          "distinct_origins": 2,
+          "seconds": 0.881503
+        },
+        {
+          "epoch": "m2315",
+          "ess_after_update": 5972.081799044442,
+          "log_evidence_increment": -3.9344285226146924,
+          "resampled": true,
+          "distinct_parents": 7521,
+          "distinct_origins": 2,
+          "seconds": 0.535490583
+        },
+        {
+          "epoch": "m0011",
+          "ess_after_update": 1.5618001123947658,
+          "log_evidence_increment": -16.36279568805213,
+          "resampled": true,
+          "distinct_parents": 7,
+          "distinct_origins": 1,
+          "seconds": 1.057576875
+        },
+        {
+          "epoch": "m0019a",
+          "ess_after_update": 8988.147068755,
+          "log_evidence_increment": -5.7820655203702,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 1,
+          "seconds": 0.351466584
+        },
+        {
+          "epoch": "m0019b",
+          "ess_after_update": 8552.938066396391,
+          "log_evidence_increment": -4.962328431882408,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 1,
+          "seconds": 0.010179542
+        }
+      ],
+      "runtime_s": 9.035358708
+    },
+    {
+      "mode": "LateralNavigation",
+      "prior_weight": 1.0,
+      "log_evidence": -164.2024971926543,
+      "posterior_probability": 0.027072213646378244,
+      "final_ess": 42967.77069267788,
+      "distinct_origins": 2,
+      "lookahead_resamples": 0,
+      "handoff_lookahead": [
+        {
+          "epoch": "m2241",
+          "horizon": "m0011",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 0.977994666666925,
+          "g_positive_fraction": 0.006753333333333333,
+          "ess_fraction_uniform": 0.0016201940213512725,
+          "ess_fraction_lookahead": 0.7939439977060714
+        },
+        {
+          "epoch": "m0011",
+          "horizon": "m0019b",
+          "g_source": "smoothing",
+          "candidates": 150000,
+          "rows": 3000,
+          "mean_mixture": 0.999212624585478,
+          "g_positive_fraction": 0.44039333333333336,
+          "ess_fraction_uniform": 0.1927728678191975,
+          "ess_fraction_lookahead": 0.8569627375422394
+        }
+      ],
+      "rejuvenation_accepted": 86597,
+      "rejuvenation_proposed": 437500,
+      "epochs": [
+        {
+          "epoch": "r0414",
+          "ess_after_update": 60015.24978607474,
+          "log_evidence_increment": -5.404660241501098,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 62500,
+          "seconds": 0.176864542
+        },
+        {
+          "epoch": "r0515",
+          "ess_after_update": 51882.71569875101,
+          "log_evidence_increment": -5.945207230696477,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 62500,
+          "seconds": 0.080863083
+        },
+        {
+          "epoch": "r0716",
+          "ess_after_update": 35933.83057340512,
+          "log_evidence_increment": -5.04146009414106,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 62500,
+          "seconds": 0.165663959
+        },
+        {
+          "epoch": "r0937",
+          "ess_after_update": 27516.41544468281,
+          "log_evidence_increment": -5.86060093179635,
+          "resampled": true,
+          "distinct_parents": 36766,
+          "distinct_origins": 36766,
+          "seconds": 0.510921333
+        },
+        {
+          "epoch": "r1336",
+          "ess_after_update": 50398.89219278951,
+          "log_evidence_increment": -5.564682523912783,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 36766,
+          "seconds": 0.292434458
+        },
+        {
+          "epoch": "b1815",
+          "ess_after_update": 37989.06354005651,
+          "log_evidence_increment": -1.7938566558474882,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 36766,
+          "seconds": 0.087762833
+        },
+        {
+          "epoch": "b1817",
+          "ess_after_update": 28282.540223151755,
+          "log_evidence_increment": -1.790967595460602,
+          "resampled": true,
+          "distinct_parents": 33326,
+          "distinct_origins": 22640,
+          "seconds": 0.489910125
+        },
+        {
+          "epoch": "b1819",
+          "ess_after_update": 45937.48661053966,
+          "log_evidence_increment": -1.9439493744717478,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 22640,
+          "seconds": 0.102446167
+        },
+        {
+          "epoch": "b1821",
+          "ess_after_update": 23198.253088257876,
+          "log_evidence_increment": -2.1223065853578493,
+          "resampled": true,
+          "distinct_parents": 31729,
+          "distinct_origins": 14913,
+          "seconds": 0.462975084
+        },
+        {
+          "epoch": "r1822",
+          "ess_after_update": 35461.92568002359,
+          "log_evidence_increment": -6.187661363086489,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 14913,
+          "seconds": 0.137035708
+        },
+        {
+          "epoch": "m1825",
+          "ess_after_update": 40351.19251230175,
+          "log_evidence_increment": -5.499523008375586,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 14913,
+          "seconds": 0.270341292
+        },
+        {
+          "epoch": "m1828a",
+          "ess_after_update": 18840.271427210206,
+          "log_evidence_increment": -10.56744373694595,
+          "resampled": true,
+          "distinct_parents": 32281,
+          "distinct_origins": 10326,
+          "seconds": 0.564718083
+        },
+        {
+          "epoch": "m1828b",
+          "ess_after_update": 50697.48019736427,
+          "log_evidence_increment": -7.520061362871884,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 10326,
+          "seconds": 0.019816167
+        },
+        {
+          "epoch": "m1839",
+          "ess_after_update": 1069.3737059943592,
+          "log_evidence_increment": -6.716838958088565,
+          "resampled": true,
+          "distinct_parents": 2596,
+          "distinct_origins": 1871,
+          "seconds": 1.174161333
+        },
+        {
+          "epoch": "csl",
+          "ess_after_update": 21874.999089804045,
+          "log_evidence_increment": -13.511854249953057,
+          "resampled": true,
+          "distinct_parents": 47087,
+          "distinct_origins": 12,
+          "temper_stage_ess": [
+            21874.999089804045,
+            21875.000094200863,
+            21875.00000756747,
+            21875.000000488562,
+            21875.000000605003,
+            21875.000000411266,
+            21875.00000007211,
+            45789.070518167944
+          ],
+          "temper_stage_beta": [
+            0.000028965165256522596,
+            0.00016583845699337773,
+            0.0006477175445594539,
+            0.0031178344780249806,
+            0.013072792420841806,
+            0.053522427132600886,
+            0.21013403151731655,
+            1.0
+          ],
+          "seconds": 12.818779709
+        },
+        {
+          "epoch": "m1941",
+          "ess_after_update": 287.3396416452994,
+          "log_evidence_increment": -12.632703307339126,
+          "resampled": true,
+          "distinct_parents": 886,
+          "distinct_origins": 7,
+          "seconds": 4.466182375
+        },
+        {
+          "epoch": "m2041",
+          "ess_after_update": 140.68971550765292,
+          "log_evidence_increment": -12.632367123368038,
+          "resampled": true,
+          "distinct_parents": 921,
+          "distinct_origins": 7,
+          "seconds": 5.166636625
+        },
+        {
+          "epoch": "m2141",
+          "ess_after_update": 254.40986535711832,
+          "log_evidence_increment": -12.415006274933436,
+          "resampled": true,
+          "distinct_parents": 1055,
+          "distinct_origins": 6,
+          "seconds": 5.512394583
+        },
+        {
+          "epoch": "m2241",
+          "ess_after_update": 32.31106416617791,
+          "log_evidence_increment": -11.856811833970331,
+          "resampled": true,
+          "distinct_parents": 1358,
+          "distinct_origins": 6,
+          "seconds": 5.458061792
+        },
+        {
+          "epoch": "m2315",
+          "ess_after_update": 3474.317114436559,
+          "log_evidence_increment": -3.682628418317031,
+          "resampled": true,
+          "distinct_parents": 25907,
+          "distinct_origins": 6,
+          "seconds": 2.7240833330000003
+        },
+        {
+          "epoch": "m0011",
+          "ess_after_update": 104.66805143686622,
+          "log_evidence_increment": -13.741257514329762,
+          "resampled": true,
+          "distinct_parents": 456,
+          "distinct_origins": 2,
+          "seconds": 6.377394875
+        },
+        {
+          "epoch": "m0019a",
+          "ess_after_update": 22269.063093890192,
+          "log_evidence_increment": -6.452740589189499,
+          "resampled": true,
+          "distinct_parents": 27536,
+          "distinct_origins": 2,
+          "seconds": 2.197567542
+        },
+        {
+          "epoch": "m0019b",
+          "ess_after_update": 42967.77069267788,
+          "log_evidence_increment": -5.317908218700115,
+          "resampled": false,
+          "distinct_parents": null,
+          "distinct_origins": 2,
+          "seconds": 0.043031417
+        }
+      ],
+      "runtime_s": 49.370583625
+    }
+  ],
+  "handoffs": [
+    {
+      "epoch": "m2241",
+      "step": 18,
+      "unix_s": 1394232081.0,
+      "log_evidence": -133.53673185834117,
+      "log_evidence_by_mode": [
+        -136.32766630232064,
+        -141.8368194562634,
+        -132.08185160340528,
+        -134.39292871158975,
+        -135.0079624521179
+      ],
+      "mode_probability": [
+        0.012272769207830787,
+        0.0000496990117007428,
+        0.8567940901142014,
+        0.08495489879841472,
+        0.0459285428678499
+      ],
+      "observations_used": [
+        "m1825.bto",
+        "m1828a.bto",
+        "m1828a.bfo",
+        "m1828b.bto",
+        "m1828b.bfo",
+        "m1839.bfo",
+        "m1941.bto",
+        "m1941.bfo",
+        "m2041.bto",
+        "m2041.bfo",
+        "m2141.bto",
+        "m2141.bfo",
+        "m2241.bto",
+        "m2241.bfo"
+      ],
+      "observations_not_used": [
+        "m2315.bfo",
+        "m0011.bto",
+        "m0011.bfo",
+        "m0019a.bto",
+        "m0019b.bto"
+      ]
+    },
+    {
+      "epoch": "m0011",
+      "step": 20,
+      "unix_s": 1394237459.0,
+      "log_evidence": -151.61232321762114,
+      "log_evidence_by_mode": [
+        -153.9423520263157,
+        -255.60927543635034,
+        -150.127087298566,
+        -154.69015292225657,
+        -152.4318483847647
+      ],
+      "mode_probability": [
+        0.019458588833289887,
+        1.3668709460104648e-46,
+        0.883201422024106,
+        0.009211822025457108,
+        0.08812816711713553
+      ],
+      "observations_used": [
+        "m1825.bto",
+        "m1828a.bto",
+        "m1828a.bfo",
+        "m1828b.bto",
+        "m1828b.bfo",
+        "m1839.bfo",
+        "m1941.bto",
+        "m1941.bfo",
+        "m2041.bto",
+        "m2041.bfo",
+        "m2141.bto",
+        "m2141.bfo",
+        "m2241.bto",
+        "m2241.bfo",
+        "m2315.bfo",
+        "m0011.bto",
+        "m0011.bfo"
+      ],
+      "observations_not_used": [
+        "m0019a.bto",
+        "m0019b.bto"
+      ]
+    }
+  ],
+  "runtime_s": 131.346949166
+}

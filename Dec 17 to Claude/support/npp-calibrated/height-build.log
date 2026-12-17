@@ -1,0 +1,35 @@
+   Compiling mh370-hypotheses v1.0.0 (/private/tmp/mh370-dec16-analysis/npp-calibrated/engine/hypotheses)
+   Compiling mh370 v1.0.0 (/private/tmp/mh370-dec16-analysis/npp-calibrated/engine/crates/mh370)
+warning: method `var_km2` is never used
+   --> /private/tmp/mh370-dec16-analysis/npp-calibrated/engine/hypotheses/pleiades/likelihood.rs:158:12
+    |
+140 | impl Spread {
+    | ----------- method in this implementation
+...
+158 |     pub fn var_km2(&self, k_m2_s: f64, dt: f64) -> f64 {
+    |            ^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mh370-hypotheses` (lib) generated 1 warning
+warning: value assigned to `parents_for_move` is never read
+    --> crates/mh370/src/filter.rs:1278:56
+     |
+1278 |         let mut parents_for_move: Option<Vec<usize>> = None;
+     |                                                        ^^^^ this value is reassigned later and never used
+...
+1282 |             parents_for_move = Some(parents.clone());
+     |             ---------------- `parents_for_move` is overwritten here before the previous value is read
+     |
+     = note: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `read` is never used
+   --> crates/mh370/src/handoff.rs:217:8
+    |
+217 | pub fn read(dir: &Path) -> Result<(Stop, Vec<Row>), String> {
+    |        ^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `mh370` (bin "mh370") generated 2 warnings
+    Finished `release` profile [optimized] target(s) in 3m 04s

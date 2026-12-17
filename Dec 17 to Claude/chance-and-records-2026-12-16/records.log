@@ -1,0 +1,33 @@
+II.COCO.10.BHZ | 2014-03-07T23:59:00.019500Z - 2014-03-09T00:00:59.994500Z | 40.0 Hz, 3460800 samples
+COCO peak 3150 RMS [423.9497818] expected 3150 Z 1s strongest 26
+3E.OLIV..HHZ | 2014-03-08T00:00:00.000000Z - 2014-03-08T03:00:02.050000Z | 100.0 Hz, 1080206 samples
+OLIV peak 3770 RMS [316.28271078] expected 3770 Z 1s strongest 22
+G.AIS.00.BHZ | 2014-03-07T23:59:00.000000Z - 2014-03-09T00:01:00.000000Z | 20.0 Hz, 1730401 samples
+AIS peak 2220 RMS [88.65351968] expected 2220 Z 1s strongest -12
+II.DGAR.00.BH1 | 2014-03-08T00:10:00.019500Z - 2014-03-08T02:09:59.969500Z | 20.0 Hz, 144000 samples
+II.DGAR.00.BH2 | 2014-03-08T00:10:00.019500Z - 2014-03-08T02:09:59.969500Z | 20.0 Hz, 144000 samples
+II.DGAR.00.BHZ | 2014-03-08T00:10:00.019500Z - 2014-03-08T02:09:59.969500Z | 20.0 Hz, 144000 samples
+DGAR peak 4130 RMS [213.42868705] expected 4130 Z 1s strongest 12
+H1 shifts 1481
+H2 shifts 664
+                 test              method  windows_a  windows_b    hits   trials  fraction
+    H1_named-positive      shift together      16695       1753      48     1481  0.032411
+        H1_named-gain      shift together      16695       1753       2     1481  0.001350
+H1_catalogue-positive      shift together      16695       1753     468     1481  0.316003
+    H1_catalogue-gain      shift together      16695       1753     121     1481  0.081702
+     H1_expanded-gain      shift together      16695       1753     121     1481  0.081702
+    H1_named-positive shift independently      16695       1753 1122878 29266335  0.038368
+        H1_named-gain shift independently      16695       1753  114966 29266335  0.003928
+H1_catalogue-positive shift independently      16695       1753 9524752 29266335  0.325451
+    H1_catalogue-gain shift independently      16695       1753 2141963 29266335  0.073189
+     H1_expanded-gain shift independently      16695       1753 2151085 29266335  0.073500
+    H2_named-positive      shift together      16776        917       2      664  0.003012
+        H2_named-gain      shift together      16776        917       2      664  0.003012
+H2_catalogue-positive      shift together      16776        917       2      664  0.003012
+    H2_catalogue-gain      shift together      16776        917       2      664  0.003012
+     H2_expanded-gain      shift together      16776        917       7      664  0.010542
+    H2_named-positive shift independently      16776        917   48355 15383592  0.003143
+        H2_named-gain shift independently      16776        917   26355 15383592  0.001713
+H2_catalogue-positive shift independently      16776        917   48355 15383592  0.003143
+    H2_catalogue-gain shift independently      16776        917   26355 15383592  0.001713
+     H2_expanded-gain shift independently      16776        917   68225 15383592  0.004435
