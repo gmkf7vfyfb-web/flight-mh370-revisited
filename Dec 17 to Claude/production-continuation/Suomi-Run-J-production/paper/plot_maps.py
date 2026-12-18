@@ -124,7 +124,7 @@ def maps(results,out,with_rank=True,rankfile=None):
  control=np.load(assets/'df-large-radar-spatial.npz')['D7drift']
  f=plt.figure(figsize=(127*mm,117*mm));crop(f,[.00,.207,.49,.774],'high7.png',(0,.00,.486,.94));crop(f,[.50,.585,.49,.393],'high7.png',(.488,.00,.983,.67))
  a=f.add_axes([.566,.172,.40,.371]);hpd(a,x,y,data['D7_drift'],cell);hpd(a,x,y,control,cell,'90');ext=bounds(x,y,[mask(data['D7_drift']),levels(control,cell)[0]>=levels(control,cell)[1][1]])
- geoaxis(a,ext,arc);a.set_aspect('auto');letter(a,'c')
+ geoaxis(a,ext,arc);letter(a,'c')
  legend(f,[*keys(),handle('--'),handle('',marker='x'),handle('',marker='o'),handle('-','.45'),handle(':','.4'),handle('-.','.35'),handle((0,(1,1.6)),'.15')],['50%','90%','99%','90% with pixel omitted (c)','Pléiades object cluster','COSMO-SkyMed contact','ATSB Phase 2','Ocean Infinity 2018','Ocean Infinity 2025–26','Inferred next area'],3,size=5.8)
  export(f,out,'Fig-07-Suomi-and-Pleiades')
  if not with_rank:return

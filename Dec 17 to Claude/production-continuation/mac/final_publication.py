@@ -14,8 +14,14 @@ def job():
  while not (logs/'full-paper-complete.txt').exists():time.sleep(30)
  subprocess.run([runtime,str(paper/'write_summary.py')],cwd=r,check=True)
  qa=work/'final-artwork-review'
- subprocess.run([docrun,str(paper/'check_artwork.py'),str(paper/'figures'),str(qa)],cwd=r,check=True)
- shutil.copyfile(qa/'artwork-verification.json',res/'artwork-verification.json')
+ proof=res/'artwork-verification.json'
+ valid=False
+ if proof.is_file():
+  saved=json.loads(proof.read_text())
+  valid=saved.get('rendered_pages')==10 and saved.get('embedded_images_verified') and all(live.sha(paper/'figures'/z['file'])==z['png_sha256'] and live.sha((paper/'figures'/z['file']).with_suffix('.tif'))==z['tif_sha256'] for z in saved['figures'])
+ if not valid:
+  subprocess.run([docrun,str(paper/'check_artwork.py'),str(paper/'figures'),str(qa)],cwd=r,check=True)
+  shutil.copyfile(qa/'artwork-verification.json',proof)
  print(ts(),'All final images proofed and all source figures present',flush=True)
  # Each raw seed must have a mounted or GitHub-verified archive.
  for n in range(1,17):
@@ -48,6 +54,13 @@ def job():
   for (source,name),meta in all_assets.items():
    z=release_sources[source][name];assert int(z['size'])==meta['bytes'] and z['digest']=='sha256:'+meta['sha256']
   register=tmp/'production-artifacts.json';register.write_text(json.dumps(dict(verified_utc=ts(),assets=list(all_assets.values()),seed_members=seed_members,paper_archive_members=members),indent=2))
+  # A retry may follow a successful manifest transfer. Reuse its verified timestamp.
+  if register.name in release_sources.get(tag,{}):
+   savedir=tmp/'previous-register';savedir.mkdir()
+   live.gh('release','download',tag,'-R',repo,'-p',register.name,'-D',str(savedir))
+   previous=json.loads((savedir/register.name).read_text());current=json.loads(register.read_text())
+   assert {k:v for k,v in previous.items() if k!='verified_utc'}=={k:v for k,v in current.items() if k!='verified_utc'}
+   shutil.copyfile(savedir/register.name,register)
   register_asset=live.push(register,register.name)
   # An index based on the current tip preserves all previous handoff work.
   git('fetch','origin','refs/heads/main:refs/remotes/origin/main','refs/heads/claude-science-sep29:refs/remotes/origin/claude-science-sep29')
@@ -82,4 +95,8 @@ def job():
   assert live.archived(register.name,register_asset['bytes'],register_asset['sha256'])
   (tools/'production-published.json').write_text(json.dumps(dict(commit=commit,url=release['url'],release_assets=len(release['assets']),verified_utc=ts()),indent=2))
   print('Production release verified',commit,release['url'],flush=True)
-if __name__=='__main__':job()
+if __name__=='__main__':
+ import fcntl
+ lock=(tools/'final-release.lock').open('a+')
+ fcntl.flock(lock,fcntl.LOCK_EX)
+ if not (tools/'production-published.json').is_file():job()

@@ -16,12 +16,18 @@ def restore():
  if not audit.is_file():return
  for line in audit.read_text().splitlines():
   row=json.loads(line);src=tmp/row['path'];archive=src.with_suffix('.npy.zst')
-  if src.is_file():continue
+  if src.is_file():
+   if archive.is_file():
+    with src.open('rb') as current:assert digest(current)==row['sha256']
+    assert archive.stat().st_size==row['compressed_bytes']
+    archive.unlink()
+   continue
   assert 'waypoints' in row['path'] and archive.is_file()
   temp=src.with_suffix('.restoring')
   with temp.open('wb') as f:subprocess.run(['zstd','-qdc',str(archive)],stdout=f,check=True)
   with temp.open('rb') as f:assert digest(f)==row['sha256']
   os.utime(temp,ns=(row['mtime_ns'],row['mtime_ns']));temp.replace(src)
+  assert archive.stat().st_size==row['compressed_bytes'];archive.unlink()
 def pack():
  indexed={a['file']:a for a in csv.DictReader(register.open())}
  saved=0;count=0

@@ -56,6 +56,7 @@ def session():
  while not (tools/'branches-verified.txt').exists():time.sleep(6)
  info=gh('release','view',tag,'-R',repo,'--json','tagName',ok=False)
  if info.returncode:
+  if (durable/'core-seed-01.json').exists():raise RuntimeError('Existing production draft could not be reached: '+info.stderr[-300:])
   gh('release','create',tag,'-R',repo,'--draft','--target','8a5b3564414c41f6c2233acf88b173de2e75ad46','--title','December 17 MH370 Run J production outputs','--notes','Full 16-seed Davey + fuel run with the Suomi conditional hypothesis and revised radar. Verification and the run manifest accompany publication.')
 def stage(which):
  for s in range(1,17):
@@ -92,6 +93,10 @@ def run(which):
    print('Retry',which,i,repr(e),flush=True);time.sleep(min(45,5*(i+1)))
  raise RuntimeError(which)
 if __name__=='__main__':
+ import fcntl
+ lock=(tools/'production-upload.lock').open('a+')
+ try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+ except BlockingIOError:raise SystemExit(0)
  session()
  with ThreadPoolExecutor(2) as ex:
   for f in as_completed([ex.submit(run,k) for k in ['core','terminal']]):f.result()
