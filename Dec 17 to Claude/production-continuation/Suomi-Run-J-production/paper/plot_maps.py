@@ -56,12 +56,15 @@ def geoaxis(ax,ext,arc,dx=4):
 def crop(f,rect,src,box):
  a=f.add_axes(rect);im=Image.open(assets/src);w,h=im.size
  a.imshow(im.crop(tuple(round(c*n) for c,n in zip(box,[w,h,w,h]))),aspect='auto');a.axis('off')
-def fig2(results,out):
+def fig2(results,out,*,draft_waypoints=False):
  tab=pd.read_csv(Path.home()/'Downloads/lat0019-figures-v5/curves-lat0019-density-per-degree-v2.csv')
  new=pd.read_csv(results/'airborne-latitude.csv');fit=pd.read_csv(results/'airborne-fit.csv')
  families=pd.read_csv(assets/'sources/fit_profile_runj_4families.csv');old=families.query("family=='Davey model + fuel'");nofuel=families[families.family.str.contains('no fuel',case=False)]
  c=tab.columns; xx=-tab[c[0]].to_numpy()
  specs=[(xx,tab[c[1]],'Davey et al. (2016)','--','.08',.7),(xx,tab[c[2]],'Davey reproduction','-','.68',.85),(xx,tab[c[4]],'Davey + fuel (draft)','-','.40',.85),(new.latitude_S,new.density_per_degree,'Davey + fuel, revised radar and Suomi','-','k',1.05)]
+ if draft_waypoints:
+  wpcol=next(key for key in tab.columns if 'waypoint/airway' in key)
+  specs.insert(-1,(xx,tab[wpcol],'Waypoint/airway (draft)',':','.28',.92))
  f=plt.figure(figsize=(127*mm,112*mm));crop(f,[0,.145,.35,.843],'high2.png',(0,0,.357,.875))
  b=f.add_axes([.462,.594,.254,.235]);cc=f.add_axes([.462,.223,.254,.255]);d=f.add_axes([.823,.223,.16,.625]);dt=d.twiny()
  hh=[]
@@ -76,14 +79,19 @@ def fig2(results,out):
  d.set(ylim=(40.5,24),xlim=(0,max(.48,1.04*new.density_per_degree[new.latitude_S.between(24,40.5)].max())),xlabel='Posterior density\n(per degree)')
  d.set_yticks([25,30,35,40],['25°S','30°S','35°S','40°S']);d.xaxis.set_major_locator(MultipleLocator(.25))
  dt.set_xlabel('Smallest SATCOM\nchi-squared',labelpad=2,fontsize=7);dt.plot(old.min_chi2,-old.lat_band_centre_deg,'--',color='.45',lw=.7);dt.plot(fit.min_chi2,fit.latitude_S,color='k',lw=.8)
+ if draft_waypoints:
+  wp=families[families.family=='waypoint/airway'];assert len(wp)
+  dt.plot(wp.min_chi2,-wp.lat_band_centre_deg,ls=(0,(4,1,1,1)),color='.30',lw=.65)
  if len(nofuel):dt.plot(nofuel.min_chi2,-nofuel.lat_band_centre_deg,ls='-.',color='.55',lw=.65)
  visible=fit.loc[fit.latitude_S.between(24,40.5),'min_chi2'];dt.axvline(fit.min_chi2.min()+3.84,ls=':',c='.4',lw=.55)
  dt.set_xlim(0,max(15,5*np.ceil(visible.max()/5)));dt.xaxis.set_major_locator(MultipleLocator(5));letter(dt,'d')
  items=[handle(color='.6'),Line2D([],[],color='k',marker='o',mfc='white',ms=3,lw=.7),*keys(),handle('--'),Patch(fc='.8',ec='.45'),handle('--','.45'),handle(),handle(':','.4')]
  names=['Sampled routes','Lowest chi-squared route','50% region','90% region','99% region','Searched area','Suomi density (d)','Draft + fuel fit (d)','Suomi fit (d)','Suomi minimum + 3.84 (d)']
  if len(nofuel):items.append(handle('-.','.55'));names.append('Draft no-fuel fit (d)')
+ if draft_waypoints:
+  items.append(handle((0,(4,1,1,1)),'.30'));names.append('Draft waypoint fit (d)')
  legend(f,items,names,3,size=5.7)
- export(f,out,'Fig-02-Suomi-airborne')
+ export(f,out,'Fig-02-Suomi-airborne-with-draft-waypoints' if draft_waypoints else 'Fig-02-Suomi-airborne')
 def fig6(results,out):
  from scipy.ndimage import gaussian_filter1d
  sys.path.insert(0,str(root/'diagnostic-inputs'));from reweight_impact import levels as drift_scores
@@ -95,13 +103,14 @@ def fig6(results,out):
   ins.plot(along,l,ls=sty,color='.25',lw=.55);lines+=a.plot(along,p,ls=sty,color='.47',lw=.72);names.append('Drift, finds only' if name=='finds only' else 'Drift, with Australian non-finds')
  for mode,ls,col in [('flight','-','.66'),('drift','--','.43')]:
   l=(ctrl.D7+(ctrl.drift if mode=='drift' else 0.)).to_numpy();o=np.isfinite(l);w=np.zeros_like(l);w[o]=np.exp(l[o]-l[o].max());w/=w.sum();v=gaussian_filter1d(np.histogram(-ctrl.lat,np.arange(-.025,70.001,.05),weights=w)[0],7)/.05
+  if mode=='flight':a.fill_between(fid.latitude_S,0,v,color='.90',zorder=0)
   lines+=a.plot(fid.latitude_S,v,ls=ls,color=col,lw=.82);names.append(('Flight and drift' if mode=='drift' else 'Flight')+', pixel omitted')
  for mode,style,label in [('flight','-.','Flight, Suomi'),('drift','-','Flight and drift, Suomi')]:
   lines+=a.plot(fid.latitude_S,fid['D7_'+mode],ls=style,c='k',lw=1.);names.append(label)
  a.set(xlim=(41,19.5),ylim=(0,None),xlabel='Impact latitude (°S)',ylabel='Probability density (per degree)');ins.set(xlim=(40,24),ylim=(-8.5,.5),ylabel='Relative log likelihood');ins.tick_params(labelsize=5.3,pad=1);ins.yaxis.label.set_size(5.6)
  for z in [a,ins]:z.spines[['top','right']].set_visible(False)
  letter(a,'a');letter(ins,'b');legend(f,lines,names,2,size=6);export(f,out,'Fig-06-Suomi-flight-and-drift')
-def maps(results,out,with_rank=True):
+def maps(results,out,with_rank=True,rankfile=None):
  data=np.load(results/'impact-maps.npz');geo=np.load(root/'diagnostic-inputs/geo.npz');x,y,cell=data['x'],data['y'],geo['cell'];old=np.load(assets/'blocks.npz');arc=pd.read_csv(root/'diagnostic-inputs/arc7.csv').sort_values('lat')
  def mask(m):
   den,h=levels(m,cell);return den>=h[0]
@@ -119,7 +128,7 @@ def maps(results,out,with_rank=True):
  legend(f,[*keys(),handle('--'),handle('',marker='x'),handle('',marker='o'),handle('-','.45'),handle(':','.4'),handle('-.','.35'),handle((0,(1,1.6)),'.15')],['50%','90%','99%','90% with pixel omitted (c)','Pléiades object cluster','COSMO-SkyMed contact','ATSB Phase 2','Ocean Infinity 2018','Ocean Infinity 2025–26','Inferred next area'],3,size=5.8)
  export(f,out,'Fig-07-Suomi-and-Pleiades')
  if not with_rank:return
- blocks=np.load(root/'diagnostics/production-search-blocks.npz');xx,yy=blocks['x'],blocks['y'];poly=old['poly'];u=geo['u']>=1-1e-9
+ blocks=np.load(rankfile or root/'diagnostics/production-search-blocks.npz');xx,yy=blocks['x'],blocks['y'];poly=old['poly'];u=geo['u']>=1-1e-9
  codes=['D10','D7'];panels={};masks=[];bounds_to_add=[]
  for code in codes:
   m=data[code+'_post_search'].astype(float)*u;m/=m.sum();panels[code]=m;masks.append(mask(m))
@@ -153,4 +162,4 @@ def maps(results,out,with_rank=True):
  pd.DataFrame(checks,columns=['D','rank','cells','cells_in_figure']).to_csv(results/'Figure-12-extent-check.csv',index=False)
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--results',type=Path,default=root/'paper/results');p.add_argument('--output',type=Path,default=root/'paper/figures');p.add_argument('--skip-ranking',action='store_true');a=p.parse_args()
- fig2(a.results,a.output);fig6(a.results,a.output);maps(a.results,a.output,not a.skip_ranking)
+ fig2(a.results,a.output);fig2(a.results,a.output,draft_waypoints=True);fig6(a.results,a.output);maps(a.results,a.output,not a.skip_ranking)
