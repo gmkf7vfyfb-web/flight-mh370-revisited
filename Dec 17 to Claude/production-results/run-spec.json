@@ -1,0 +1,52 @@
+{
+  "configs": [
+    "config/davey2016-inmarsat.toml",
+    "config/sensitivity/no-exhaustion-prior.toml",
+    "config/sensitivity/fuel-fixes/s1-factor.toml",
+    "config/sensitivity/fuel-fixes/s2-temperature.toml",
+    "config/sensitivity/fuel-fixes/s3-internal.toml",
+    "config/sensitivity/fuel-fixes/s4-ceiling.toml",
+    "config/sensitivity/fuel-fixes/s5-hard-reject.toml",
+    "config/sensitivity/fuel-fixes/s6-tanks.toml",
+    "config/sensitivity/reference-snapshots.toml",
+    "config/sensitivity/early-families/radar-full.toml",
+    "config/sensitivity/fuel-fixes/s7-single-engine.toml",
+    "config/sensitivity/fuel-fixes/s8-hold-taper.toml",
+    "config/sensitivity/fuel-fixes/inop-flow-fix.toml",
+    "config/sensitivity/handoff-lookahead-d.toml",
+    "config/sensitivity/run-j/obs-bfo432.toml",
+    "config/sensitivity/run-j/kx.toml",
+    "config/sensitivity/run-j/size-repro.toml",
+    "radar-new.toml",
+    "h150420.toml"
+  ],
+  "particles_per_mode": [
+    500000,
+    250000,
+    1250000,
+    250000,
+    1250000
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "engine_sha256": "cc9b96676047182a7e05b6390ed49c6fc680a2e5451b39da2982d55a04090ef9",
+  "geometry": "uniform FL150\u2013FL420; 0.40 km; 0.30 s; 2014-03-07 18:55:37.341188 UTC",
+  "working_directory": "/Users/pete/Documents/MH370-analysis/Suomi-Run-J-production/model",
+  "threads": 14
+}
