@@ -56,7 +56,7 @@ def main():
  result+=[md(['Treatment','Evidence','½ bandwidth','Paper bandwidth','2× bandwidth','Omit-one range','Largest seed share'],summary),'',
  'The table counts connected components of the 90% highest-density region containing at least 0.1% of the whole plotted posterior. Components that merge with more smoothing or disappear on removal of one seed have weak numerical support as separate search features. The component catalogue also gives peak coordinates and masses at the 50% and 99% levels.','',
  '## Lyne and the conditional RNZAF flaperon photograph','',
- 'Lyne’s proposed point is 33.00°S, 100.28°E. The original 140 releases left this location outside their convex hull, 102.87 NM from the nearest release. The 196-node grid encloses it. Release 36011 at 33.16667°S, 100.16475°E is 11.55 NM away. Its drift-likelihood rank was 87/196 using finds, 74/196 with Australian non-finds, and 1/163 among photo-covered releases under the conditional RNZAF identification. These are drift-only comparisons. The combined position test below uses the nominal point and the impact posterior.','']
+ 'Lyne’s proposed point is 33.00°S, 100.28°E. The original 140 releases left this location outside their convex hull, 102.87 NM from the nearest release. The 196-node grid encloses it. Release 36011 at 33.16667°S, 100.16475°E is 11.55 NM away. Its drift-likelihood rank was 87/196 using finds, 74/196 with Australian non-finds, and 1/163 among photo-covered releases under the conditional RNZAF identification. The Australian non-find likelihood uses the populated-coast treatment at its nominal multiplier of 1.0. These are drift-only comparisons. The combined position test below uses the nominal point and the impact posterior.','']
  lr=[]
  for d in ['D7','D10']:
   for st in ['flight','finds_only','drift','drift_photo']:
@@ -66,8 +66,18 @@ def main():
  'The nominal-site density uses the nearest 0.025° cell. The 50 NM probability is a direct spherical-distance sum on unsmoothed impact rows. The photo sensitivity uses the joint photo–Réunion likelihood divided by the Réunion marginal within each ocean model before mixing the models. The photographic sensitivity is conditional on the part of the posterior covered by the photo grids.','',
  '## Impact energy and predicted acoustic detections','']
  energy=pd.read_csv(res/'impact-energy.csv')
- result+=[md(['Treatment','5th percentile (GJ)','Median (GJ)','95th percentile (GJ)','5.6–12.73 GJ (%)'],[[codes[r.D],f'{r.p05_GJ:.2f}',f'{r.median_GJ:.2f}',f'{r.p95_GJ:.2f}',f'{r.band_pct:.1f}'] for _,r in energy.iterrows()]),'']
+ ref_energy=pd.read_csv(root.parent/'Suomi-paper-figures/Suomi-impact-energy.csv').query("family=='df' and pixel==False").set_index('D')
+ for key,old_key in [('median_GJ','median_GJ'),('p05_GJ','q05'),('p95_GJ','q95'),('band_pct','band_pct')]:
+  energy['control_'+key]=energy.D.map(ref_energy[old_key])
+  energy['change_'+key]=energy[key]-energy['control_'+key]
+ energy.to_csv(res/'impact-energy-versus-control.csv',index=False)
+ result+=[md(['Treatment','5th percentile (GJ)','Median (GJ)','Omitted-pixel median (GJ)','95th percentile (GJ)','5.6–12.73 GJ (%)'],[[codes[r.D],f'{r.p05_GJ:.2f}',f'{r.median_GJ:.2f}',f'{r.control_median_GJ:.2f}',f'{r.p95_GJ:.2f}',f'{r.band_pct:.1f}'] for _,r in energy.iterrows()]),'']
  ac=pd.read_csv(res/'Figure-9-network.csv');coverage=json.loads((res/'Figure-9-coverage.json').read_text())
+ ref_ac=pd.read_csv(root.parent/'Suomi-paper-figures/Suomi-acoustic-detection.csv').query("case=='control'").set_index('threshold_db')
+ for j,term in enumerate(['one','two','three'],1):
+  key=f'at_least_{j}_stations_pct';ac['control_'+key]=ac.margin_dB.map(ref_ac[f'at_least_{term}_pct'])
+  ac['change_points_'+key]=ac[key]-ac['control_'+key]
+ ac.to_csv(res/'acoustic-network-versus-control.csv',index=False)
  result+=[md(['Margin (dB)','≥1 station','≥2','≥3','≥4','≥5'],[[f'{r.margin_dB:g}',*[f"{r[f'at_least_{i}_stations_pct']:.1f}%" for i in range(1,6)]] for _,r in ac.iterrows()]),'',
  f"Figure 9 conditions on the 5.6–12.73 GJ energy band in the paper’s smoothed 99% latitude–energy region under the Bias treatment. It forecasts detectability from archived acoustic transfer and screened backgrounds. The median distance and time to the matched reference simulation are {coverage['donor_km_quantiles'][0]:.2f} km and {coverage['donor_time_s_quantiles'][0]:.2f} s. Missing recordings contribute zero detections. NEAMS is excluded. No new recording is identified by this forecast.",'',
  '## Table 1 and search blocks','']
@@ -87,5 +97,19 @@ def main():
  'The seed verification table, likelihood checks, contour catalogue, kernel and leave-one-seed sensitivity, Table 1 comparisons, energy and detector fields, unsmoothed search scores and figure extent checks accompany the release.']
  fixed=pd.read_csv(res/'draft-search-blocks-rescored.csv')
  result+=['','## Re-ranking the original draft blocks','',md(['Treatment','Draft rank','Omitted-pixel trial rank','Full Suomi rank','Full Suomi P(find)'],[[codes[q.D],int(q.draft_rank),int(q.omitted_pixel_trial_rank),int(q.production_rank_among_draft),f'{q.production_find_pct:.2f}%'] for _,q in fixed.iterrows()])]
+ bto_peak=stats[(stats.D=='D7') & (stats.stage=='flight')].iloc[0]
+ displayed=', '.join(pd.read_csv(res/'Figure-9-displayed-stations.csv').station)
+ captions=[
+ 'Figure 2. Airborne position at 00:19 UTC. (a) Reference Run J trajectories, search area and credible regions from the manuscript. (b, c) Latitude density on linear and logarithmic scales. (d) Suomi-conditioned density and minimum SATCOM chi-squared in 0.5° latitude bands. The dotted reference is the smallest value for the new run plus 3.84. The optional version adds the archived waypoint fit and density. Both versions use the same sixteen Davey + fuel seeds.',
+ 'Figure 3. Surface impact density conditional on the Suomi observation and the revised radar. The 00:19 treatments are (a) the two final BTOs, (b) the BTOs and the observed R600 BFO, and (c) the BTOs and both BFOs under the Holland bias model. Shading encloses 50%, 90% and 99% of the plotted impact distribution.',
+ f'Figure 5. Predicted debris distribution one, two and three years after release at {-bto_peak.peak_lat:.2f}°S, {bto_peak.peak_lon:.2f}°E, the maximum of the Suomi-conditioned BTO flight-only surface-impact density. Each ocean model supplied 40,064 simulated drifters. The panels show equal-weight GlobCurrent and GLORYS12 results, reported debris finds and Lyne’s proposed source at 33.00°S, 100.28°E.',
+ 'Figure 6. Impact latitude under the BTO endpoint treatment. (a) Flight and flight-plus-drift distributions with and without the optical identification. The pixel-omitted comparison uses the four-seed radar-matched control. The drift-only profiles are traced along the seventh arc. (b) Relative drift log likelihood from recovered items alone and with Australian non-finds.',
+ 'Figure 7. (a) Manuscript flight-and-drift posterior. (b) Manuscript Pléiades and COSMO-SkyMed identification hypothesis. (c) Suomi-conditioned BTO flight-and-drift posterior including Australian non-finds. The dashed curve in (c) encloses 90% for the radar-matched pixel-omitted control. Panels (b) and (c) condition on the two proposed identifications separately.',
+ 'Figure 8. Impact latitude and kinetic energy conditional on the Suomi observation. (a) BTO treatment. (b) Holland bias treatment. Shading encloses 50%, 90% and 99% probability in latitude and log energy. (c) Energy quantiles for the four endpoint treatments and nine reference aircraft at empirical plotting positions. The right-hand energy scale includes the full reference energy intervals.',
+ f'Figure 9. Acoustic forecast under the Holland bias treatment. (a) Impact-energy contours and simulated station counts above screened arrival-window background in the 5.6–12.73 GJ band. Symbols are a weighted display sample. (b) Share above threshold within the band and the smoothed 99% region. In descending order of share at zero margin, the five sites are {displayed}. The network counts use all ten sites and their recording availability. NEAMS is excluded.',
+ 'Figure 11. Impact density after search non-detection, restricted to fully unsearched grid cells under (a) Holland bias and (b) BTO only. Credible regions enclose 50%, 90% and 99% after renormalisation on this ground. The seventh arc, previously searched area and inferred next Ocean Infinity area are shown.',
+ 'Figure 12. Four successive search blocks under (a) Holland bias and (b) BTO only, with the 99% region on unsearched ground. Each block covers approximately 2,500 km² with at least 95% newly searched area. Ranks maximise prospective detection probability on remaining eligible cells at a detection probability of 0.94. Probabilities in the search table use the full post-search posterior.'
+ ]
+ (res/'Figure-captions.md').write_text('# Figure captions\n\n'+'\n\n'.join(captions)+'\n')
  (res/'FINDINGS.md').write_text('\n'.join(result)+'\n')
 if __name__=='__main__':main()
