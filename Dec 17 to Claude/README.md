@@ -1,5 +1,7 @@
 # Dec 17 to Claude — MH370 research handoff
 
+**Completed production run.** All sixteen flight and impact seeds are verified. The 56-million-particle result, individual PNG and TIFF figures, Table 1, search rankings and scientific data are in [production-results](production-results/). To work directly from the posterior rows, see the [quick start](production-results/QUICKSTART.md). The earlier checkpoint below records what was available when the December 17 handoff was first frozen.
+
 This is a dated handoff of work available on the Mac for 10–17 December 2026. It includes the Suomi NPP and revised radar flight analysis, debris drift and photographic evidence, Journal of Navigation trial figures, the BFO audit, seismic and hydroacoustic analyses, and available production checkpoints. Times in the scientific files are UTC. Coordinates in the numerical model are signed decimal degrees. Some figure tables use positive degrees south, indicated by an `_S` suffix.
 
 **First read** [production status](Suomi-Run-J-production/snapshot.json), [the expanded drift results](Lyne-35-Dec16/analysis-package/expanded/README.md), [the 17 December signal review](signal-origin-2026-12-17/README.md), and [the figure review](Suomi-Run-J-production/figure-review.md). Each answers a different question. The production job continued on the Mac after the snapshot. Check its live completion markers before starting additional jobs. Only folders with verified markers were copied as production checkpoints.
