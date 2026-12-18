@@ -11,5 +11,12 @@ for n in range(1,17):
   assert str(z['source_sha256'])==record['sha256']
  for fname in ['air.npy','handoff.npy']:
   src=seed/fname
-  if src.is_file() and src.resolve().parent==seed:src.unlink()
+  if src.is_file() and src.resolve().parent==seed:
+   suffix='/final.npy' if fname=='air.npy' else '/handoff-m0011/handoff.npy'
+   original=next(item for item in data['members'] if item['file'].endswith(suffix))
+   h=hashlib.sha256()
+   with src.open('rb') as stream:
+    for block in iter(lambda:stream.read(4*1024*1024),b''):h.update(block)
+   assert h.hexdigest()==original['sha256'] and src.stat().st_size==original['bytes']
+   src.unlink()
  print('Removed verified scratch clones',n,flush=True)
