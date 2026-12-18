@@ -8,7 +8,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
-from matplotlib.ticker import MultipleLocator,FuncFormatter
+from matplotlib.ticker import MultipleLocator,FuncFormatter,MaxNLocator
 from PIL import Image
 from io import BytesIO
 root=Path(__file__).resolve().parents[1]
@@ -77,14 +77,14 @@ def fig2(results,out,*,draft_waypoints=False):
  f.legend(hh,[s[2] for s in specs],loc='lower center',bbox_to_anchor=(.532,.844),fontsize=5.9,handlelength=1.5,handletextpad=.4,labelspacing=.2)
  d.fill_betweenx(new.latitude_S,0,new.density_per_degree,fc='.80',ec='.42',lw=.4)
  d.set(ylim=(40.5,24),xlim=(0,max(.48,1.04*new.density_per_degree[new.latitude_S.between(24,40.5)].max())),xlabel='Posterior density\n(per degree)')
- d.set_yticks([25,30,35,40],['25°S','30°S','35°S','40°S']);d.xaxis.set_major_locator(MultipleLocator(.25))
+ d.set_yticks([25,30,35,40],['25°S','30°S','35°S','40°S']);d.xaxis.set_major_locator(MaxNLocator(nbins=3,steps=[1,2,2.5,5,10]))
  dt.set_xlabel('Smallest SATCOM\nchi-squared',labelpad=2,fontsize=7);dt.plot(old.min_chi2,-old.lat_band_centre_deg,'--',color='.45',lw=.7);dt.plot(fit.min_chi2,fit.latitude_S,color='k',lw=.8)
  if draft_waypoints:
   wp=families[families.family=='waypoint/airway'];assert len(wp)
   dt.plot(wp.min_chi2,-wp.lat_band_centre_deg,ls=(0,(4,1,1,1)),color='.30',lw=.65)
  if len(nofuel):dt.plot(nofuel.min_chi2,-nofuel.lat_band_centre_deg,ls='-.',color='.55',lw=.65)
  visible=fit.loc[fit.latitude_S.between(24,40.5),'min_chi2'];dt.axvline(fit.min_chi2.min()+3.84,ls=':',c='.4',lw=.55)
- dt.set_xlim(0,max(15,5*np.ceil(visible.max()/5)));dt.xaxis.set_major_locator(MultipleLocator(5));letter(dt,'d')
+ dt.set_xlim(0,max(15,5*np.ceil(visible.max()/5)));dt.xaxis.set_major_locator(MaxNLocator(nbins=3,steps=[1,2,5,10],integer=True));letter(dt,'d')
  items=[handle(color='.6'),Line2D([],[],color='k',marker='o',mfc='white',ms=3,lw=.7),*keys(),handle('--'),Patch(fc='.8',ec='.45'),handle('--','.45'),handle(),handle(':','.4')]
  names=['Sampled routes','Lowest chi-squared route','50% region','90% region','99% region','Searched area','Suomi density (d)','Draft + fuel fit (d)','Suomi fit (d)','Suomi minimum + 3.84 (d)']
  if len(nofuel):items.append(handle('-.','.55'));names.append('Draft no-fuel fit (d)')

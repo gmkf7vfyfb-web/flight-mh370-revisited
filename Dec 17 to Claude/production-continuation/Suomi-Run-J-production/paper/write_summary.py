@@ -14,15 +14,16 @@ def main():
  control=pd.read_csv(root.parent/'Suomi-paper-figures/Suomi-impact-modes.csv').query("family=='df' and pixel==False")
  result=['# MH370 Run J with revised radar and the conditional Suomi observation','',
  f"The sixteen seeds propagated {counts['flight_particles']:,} flight particles and generated {counts['evaluated_impact_rows']:,} terminal rows. The analysis admitted {counts['admitted_impact_rows']:,} terminal rows under the archived survival, model-family, reachability and finite-position criteria. All sixteen scored terminal archives match the SHA-256 records written at completion.",'',
- 'The production model is Davey + fuel, using the five autopilot modes and the revised radar digitization. The waypoint family is excluded. The hypothesis identifies the Suomi NPP VIIRS day/night-band pixel with the aircraft at 18:55:37.341188 UTC on 7 March 2014. The position at FL380 is 5.35385°N, 94.21238°E. The optical likelihood integrates altitude uniformly over FL150–420, with a 0.40 km residual spatial standard deviation and a 0.30 s timing standard deviation. This treatment retains the direction of the parallax uncertainty. All quoted results are conditional on the identification.','',
+ 'The production model is Davey + fuel, using the five autopilot modes and the revised radar digitization. The waypoint family is excluded. The hypothesis identifies the Suomi NPP VIIRS day/night-band pixel with the aircraft at 18:55:37.341188 UTC on 7 March 2014. The position at FL380 is 5.35385°N, 94.21238°E. The optical likelihood integrates altitude uniformly over FL150–420, with a 0.40 km residual spatial standard deviation and a 0.30 s timing standard deviation. The sea-level geolocation is 5.36855°N, 94.12915°E. Averaging over height puts the optical centre at 5.35672°N, 94.19261°E. Before timing, the standard deviations are 1.86 km along the viewing direction and 0.40 km across it. The code integrates the likelihood along the 6.29 km parallax segment and applies timing uncertainty in the ground-track direction. The 0.40 km term is a modelling choice informed by the pixel size and published geolocation checks. The filter assimilates this likelihood during each new flight simulation. The subsequent drift and searched-area updates reweight the impact rows. These results condition on the identity of the light as MH370.','',
+ 'The first two Claude smoke overlays applied FL350 fixes at 7.21790°N, 96.31602°E (18:55:01 UTC) and 3.56612°N, 94.33835°E (18:56:07 UTC). Both used different pixels from the published candidate. The later Claude candidate-specific runs are retained in the handoff. The new production likelihood uses the published candidate and its own scan time.','',
  '## Change in the impact distribution','',
- 'The directly matched pixel-omitted comparison uses the same revised radar and four independent trial seeds of 700,000 particles each. Its Monte Carlo uncertainty is separate from that of the full pixel-included run. The matched satellite-only controls omit the later radar and are preserved in the December 17 handoff. Their sample size remains four seeds.','']
+ 'The radar-matched pixel-omitted comparison uses four seeds of 700,000 particles each (2.8 million total). The included and omitted ensembles differ in particle budget and tempering settings, so their differences carry Monte Carlo uncertainty. Both satellite-only sensitivities omit the later radar and use four seeds of 175,000 particles each (700,000 per scenario). The archived config and posterior tables identify each comparison.','']
  sat=pd.read_csv(root.parent/'Suomi-paper-figures/Suomi-SATCOM-only.csv').query("family=='df'")
  satrows=[]
  for endpoint,group in sat.groupby('endpoint',sort=False):
   g=group.set_index('pixel');a,b=g.loc[False],g.loc[True]
   satrows.append([endpoint,f'{a.median_S:.2f}',f'{b.median_S:.2f}',f'{b.median_S-a.median_S:+.2f}',f'{b.p05_S:.2f}–{b.p95_S:.2f}'])
- result+=[md(['Satellite-only sensitivity (four trial seeds)','Pixel omitted (°S)','Pixel included (°S)','Change (° south)','Included 5–95% (°S)'],satrows),'','The following results include the revised radar.','']
+ result+=[md(['Satellite-only sensitivity (four trial seeds)','Pixel omitted (°S)','Pixel included (°S)','Change (° south)','Included 5–95% (°S)'],satrows),'','The following results include the revised radar. The 18:09:37 return was digitised from Iannello’s figure. The 18:22:12 measured return replaces the earlier terminal proxy. Each has a 5 NM positional scale and the archived radar outlier model. The production metadata retains the six discrete returns and four track constraints.','']
  lines=[]
  for d in ['D7','D10']:
   for stage,name in [('flight','Flight'),('drift','Flight + drift'),('post_search','After search non-detection'),('drift_photo','Drift + conditional photograph')]:
@@ -32,6 +33,18 @@ def main():
  result+=[md(['Treatment','Evidence','Omitted median (°S)','Suomi median (°S)','Suomi 5–95% (°S)','Surface-density peak','Effective seeds / 16','Omit-one median range (°S)'],lines),'',
  'Effective seed count is the reciprocal of the sum of squared posterior seed shares. Repeated descendants can give a large particle count while independent seed contributions remain concentrated. The optical-epoch parent and distinct-origin counts are supplied by seed and mode.','',
  '## Disconnected credible regions','']
+ missing=pd.read_csv(res/'endpoint-finite-weight-audit.csv')
+ d7=missing[missing.D.eq('D7')]
+ limits=pd.read_csv(res/'missing-final-packet-bounds.csv')
+ top=limits.groupby('D').missing_posterior_mass_upper_bound_pct.max()
+ positive=int(d7.nan_endpoint_and_finite_model_weight.sum())
+ countrows=int(d7.finite_weight_rows.sum())
+ def upper(x):return f'{x:.3g}%' if x>=1e-12 else 'less than 10⁻¹²%'
+ result+=[f'Across the sixteen seeds, {countrows:,} impact rows have finite BTO-treatment posterior weight. {positive:,} otherwise weighted rows lack a final-packet likelihood. Their impact times span {d7.earliest_impact_after_first_burst_s.min():.3f}–{d7.latest_impact_after_first_burst_s.max():.3f} s after the first packet. The second packet was recorded at +8.027 s. These rows receive zero weight in the archived treatment. Across flight, drift, post-search and photo sensitivities, their maximum possible posterior mass is bounded by {upper(top["D7"])} under BTO and {upper(top["D10"])} under Bias. The bound uses each available first-packet score and the highest allowed missing-packet likelihood. These checks are included in the two final-packet audit tables.','']
+ matched=pd.read_csv(res/'trial-and-production-islands.csv')
+ result+=[md(['Treatment','Evidence','Four-seed trial islands','Full-run islands','Full probability inside trial 90% region','90% area intersection / union'],
+ [[codes[row.D],row.stage.replace('_',' '),int(row.trial_islands),int(row.production_islands),f'{row.production_mass_in_trial_90_pct:.1f}%',f'{100*row.footprint_area_jaccard:.1f}%'] for _,row in matched[matched.D.isin(['D7','D10'])].iterrows()]),'',
+ 'Both ensembles include the same optical hypothesis and revised radar. The earlier pixel-included trial used four seeds of 175,000 particles each, totalling 700,000. The full ensemble uses sixteen seeds of 3.5 million each, totalling 56 million. The comparison uses identical grid spacing, bandwidth, eight-neighbour connectivity and a 0.1% minimum component mass. A change in island count alone cannot establish that the same geographic feature disappeared. The intersection and union use physical cell area. The companion table matches each trial island to the production island with the largest area of overlap.','']
  comp=pd.read_csv(ds/'production-components.csv');summary=[]
  for d in ['D7','D10']:
   for st in ['flight','drift','post_search']:
@@ -43,12 +56,12 @@ def main():
  result+=[md(['Treatment','Evidence','½ bandwidth','Paper bandwidth','2× bandwidth','Omit-one range','Largest seed share'],summary),'',
  'The table counts connected components of the 90% highest-density region containing at least 0.1% of the whole plotted posterior. Components that merge with more smoothing or disappear on removal of one seed have weak numerical support as separate search features. The component catalogue also gives peak coordinates and masses at the 50% and 99% levels.','',
  '## Lyne and the conditional RNZAF flaperon photograph','',
- 'Lyne’s proposed point is 33.00°S, 100.28°E. The expanded drift model includes that location. The nearest release is 11.55 NM away. Its drift-likelihood rank was 87/196 using finds, 74/196 with Australian non-finds, and 1/163 among photo-covered releases under the conditional RNZAF identification. These are drift-only comparisons. The combined position test below uses the nominal point and the impact posterior.','']
+ 'Lyne’s proposed point is 33.00°S, 100.28°E. The original 140 releases left this location outside their convex hull, 102.87 NM from the nearest release. The 196-node grid encloses it. Release 36011 at 33.16667°S, 100.16475°E is 11.55 NM away. Its drift-likelihood rank was 87/196 using finds, 74/196 with Australian non-finds, and 1/163 among photo-covered releases under the conditional RNZAF identification. These are drift-only comparisons. The combined position test below uses the nominal point and the impact posterior.','']
  lr=[]
  for d in ['D7','D10']:
-  for st in ['flight','drift','drift_photo']:
+  for st in ['flight','finds_only','drift','drift_photo']:
    q=stats.query("D==@d and stage==@st").iloc[0]
-   lr.append([codes[d],st.replace('_',' '),f'{q.lyne_HPD_pct:.6f}',f'{q.lyne_relative_density:.5g}',f'{q.within_50NM_Lyne_pct:.6g}%', 'inside' if q.lyne_HPD_pct<=99 else 'outside'])
+   lr.append([codes[d],{'flight':'Flight','finds_only':'Flight + finds','drift':'Flight + finds + Australian non-finds','drift_photo':'Flight + finds + Australian non-finds + photo'}[st],f'{q.lyne_HPD_pct:.6f}',f'{q.lyne_relative_density:.5g}',f'{q.within_50NM_Lyne_pct:.6g}%', 'inside' if q.lyne_HPD_pct<=99 else 'outside'])
  result+=[md(['Treatment','Evidence','Mass at or above local density (%)','Density / peak','Mass within 50 NM','99% region'],lr),'',
  'The nominal-site density uses the nearest 0.025° cell. The 50 NM probability is a direct spherical-distance sum on unsmoothed impact rows. The photo sensitivity uses the joint photo–Réunion likelihood divided by the Réunion marginal within each ocean model before mixing the models. The photographic sensitivity is conditional on the part of the posterior covered by the photo grids.','',
  '## Impact energy and predicted acoustic detections','']
@@ -59,8 +72,10 @@ def main():
  f"Figure 9 conditions on the 5.6–12.73 GJ energy band in the paper’s smoothed 99% latitude–energy region under the Bias treatment. It forecasts detectability from archived acoustic transfer and screened backgrounds. The median distance and time to the matched reference simulation are {coverage['donor_km_quantiles'][0]:.2f} km and {coverage['donor_time_s_quantiles'][0]:.2f} s. Missing recordings contribute zero detections. NEAMS is excluded. No new recording is identified by this forecast.",'',
  '## Table 1 and search blocks','']
  tab=pd.read_csv(res/'Table-1-versus-four-seed-control.csv')
- result+=[md(['Treatment','P(non-detection)','A: searched and missed','B: unsearched inside','C: outside','Change in A (points)'],[[codes[r.D],f'{r.Z_pct:.1f}%',f'{r.PA_pct:.1f}%',f'{r.PB_pct:.1f}%',f'{r.PC_pct:.1f}%',f'{r.difference_points_PA_pct:+.1f}'] for _,r in tab.iterrows()]),'',
+ result+=[md(['Treatment','P(non-detection)','A: searched and missed','B: unsearched inside','C: outside','Change in A vs control (points)','Change in A vs draft (points)'],[[codes[r.D],f'{r.Z_pct:.1f}%',f'{r.PA_pct:.1f}%',f'{r.PB_pct:.1f}%',f'{r.PC_pct:.1f}%',f'{r.difference_points_PA_pct:+.1f}',f'{r.difference_from_manuscript_points_PA_pct:+.1f}'] for _,r in tab.iterrows()]),'',
  'A, B and C are conditional on non-detection, using the draft’s fixed reference region. Their sum is 100%. The mixture starts with equal prior weight for the four endpoint treatments and updates those weights using each treatment’s search non-detection probability. The separate photo-conditional calculation is also in Table-1.csv.','']
+ mix=tab[tab.D.eq('Mixture')].iloc[0]
+ result+=[f"The manuscript’s rounded mixture was A {mix.manuscript_PA_pct:.1f}%, B {mix.manuscript_PB_pct:.1f}% and C {mix.manuscript_PC_pct:.1f}%. The new mixture changes these values by {mix.difference_from_manuscript_points_PA_pct:+.1f}, {mix.difference_from_manuscript_points_PB_pct:+.1f} and {mix.difference_from_manuscript_points_PC_pct:+.1f} percentage points respectively. This manuscript comparison also includes the radar update and the drift-grid extension. The separate radar-matched comparison is the closer test of the optical hypothesis.",'']
  rnk=pd.read_csv(ds/'production-search-ranks.csv');vals=[]
  for _,r in rnk[rnk.held_out_seed==0].iterrows():
   t=rnk[(rnk.D==r.D)&(rnk['rank']==r['rank'])&(rnk.held_out_seed>0)]
